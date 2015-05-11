@@ -48,7 +48,7 @@ Now, we can use this shapes into Tonatiuh:<br>
 </li><li>Trough CPC<br>
 </li><li>Trough hyperbola<br>
 </li><li>Trough Parabola<br>
-</li><li>[[ShapeTrumpet]]</li></ul>
+</li><li>[[ShapeTrumpet|Trumpet]]</li></ul>
 
 
 <h2>Material node</h2>
