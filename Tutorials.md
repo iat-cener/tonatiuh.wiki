@@ -1,5 +1,3 @@
-# Introduction #
-
 This page provides links to Tonatiuh tutorials. These tutorials are intended to ilustrate specific features of the program, as well as possible uses of Tonatiuh to assist in the simulation, analysis and desing of solar concentrating systems.
 
 
