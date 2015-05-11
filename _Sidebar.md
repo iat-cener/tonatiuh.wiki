@@ -1,6 +1,6 @@
 ### Featured
 
 * [[Home]]
-* [[Tutorials]]
 * [[User's Guide]]
+* [[Tutorials]]
 * [[Developer's Guide]]
