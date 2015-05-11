@@ -23,4 +23,4 @@ The links to the available tutorials are listed below. To go to the wiki page of
     * [Tonatiuh 2.0.0](TutorialSmallHeliostatsTowerUsingScriptv2)
 
 
-[User's Guide](UsersGuide) | [Wiki Home|Home]
+[User's Guide](UsersGuide) | [[Wiki Home|Home]]
