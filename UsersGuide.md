@@ -2,12 +2,12 @@
 
 This guide provide instructions for getting started with Tonatiuh.
 
-  * [Installation](TonatiuhBinariesInstallation.md)
-  * [Type of Nodes](TonatiuhNodeTypesDescription.md)
-  * [System Environment](TonatiuhSceneEnvironment.md)
-  * [Configuring the ray tracer](TonatiuhConfigureRayTracing.md)
-  * [Configuring export settings](TonatiuhExportSetting.md)
-  * [Script functions](TonatiuhScriptFunctionsv2.md)
-  * [Tutorials](Tutorials.md)
+  * [Installation](TonatiuhBinariesInstallation)
+  * [Type of Nodes](TonatiuhNodeTypesDescription)
+  * [System Environment](TonatiuhSceneEnvironment)
+  * [Configuring the ray tracer](TonatiuhConfigureRayTracing)
+  * [Configuring export settings](TonatiuhExportSetting)
+  * [Script functions](TonatiuhScriptFunctionsv2)
+  * [Tutorials](Tutorials)
 
-[Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[[Wiki Home|Home]]
