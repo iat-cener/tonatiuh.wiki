@@ -1,6 +1,6 @@
 # Tonatiuh Scene #
 
-A scene consists of one or more nodes hierarchically oredered.  To create scenes, the nodes are added as children of grouping nodes.
+A scene consists of one or more nodes hierarchically ordered.  To create scenes, the nodes are added as children of grouping nodes.
 
 [[images/userguide/TreeView.png]]
 
