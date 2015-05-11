@@ -38,4 +38,4 @@ The photon map is the structure that stores the photons in memory. This structur
   * Construction: This option defines if in consecutive simulations  must start with an empty structure (_**New Photon Map**_) or continue adding (_**Increase photon map**_) photons to the photon map created in the previous simulation.
 
 
-[User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[[User's Guide]] | [[Wiki Home|Home]]
