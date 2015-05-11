@@ -3,7 +3,7 @@ This guide provides instructions for install Tonatiuh binaries
 
 ## Installation ##
 
-To install Tonatiuh with application installer download the installer for your OS from [Downlaods](http://code.google.com/p/tonatiuh/downloads/list).
+To install Tonatiuh with application installer download the installer for your OS from [Downloads](http://code.google.com/p/tonatiuh/downloads/list).
 
 The installation is different for the three SO.
 
@@ -28,4 +28,4 @@ For the Tonatiuh installation for Mac X OS we use a DMG disk image.
 
 
 
-[User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[[User's Guide]] | [[Wiki Home|Home]]
