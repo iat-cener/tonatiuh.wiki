@@ -34,4 +34,4 @@ To be able to develop Tonatiuh under Windows you need to:
 
 
 
-[Developer's Guide] | [[Wiki Home|Home]]
+[[Developer's Guide]] | [[Wiki Home|Home]]
