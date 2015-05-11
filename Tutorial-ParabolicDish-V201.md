@@ -133,7 +133,7 @@ After carrying out the ray tracing of the 75 million rays, Tonatiuh stored the i
 
 In addition to the 58 binary data files, with information about the different photons incident on the flat disk receiver, Tonatiuh also generated a file entitled "Receiver\_parameter.txt" with the following content:
 
-```
+``` 
 START PARAMETERS
 id
 x
@@ -173,7 +173,7 @@ To process Tonatiuh's results binary data files with Mathematica the first thing
 
 One way to do this is to set up the working directory of our Mathematica notebook file as the directory where Tonatiuh's binary data files are located, and one way to do this is to locate our Mathematica notebook in that directory, and instruct Mathematic to consider as its working directory the directory where the notebook is located. This is done, with the following instruction:
 
-```
+``` Mathematica
 SetDirectory[NotebookDirectory[]]
 ```
 
@@ -185,7 +185,7 @@ Since we are interested in estimating the solar flux distribution in the side of
 
 To facilitate the filtering of the photons that are impinging on the wrong side of the receiver flat disk we define in Mathematica a trivial function that gets as an input the 5-tuple of a photon and the reference ID of the receiver side, refDide (1 = FRONT, 0 = BACK) and return True if the photon is in the correct side of the receiver and False otherwise. This function is defined as follows:
 
-```
+``` Mathematica
 side[{photonID_, x_, y_, z_, sideID_}, refSide_] := sideID == refSide
 ```
 
@@ -193,7 +193,7 @@ side[{photonID_, x_, y_, z_, sideID_}, refSide_] := sideID == refSide
 
 Since we told Tonatiuh to use as the "core" of the binary data files filenames "Receiver", we can get the complete list of binary data files to be processed with the following Mathematica statement:
 
-```
+``` Mathematica
 In[5]:= file = FileNames["Receiver_*.dat"]
 
 Out[5]= {"Receiver_10.dat", "Receiver_11.dat", "Receiver_12.dat", \
@@ -222,7 +222,7 @@ Out[5]= {"Receiver_10.dat", "Receiver_11.dat", "Receiver_12.dat", \
 
 To estimate the flux in the back surface of the receiver flat disk the following variables must be defined and initialized:
 
-```
+``` Mathematica
 "Initialization of variables"
 
 "Number of Tonatiuh's binary data files to be processed"
@@ -294,7 +294,7 @@ Once the above variables have been properly defined and initialized, we are read
 
 The Mathematica code to carry out the processing of the binary data files is the following:
 
-```
+``` Mathematica
 For[i = 1, i <= numberOfFiles, ++i,
  fileRawData = BinaryReadList[file[[i]], "Real64", ByteOrdering -> +1];
  filePhotonSet = 
@@ -320,7 +320,7 @@ For[i = 1, i <= numberOfFiles, ++i,
 
 The For loop runs from i = 1 to i = numberOfFiles, which ensures the processing of all binary data files output by Tonatiuh. For every binary data file, the first thing that is done is to read the file as a list of long double numbers ("Real64") and storing the list of double numbers in the variable named "fileRawData". This is done by the following Mathematica statement:
 
-```
+``` Mathematica
 fileRawData = BinaryReadList[file[[i]], "Real64", ByteOrdering -> +1];
 ```
 
@@ -328,19 +328,19 @@ By providing the option `ByteOrdering -> +1` we are assuming that the ordering o
 
 Once we got the raw list of long double numbers stored in the data file, the next step is to structure that raw list of numbers into 5-tuples, since we know that for every photon Tonatiuh is providing in the binary file the PhotonID, the three (x, y, z) local coordinates, and the SideID, indicating if the photon is impinging on the front or on the back of the surface. This is done by the following Mathematica statement. which stores the newly created structured list of 5-tuples in the variable named "filePhotonSet":
 
-```
+``` Mathematica
 filePhotonSet = Partition[fileRawData[[1 ;; Length[fileRawData]]], 5];
 ```
 
 Once we have partitioned into 5-tuples the initial list of long doubles stored in the "fileRawData" variable and stored it in the variable "filePhotonSet", we no longer need the raw list stored in "fileRawData". Thus, in order to save memory we erase the content of "fileRawData" using the following Mathematica statement:
 
-```
+``` Mathematica
 Clear[fileRawData];
 ```
 
 Now, from the 5-tuples associated to the photons impinging on any side of the flat disk receiver we need to select only those that are impinging on the back of the receiver, which is the side of the receiver looking towards the parabolic dish mirror and receiving the concentrated solar radiation reflected by it. Furthermore, from those valid photons, we just need to know their (x,z) coordinates, since their y-coordinate, which is the coordinate in the normal direction to the plane of the flat disk must be zero. The selection of the appropriate photons and the transformation of the 5-tuples in 2-tuples or pair of (x, z) coordinates is achieved by the following Mathematica statement, which stores the pairs of (x,z) coordinates of the valid photons on the variable named "fileValidPhoton":
 
-```
+``` Mathematica
 fileValidPhoton = 
   Select[filePhotonSet, 
     side[#, 0] &] /. {photonID_, x_, y_, z_, sideID_} -> {x, z} ;
@@ -350,26 +350,26 @@ As before, since the content of "filePhotonSet" is not longer needed, we erase t
 
 Once we have the (x,z) coordinates of all the photons contained in the binary file that we are processing, we calculate the distance of each photon from the centre of the disk, obtain the greatest distance of them all, and update rMin accordingly (i.e., if the distance stored in rMin is smaller than the largest distance we have encountered processing the file, we replace rMin with the new largest distance. However, if that is not the case, we keep the original value of rMin). This updating of rMin is achieved by the following Mathematica statement:
 
-```
+``` Mathematica
 rMin = Max[rMin, Sqrt[Max[fileValidPhoton /. {x_, z_} -> x*x + z*z]]];
 ```
 
 Since, the processing of all the binary data files may take long, to provide some feedback to the user, for every file processed in the loop we print the loop iteration number, the name of the file, and the value of rMin. This is done by the following Mathematica statement:
 
-```
+``` Mathematica
 Print["Iteration # ", i, ". Processing file: ", file[[i]], " rMin= ", 
   rMin, " "];
 ```
 
 Then, we update the variable totalNumberOfPhotons adding to it the number of valid photons contained in the binary file being processed. This is done by the following Mathematica statement:
 
-```
+``` Mathematica
 totalNumberOfPhotons = totalNumberOfPhotons + Length[fileValidPhoton];
 ```
 
 Finally, we update the (nElements x nElements) array named "totalPhotonsCounts" containing the number of photons per element of area with the additional number of photons per element or area obtained from processing the current binary file. This updating is achieved by the following Mathematica statement, which represents a matrix or array addition:
 
-```
+``` Mathematica
 totalPhotonsCounts = 
   totalPhotonsCounts + 
    BinCounts[
@@ -389,7 +389,7 @@ At the exit of the binary data files processing loop:
 
 The power at the receiver is estimated by multiplying the total number of photons reaching the back side of the receiver by the total power per photon. This is done with the following Mathematica statement:
 
-```
+``` Mathematica
 In[18]:= estimatedPowerAtReceiver = 
  powerPerPhoton totalNumberOfPhotons/1000 (* kW *)
 
@@ -402,7 +402,7 @@ The division by 1000 is used to provide the figure in kilo Watts rather than in 
 
 The flux distribution at the receiver is estimated by multiplying by the value stored in the variable "conversionFactor" each one of the elements of the array containing the number of photons impinging upon the corresponding elements of area in which we have divided the circumscribing square about the flat disk receiver. This is done with the following Mathematica statement:
 
-```
+``` Mathematica
 fluxDistribution = conversionFactor * totalPhotonsCounts;
 ```
 
@@ -410,7 +410,7 @@ This flux can be graphically represented in Mathematica in many forms,such as a 
 
 To represent the flux as a ListCountourPlot we can use the following Mathematica statement:
 
-```
+``` Mathematica
 ListContourPlot[fluxDistribution, Contours -> 10, 
  DataRange -> {{-0.06, 0.06}, {-0.06, 0.06}}]
 ```
@@ -421,7 +421,7 @@ https://lh3.googleusercontent.com/-TYt6ARXREpM/Usym3q2iWdI/AAAAAAAAE9I/T9vZcLHwU
 
 To represent the flux as a ListPlot3D we can use the following Mathematica statement:
 
-```
+``` Mathematica
 ListPlot3D[fluxDistribution, InterpolationOrder -> 1, Mesh -> None, 
  DataRange -> {{-0.06, 0.06}, {-0.06, 0.06}}]
 ```
@@ -430,4 +430,4 @@ The graph generated by Mathematica as a result of executing the previous stateme
 
 https://lh5.googleusercontent.com/-tmi8W0C2A2Y/UsyuNJUtjqI/AAAAAAAAE9c/Vg4rWyKpzs8/w438-h290-no/Tutorial_ParabolicDish_V201_MathematicaScreenCapture02.JPG
 
-[Tutorials](Tutorials.md) | | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[[Tutorials]] | | [[Wiki Home|Home]]
