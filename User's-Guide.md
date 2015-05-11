@@ -1,5 +1,3 @@
-# User's Guide #
-
 This guide provide instructions for getting started with Tonatiuh.
 
   * [Installation](TonatiuhBinariesInstallation)
