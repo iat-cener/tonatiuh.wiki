@@ -1,4 +1,4 @@
-![http://tonatiuhdocs.googlepages.com/Logodefinitivo301x115.gif](http://tonatiuhdocs.googlepages.com/Logodefinitivo301x115.gif)
+[[images/Logodefinitivo301x115_transparent.gif]]
 # News #
 
 ## Tonatiuh release 2.0.1 is now available! ##
