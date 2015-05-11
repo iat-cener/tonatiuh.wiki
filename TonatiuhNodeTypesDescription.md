@@ -2,14 +2,13 @@
 
 A scene consists of one or more nodes hierarchically oredered.  To create scenes, the nodes are added as children of grouping nodes.
 
-<a href='https://picasaweb.google.com/lh/photo/jtG7cObFSFi7fZZf_8LSW-hPzBptKnN6WXkW8rDyw9U?feat=directlink'><img src='https://lh4.googleusercontent.com/-CuUiZ8vAoKw/ULXFSnjAAiI/AAAAAAAAAL4/duY64hNAazU/s288/TreeView.png' />
-
+[[images/userguide/TreeView.png]]
 
 <h1>Type of Nodes</h1>
 
 A node is each of the elements of the scene containing the data and methods to define the geometries, properties, ... of the scene.<br>
 <br>
-<h2>Group node <img src='http://tonatiuh.googlecode.com/svn/wiki/images/userguide/separatorKit.png' /></h2>
+<h2>Group node [[images/userguide/separatorKit.png]]</h2>
 Is a node that groups other nodes of the scene. This type of node can group nodes of the same type or TShapeKit type nodes.<br>
 <br>
 The user can define the following paramenters to this group node:<br>
@@ -22,7 +21,7 @@ The user can define the following paramenters to this group node:<br>
 
 The parameters are applied so that the the center parameter affects first,followed by the scale orientation, the scaling factor, the rotation, and the translation.<br>
 <br>
-<h2>Surface node <img src='http://tonatiuh.googlecode.com/svn/wiki/images/userguide/shapeKit.png' /></h2>
+<h2>Surface node [[images/userguide/shapeKit.png]]</h2>
 Is also a group node. It croups the nodes that define a surface properties. Surface nodes can contain a shape node and a material node.<br>
 <br>
 <br>
