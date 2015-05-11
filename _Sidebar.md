@@ -1,6 +1,6 @@
 Featured
 
-[[Main]]
+[[Main| ]]
 
 [[Tutorials]]
 
