@@ -6,7 +6,7 @@ Before execute the ray tracer, some parameters can be configured in the followin
 <table>
 <tr>
 <td align='center'>
-<a href='https://picasaweb.google.com/lh/photo/6JLKm9S_ArOZjnCzynrZydMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh5.googleusercontent.com/-0qEqJwmbWx8/UsV3L0HIR0I/AAAAAAAAAVg/a0xV_WaTie0/s800/RayTracingOptions.png' height='544' width='358' /></a>
+[[images/userguide/configureRayTracer.png]]</a>
 </td>
 </tr>
 <tr>
