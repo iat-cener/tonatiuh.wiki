@@ -4,5 +4,6 @@ Featured
 
 [[Tutorials]]
 
-[[DevelopersGuide]]
+[[User's Guide]]
 
+[[DevelopersGuide]]
