@@ -3,7 +3,7 @@ This guide provides instructions for install Tonatiuh binaries
 
 ## Installation ##
 
-To install Tonatiuh with application installer download the installer for your OS from [[Releases |/releases/latest]].
+To install Tonatiuh with application installer download the installer for your OS from [Releases](https://github.com/pablo-benito/tonatiuh/releases).
 
 The installation is different for the three SO.
 
