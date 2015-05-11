@@ -1,4 +1,3 @@
-# Tonatiuh Installation #
 This guide provides instructions for install Tonatiuh binaries
 
 ## Installation ##
