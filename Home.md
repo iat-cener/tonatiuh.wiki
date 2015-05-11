@@ -102,4 +102,3 @@ photonMap<-matrix(  photonData , nrow= nPhotons, ncol=7, byrow=TRUE )
 
 ...
 ```
-<a href='http://creativecommons.org/licenses/by-nc-sa/3.0/'><img src='http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png' alt='Creative Commons License' /></a><br />This work is licensed under a <a href='http://creativecommons.org/licenses/by-nc-sa/3.0/'>Creative Commons Attribution-Noncommercial-Share Alike 3.0 Unported License</a>.
