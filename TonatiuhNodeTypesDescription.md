@@ -43,12 +43,12 @@ Now, we can use this shapes into Tonatiuh:<br>
 </li><li>Sphere<br>
 </li><li>Spherical polygon<br>
 </li><li>Spherical rectangle<br>
-</li><li><a href='ShapeTroughAsymmetricCPC.md'>Trough asymmetric CPC</a>
+</li><li>[[ShapeTroughAsymmetricCPC]]
 </li><li>Trough CHC<br>
 </li><li>Trough CPC<br>
 </li><li>Trough hyperbola<br>
 </li><li>Trough Parabola<br>
-</li><li><a href='ShapeTrumpet.md'>Trumpet</a></li></ul>
+</li><li>[[ShapeTrumpet]]</li></ul>
 
 
 <h2>Material node</h2>
@@ -62,4 +62,4 @@ Tracker nodes are <i>Group nodes</i> children. In a <i>Group node</i> only can b
 <br>
 These nodes change the parent node parameters automatically when a scene light position changes. If you define a TSeparatorKit node parameter value manually and this node has a tracker child, when the light position changes this value will be removed.<br>
 <br>
-<a href='UsersGuide.md'>User's Guide</a> | <a href='http://code.google.com/p/tonatiuh/w/list'>Wiki Home</a>
+[[User's Guide]] | [[Home]]
