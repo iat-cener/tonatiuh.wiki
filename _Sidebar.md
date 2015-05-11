@@ -6,4 +6,4 @@ Featured
 
 [[User's Guide]]
 
-[[DevelopersGuide]]
+[[Developer's Guide]]
