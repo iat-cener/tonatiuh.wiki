@@ -8,5 +8,4 @@ This guide provides instructions for install and configurate the enviroment for 
   * [Linux Configuration](InstallingForLinux)
 
 ***
-
 [[Wiki Home|Home]]
