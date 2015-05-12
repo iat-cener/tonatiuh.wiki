@@ -6,27 +6,27 @@ Here you will find instructions to install the Berkeley DB library in your compu
 
 Use this [link](http://www.oracle.com/technology/software/products/berkeley-db/index.html) to go to the Berkeley DB webpage of the Orable website. Once you reach the webpage, select the link to download the latest stable source code version of the Berkeley DB in your computer. Currently, this version is 5.1.19 (see Figure 1).
 
-|<table><tr><td><a href='http://picasaweb.google.com/manuel.jesus.blanco/TonatiuhWikiFigures?authkey=Gv1sRgCN2umpjNtK24Kg&feat=embedwebsite#5526847072163475010'><img src='http://lh3.ggpht.com/_tmEVMS15i5Y/TLNOITA2LkI/AAAAAAAAAoY/b-lQwR5Dl3M/s400/BerkeleyDB_download.png' /></a></td></tr><tr><td></td></tr></table>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [[images/BerkeleyDB/BerkeleyDB_download.png]]     |
+|:--------------------------------------------------|
 | **Figure 1.** View of the _"Berkeley DB"_ webpage.|
 
 Copy the downloaded file to your MSYS home directory. Open a MSYS shell, navigate to your home directory and extract the content of the downloaded files by typing:
-```
+``` shell
 tar -xzvf db-5.1.19.tar.gz
 ```
 
 Change to the build directory with:
-```
+``` shell
 cd db-5.1.19/build_unix
 ```
 
 To configure the Berkeley DB type the following command:
-```
+```shell
 ../dist/configure --disable-replication --enable-mingw --prefix=/usr/local
 ```
 
 To build and install the library use the commands:
-```
+```shell
 make
 make install
 ```
@@ -37,16 +37,17 @@ At the end of the process, the Berkeley DB dynamic library _"libdb-5.1.dll"_ and
 ## Building an application ##
 To build an application with Berkeley DB library add the library headers path to include
 variable as:
-```
+```makefile
 INCLUDEPATH += 		$$(TDE_ROOT)/local/include 
 
 ```
 
 Also, add the library to LIBS variable:
-```
+```makefile
 LIBS += -L$$(TDE_ROOT)/local/lib -ldb_cxx
 ```
 
-Once the Berkeley DB library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForWindows.md)
+Once the Berkeley DB library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows)
 
-[Windows Configuration](InstallingForWindows.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
