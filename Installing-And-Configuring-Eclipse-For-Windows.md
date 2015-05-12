@@ -48,7 +48,7 @@ On the Eclipse main menu select _"Window"_ and within it _"Preferences"_ to disp
 |:--------------------------------------------------------------------------------------|
 | **Figure 2.** View of the Eclipse IDE and the _"Preferences / Makefile Project"_ dialog.|
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing_Subversive.md).
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](Installing Subversive).
 
 ***
 [Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
