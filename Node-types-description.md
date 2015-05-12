@@ -62,4 +62,6 @@ Tracker nodes are <i>Group nodes</i> children. In a <i>Group node</i> only can b
 <br>
 These nodes change the parent node parameters automatically when a scene light position changes. If you define a TSeparatorKit node parameter value manually and this node has a tracker child, when the light position changes this value will be removed.<br>
 <br>
+
+***
 [[User's Guide]] | [[Home]]
