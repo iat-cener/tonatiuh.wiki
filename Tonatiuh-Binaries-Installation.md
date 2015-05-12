@@ -25,6 +25,5 @@ For the Tonatiuh installation for Mac X OS we use a DMG disk image.
   * Now, you can show the Tonatiuh icon into Applications. Double-click to run Toantiuh.
   * You can move the image icon to the trash.
 
-
-
+***
 [[User's Guide]] | [[Wiki Home|Home]]
