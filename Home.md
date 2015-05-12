@@ -44,6 +44,7 @@ As any other ambitious open source program, Tonatiuh uses and leverages on sever
   * Marble generic geographical map widget and framework.
   * CPPUnit for testing the code.
 All these tools are used for developing Tonatiuh within the Eclipse IDE in a standard development environment used by the entire developing team.
+
 ## Tonatiuh's output files format ##
 Tonatiuh’s output file is a binary file whose format is independent of the host computer's operating system. The file stores real values one after the other in a block, with no spaces, separators, carriage returns, or line feeds separating the values.
 The binary format used to store the values is [Real64](http://en.wikipedia.org/wiki/Double_precision_floating-point_format#IEEE_754_double_precision_binary_floating-point_format:_binary64) with [big-endian byte ordering](http://en.wikipedia.org/wiki/Endianness#Big-endian). The first value stored in the file is the power per photon in watts (W). This real value is then followed by seven-tuples of real values, one per photon .
