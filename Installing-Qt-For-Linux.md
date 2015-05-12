@@ -1,4 +1,4 @@
-![http://tonatiuh.googlecode.com/svn/wiki/images/qt/qtLogo.png](http://tonatiuh.googlecode.com/svn/wiki/images/qt/qtLogo.png)
+[[images/qt/qtLogo.png]]
 
 Qt is cross-platform application framework for Graphics User Interface (GUI) development. This application framework is implemented as a set of related libraries. The Qt libraries are used within Tonatiuh to implement the program's GUI, the plug-in architecture, the parallel processing functionality, and the scripting capabilities, among other things.
 
@@ -11,7 +11,7 @@ In the Tonatiuh development, the las Qt version, Qt-4.7, is used. If this versio
 To install the Qt SDK in your computer download the latest release of the installer file, _Qt\_SDK\_Lin32\_online\_v1\_1\_4\_en.run_ , from the http://qt.nokia.com/products/ website by clicking [here](http://qt.nokia.com/downloads/sdk-linux-x11-32bit-cpp). Place it on your "downloads" directory, e.g., _/home/downloads_.
 
 Open a shell console, navigate to the downloads directory and run it by typing:
-```
+```shell
 chmod u+x Qt_SDK_Lin32_online_v1_1_4_en.run
 sudo ./Qt_SDK_Lin32_online_v1_1_4_en.run
 ```
@@ -24,7 +24,7 @@ This will open an installation wizard.During the execution of the installer do t
     * _"Qt Development Libraries"_
 
 After the Qt libraries are installed, you must add the appropriate information to your $PATH. To do that, edit the .bashrc file with your favorite editor to include the following at the end of the file:
-```
+```shell
 QTDIR=/usr/local/Trolltech/Qt-4.7/qt
 export QTDIR
 
@@ -33,7 +33,7 @@ export PATH
 
 ```
 
-Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the [Simage](InstallingSimageForLinux.md) library.
+Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the [Simage](Installing Simage For Linux) library.
 
-
-[Linux Configuration](InstallingForLinux.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
