@@ -1,4 +1,3 @@
-# Introduction #
 Tonatiuh has de capability to design and run the simulations using the scripting. To use the scripting open the script editor in _Automation>Script Editor_.
 
 # Main functions #
