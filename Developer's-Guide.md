@@ -7,4 +7,5 @@ This guide provides instructions for install and configurate the enviroment for 
   * [Mac Configuration](InstallingForMac)
   * [Linux Configuration](InstallingForLinux)
 
-[Wiki Home|Home]
+***
+[[Wiki Home|Home]]

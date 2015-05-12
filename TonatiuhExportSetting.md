@@ -1,4 +1,4 @@
-# Phton Map Export Settings #
+# Photon Map Export Settings #
 
 Tonatiuh generates a large amount of information when a simulation is executed. However, the user may not need all this information and consequently some of the information can be discarded. Tonatiuh, before start a simulation, asks what data the user want to save for the analysis.
 
