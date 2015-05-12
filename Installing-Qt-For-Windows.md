@@ -19,8 +19,9 @@ Once the Qt installer is in your PC, left-click twice upon it to execute it.
 During the execution of the installer do the following:
   * Check the _"I accept the terms of the License Agreement"_ and click the _"Next_ button.
 
-|<a href='https://picasaweb.google.com/lh/photo/JR3T3LCaNcpARqiennK_JtMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh3.googleusercontent.com/-zhjsFR3hfpM/UqApv4AHJNI/AAAAAAAAAVE/Kk-3ismYvNo/s400/QT4License.png' height='311' width='400' /></a>|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|   [[images/qt/QT4License.png]]         |
+|:---------------------------------------|
 |  **Figure2.** License Agreement dialog.|
 
   * Enter _"C:\sde\Qt"_ as the destination folder.
@@ -29,6 +30,7 @@ During the execution of the installer do the following:
 
 By instructing the Qt SDK for Windows installer to create the directory _"C:\sde\Qt"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is succesfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
 
-Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](InstallingSimageForWindows.md)
+Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](Installing Simage For Windows)
 
-[Windows Configuration](InstallingForWindows.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
