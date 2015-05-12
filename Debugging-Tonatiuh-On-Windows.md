@@ -1,4 +1,3 @@
-# Introduction #
 The Debug perspective on Eclipse lets you manage the debugging a program. You can control the execution of your program by setting breakpoints, suspending launched programs, stepping through your code, and examining the contents of variables.
 
 
@@ -9,7 +8,7 @@ To create a run configuration:
   * Select "Debug Configurations...".
   * Click New
   * Define a name to launch.
-  * On "Main" tab select "Toantiuh" as a project and debug version of Tonatiuh binaries as C/C++ Application.
+  * On "Main" tab select "Tonatiuh" as a project and debug version of Tonatiuh binaries as C/C++ Application.
   * Go to "Environment" tab and add "PATH" variable with "C:\sde\msys\usr\qt\bin;C:\msys\usr\local\bin" value.
   * In "Debugger" tab select "MinGW gdb Debugger". Set the followings options to debugger:
   * GDB debugger: gdb
