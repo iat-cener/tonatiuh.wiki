@@ -41,4 +41,4 @@ The following images show the scheme to identify this parameters:
 </table>
 
 ***
-[Type of Nodes](Tonatiuh Node Types Description) | [[User's Guide]] | [[Wiki Home|Home]]
+[Type of Nodes](Node types description) | [[User's Guide]] | [[Wiki Home|Home]]
