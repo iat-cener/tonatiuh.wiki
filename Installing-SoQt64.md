@@ -4,7 +4,7 @@ Here you will find instructions to install the SoQt library in your computer and
 
 # Details #
 
-Before installing SoQt, please, verify that the Qt and Coin 3D libraries are already properly installed in your computer. If they are not, install them first by following the corresponding procedures to [installing Qt](InstallingQtForWindows64.md) and [installing Coin](InstallingCoin3DForWindows64.md).
+Before installing SoQt, please, verify that the Qt and Coin 3D libraries are already properly installed in your computer. If they are not, install them first by following the corresponding procedures to [installing Qt](Installing Qt For Windows64) and [installing Coin](Installing Coin3D For Windows64).
 
 Since the SoQt library binary installers for Windows, available at the Coin 3D website, are only valid for Visual C++ and the open source version of the Qt libraries can only be compiled under Windows with the MinGW C++ compiler, the SoQt library have to be built from the source code.
 
