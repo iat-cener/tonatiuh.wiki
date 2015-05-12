@@ -9,11 +9,16 @@
 
 
 ## Configuring Eclipse for Tonatiuh ##
-  * You can edit the general project options in Eclipse by navigating Window->Preferences->General->Editors. Under File Associations add the new types:
-    1. .ui  /usr/local/Trolltech/Qt-4.7.0/bin/designer
-    1. .ts  /usr/local/Trolltech/Qt-47.0/bin/linguist
-![http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/fileAssociations.png](http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/fileAssociations.png)
+  * You can edit the general project options in Eclipse by navigating Window->Preferences->General->Editors. 
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing_Subversive.md).
+>[[images/eclipse/fileAssociations.png]]
 
-[Mac Configuration](InstallingForMac.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+Under File Associations add the new types:
+ 1.     .ui  /usr/local/Trolltech/Qt-4.7.0/bin/designer
+ 2.     .ts  /usr/local/Trolltech/Qt-47.0/bin/linguist
+
+
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing Subversive).
+
+***
+[Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
