@@ -1,5 +1,3 @@
-# Marble - Desktop Globe #
-
 Marble is a Virtual Globe and World Atlas that you can use to learn more about Earth: You can pan and zoom around and you can look up places and roads. A mouse click on a place label will provide the respective Wikipedia article.
 
 # Details #
@@ -8,18 +6,18 @@ To compile marble you need CMake -a cross-platform make. It can be download from
 Now, you need to download the latest stable version of the Marble source code. To do it, go here:
 http://edu.kde.org/marble/download.php
 
-After dowloadin the marble source code, please uncomres it to a folder called _marble_ and, using the shell, navigate to the marble directory just created in your computer and type:
-```
+After downloading the marble source code, please uncompress it to a folder called _marble_ and, using the shell, navigate to the marble directory just created in your computer and type:
+```shell
 cmake -G"Unix Makefiles" -DQTONLY=ON ../marble
 ```
 
 To build the library type:
-```
+```shell
 make
 ```
 
 Copy marble include files to the folder "/usr/local/include/marble".
-```
+```shell
 mkdir -p /usr/local/include/marble
 cp src/lib/*.h /usr/local/include/marble 
 cp src/lib/blendings/*.h /usr/local/include/marble 
@@ -42,12 +40,12 @@ cp src/lib/routing/instructions/*.h /usr/local/include/marble
 ```
 
 Copy main library files to the appropriate "/usr/local" folders.
-```
+```shell
 cp src/lib/libmarblewidget.so* /usr/local/lib
 ```
 
-Copy mable plugins to the folder "/usr/local/bin/marble".
-```
+Copy marble plugins to the folder "/usr/local/bin/marble".
+```shell
 mkdir -p /usr/local/bin/marble 
 cp -u src/plugins/network/qnam/libQNamNetworkPlugin.so /usr/local/bin/marble
 cp -u src/plugins/render/compass/libCompassFloatItem.so /usr/local/bin/marble 
@@ -66,6 +64,7 @@ cp -u src/plugins/render/weather/libWeather.so /usr/local/bin/marble
 cp -u src/plugins/render/wikipedia/libWikipedia.so /usr/local/bin/marble
 ```
 
-Once the Marble library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing SQLite for Linux](InstallingSQLiteForLinux.md).
+Once the Marble library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing SQLite for Linux](Installing SQLite For Linux).
 
-[Linux Configuration](InstallingForLinux.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
