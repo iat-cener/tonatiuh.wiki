@@ -1,6 +1,6 @@
-# Introduction #
+[[images/eclipse/eclipseIcon.png]]
 
-Eclipse is an open source community whose projects are focus on building an extensible development platform, runtimes and application frameworks for building, deploying and managing software across the entire software lifecycle.
+Eclipse is an open source community whose projects are focus on building an extensible development platform, runtime and application frameworks for building, deploying and managing software across the entire software life cycle.
 
 Here you will find instructions to install the Eclipse Integrated Development Environment for C/C++ Developers and to configure it for the development of Tonatiuh.
 
@@ -22,8 +22,10 @@ On the Eclipse main menu select _"Window"_ and within it _"Preferences"_. This w
 And within the _"Associated editors"_ window, associate this file types with the following programs, respectively:
   * C:\sde\qt\qtbase\bin\designer.exe
 
-|<a href='http://picasaweb.google.com/lh/photo/qsb4_Ia8dQQ4MpdeF904fA?feat=embedwebsite'><img src='http://lh4.ggpht.com/_tmEVMS15i5Y/TLONfbgLfYI/AAAAAAAAAq4/1Yxl6FBiHU8/s400/Eclipse_file_associations.png' height='299' width='400' /></a>|
-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+
+|                [[images/eclipse/Eclipse_file_associations.png]]                        |
+|:---------------------------------------------------------------------------------------|
 | **Figure 1.** View of the Eclipse IDE and the _"Preferences\File Associations"_ dialog.|
 
 ## Configuring the Eclipse IDE for C/C++ Developers for using the MinGW compiler ##
@@ -33,10 +35,12 @@ On the Eclipse main menu select _"Window"_ and within it _"Preferences"_ to disp
   * Under the _"Binary Parsers"_ tab, select only _"PE Windows Parser"_
   * Under the _"Builder Settings"_ tab, uncheck the _"Use default build command"_ and set the build command to _"C:\sde\mingw64\bin\mingw32-make.exe"_
 
-|<a href='http://picasaweb.google.com/lh/photo/qcP4koY_v8m1recaTgl1eQ?feat=embedwebsite'><img src='http://lh6.ggpht.com/_tmEVMS15i5Y/TLOVL9VbXOI/AAAAAAAAArE/fXot1OOJ3M4/s400/Eclipse_makefile_project.png' height='300' width='400' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|                 [[images/eclipse/Eclipse_makefile_project.png]]                       |
+|:--------------------------------------------------------------------------------------|
 | **Figure 2.** View of the Eclipse IDE and the _"Preferences\Makefile Project"_ dialog.|
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing_Subversive.md).
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](Installing Subversive).
 
-[Windows 64 bit Configuration](http://code.google.com/p/tonatiuh/wiki/InstallingForWindows64) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows 64 bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
