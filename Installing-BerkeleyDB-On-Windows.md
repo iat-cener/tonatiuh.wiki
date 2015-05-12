@@ -1,5 +1,3 @@
-## Introduction ##
-
 Oracle Berkeley DB is the industry-leading open source, embeddable database engine that provides developers with fast, reliable, local persistence with zero administration. This library is used in Tonatiuh to implement photon maps plug-ins which can store an arbitrary number of photons.
 
 Here you will find instructions to install the Berkeley DB library in your computer and make this library available for the development of Tonatiuh.
