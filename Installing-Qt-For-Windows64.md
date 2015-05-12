@@ -1,5 +1,4 @@
-# Introduction #
-![http://tonatiuh.googlecode.com/svn/wiki/images/qt/qtLogo.png](http://tonatiuh.googlecode.com/svn/wiki/images/qt/qtLogo.png)
+[[images/qt/qtLogo.png]]
 
 Qt is cross-platform application framework for Graphics User Interface (GUI) development. This application framework is implemented as a set of related libraries. The Qt libraries are used within Tonatiuh to implement the program's GUI, the plug-in architecture, the parallel processing functionality, and the scripting capabilities, among other things.
 
@@ -28,13 +27,13 @@ The third language environment needed to build Qt is Ruby. Download the latest v
 Next step for build Qt is build OpenSSL for MinGW 64-bit. Download sources latest stable edition (current version "openssl-1.0.1e.tar.gz" ) of OpenSSL from the OpenSSL website at [link](https://www.openssl.org/source/)  to "C:\sde\qt\qt5\_deps\openssl-1.0.1e.tar.gz.
 
 Once the sources are downloaded go to this folder and extract files. For that, use msys console (run "C:\sde64\mingw64\msys\msys.bat" ):
-```
+``` shell
 tar -xzvf openssl-1.0.1e.tar.gz
 cd openssl-1.0.1e
 ```
 
 To start compiling and building OpenSSL execute following commands in the shell:
-```
+``` shell
 export PATH=/c/sde/mingw64/bin:$PATH 
 unset MAKE_COMMAND_MAKEFLAGS  
 
@@ -42,7 +41,7 @@ CROSS_COMPILE="x86_64-w64-mingw32-" ./configure --prefix=/c/sde/qt/qt5_deps/open
 ```
 
 Once configuration process has finished execute the commands below to buid the library and install it:
-```
+``` shell
 make depend && make && make install  
 cp /c/sde/qt/qt5_deps/openssl-1.0.1e/dist/bin/*.dll /c/sde/qt/qtbase/bin
 ```
@@ -51,7 +50,7 @@ cp /c/sde/qt/qt5_deps/openssl-1.0.1e/dist/bin/*.dll /c/sde/qt/qtbase/bin
 The ICU library is also required to build Qt.  Download ICU sources("icu4c-52\_1-src.zip") from ["ICU website"](http://download.icu-project.org/files/icu4c/52.1/icu4c-52_1-src.zip) to "C:\sde\qt\qt5\_deps\".
 
 In order to build and install the library open MSYS console ( run "C:\sde\mingw64\msys\msys.bat") and execute the following commands:
-```
+``` shell
 unset MAKE_COMMAND  
 export PATH=/c/sde/mingw64/bin:$PATH 
 cd /c/sde/qt/qt5_deps  
@@ -67,14 +66,14 @@ cp /c/sde/qt/qt5_deps/icu/dist/lib/icu*.dll  /c/sde/qt/qtbase/bin/
 Once OpenSLL and ICU libraries have been build successfully. The Qt build process can start.
 
 In order to avoid configuration errors, before start with the configuration a new file named ".gitignore" must be created in Qt folder, _"C:\sde\qt"_ with the following content:
-```
+``` shell
 Makefile
 .qmake.cache
 .qmake.super
 ```
 
 Copy this folder also in _"C:\sde\qt\qtbase"_. Now, the configuration process can be started. Open Windows command prompt (Cmd-shell) and type:
-```
+``` shell
 cd C:\sde\qt
 set INCLUDE=C:\sde\qt\qt5_deps\icu\dist\include;C:\sde\qt\qt5_deps\openssl-1.0.1e\dist\include
 set LIB=C:\sde\qt\qt5_deps\icu\dist\lib;C:\sde\qt\qt5_deps\openssl-1.0.1e\dist\lib
@@ -85,11 +84,13 @@ set PATH=%CD%\qtbase\bin;%CD%\gnuwin32\bin;C:\sde\mingw64\bin;C:\sde\strawberry\
 configure -debug-and-release -opensource -confirm-license -platform win32-g++ -developer-build -c++11 -icu -opengl desktop -openssl -plugin-sql-odbc -qt-style-windowsxp -qt-style-windowsvista -nomake examples -nomake tests
 ```
 After qt configuration is finished, to build and install qt libraries typing:
-```
+``` shell
 mingw32-make
 mingw32-make install
 ```
 
-The build process may take several hours. Once the Qt libraries and development tools are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](InstallingSimageForWindows64.md)
+The build process may take several hours. Once the Qt libraries and development tools are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](Installing Simage For Windows64)
 
-[Windows 64 Bit Configuration](InstallingForWindows64.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+
+***
+[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
