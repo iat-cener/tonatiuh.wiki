@@ -5,13 +5,13 @@ This tutorial is going to be an introduction to tonatiuh script tool, which will
 
 # Main functions #
 
-The list of functions available for the scripting is defined in the [Script functions page](TonatiuhScriptFunctionsv2.md).
+The list of functions available for the scripting is defined in the [[Script functions page|Script functions]].
 
 # How to use the functions #
 
 Once the script editor window is opened, you can use a function only by typing tonatiuh and then, the name of the function to use. For example:
 
-```
+``` javascript
 tonatiuh.New(); //Creates a new file
 tonatiuh.!CreateShape("Cone"); //Creates a cone.
 ```
@@ -26,7 +26,7 @@ To explain more in detail the script funcionality we are going to develop <a hre
 The tower is the element in which surface will be fixed the target frame. It will have 130 meters height.
 To build it, click Automation-->Script Editor to open the script editor window and, please,type:
 
-```
+``` javascript
 //Star with an empty system 
 tonatiuh.New(); 
  
@@ -79,7 +79,7 @@ As soon as those lines were typed, please, click Run button and the tower will b
 Now, continue modeling, in that case, with the receiver. This shape will receive the whole rays reflected on the heliostats field. (The field will be created later). It will be a 20m x 20 m square.
 So the following piece of code will create it:
 
-```
+``` javascript
 //Select Tower node to create the target
 tonatiuh.SelectNode( "//SunNode/RootNode/Tower" ); 
 tonatiuh.CreateGroupNode();  
@@ -121,7 +121,7 @@ tonatiuh.SetValue( targetShapeceNode, "height", "10");
 Once the tower and the target are created, it is time to create the heliostats field. We want to create a 20 rows x 25 columns shape of heliostats. In this case, the centers of the facets of two adjacent heliostats located in a row, or column, is 5.5 meters.
 All the heliostats has the same geometry and, therefore, we are going to use the same heliostat surface for all the heliostats. We are going to create only one and create a link to this heliostat for the rest.
 
-```
+``` javascript
 //Creates a node for heliostat field
 
 //Create a variable with the path
@@ -225,18 +225,18 @@ Now we have the whole system created.
   * We decided that we want to simulate 1000000 rays. To do that, type:  tonatiuh.SetRaysPerIteration(1000000);
 
   * Now we need to define the sun. A default sun shape can be created one of the following lines:
-```
+``` javascript
  tonatiuh.SetSunshape("Buie_Sunshape");  //define a Buie_sunshape type
  tonatiuh.SetSunshape("Pillbox_Sunshape"); // define a Pillbox_sunshape type
 ```
-> In the tutorial a Pillbox sunshape is used. So, we are goin to define the sunshape and its parameters:
-```
+  * In the tutorial a Pillbox sunshape is used. So, we are goin to define the sunshape and its parameters:
+``` javascript
 tonatiuh.SetSunshape( "Pillbox_Sunshape" );
 tonatiuh.SetSunshapeParameter( "irradiance", "920" );
 tonatiuh.SetSunshapeParameter( "thetaMax", "0.00465" );
-```
+``` 
   * If we want to change the sun azimuth and zenith we have two ways to do it:
-```
+``` javascript
 tonatiuh.ChangeSunPosition(123,25); //Set the azimuth to 123 and zenith to 25
 
 tonatiuh.ChangeSunPosition(2010, 12, 11, 10, 0, 0, 35.5, -5.23 ); 
@@ -244,13 +244,13 @@ tonatiuh.ChangeSunPosition(2010, 12, 11, 10, 0, 0, 35.5, -5.23 );
 //which coordinates are (35.5,-5.23) and date is 11/12/2010 at 10:00:00AM.
 ```
 
-> In the turorial the sun is positioned to azimuth 0º and elevation 90º:
-```
+  * In the tutorial the sun is positioned to azimuth 0º and elevation 90º:
+``` javascript 
  tonatiuh.ChangeSunPosition( 0, 90 );
 ```
 
   * Next, we are going to use some of the functions to configure a simulation. This simulation traces 2000000 rays and saves target data to binary file.
-```
+``` javascript 
 /*Define ray tracing options*/ 
 //Number of rays to trace into each iteration 
 tonatiuh.SetRaysPerIteration( 2000000  ); 
@@ -295,9 +295,15 @@ After run this script the tower system will be created and simulated for defined
 
 Tonatiuh script is based on ECMAScript specification and has
 default options implemented. To know more about them, you can find detailed information about by
-following this link: http://developer.qt.nokia.com/doc/qt-4.7/ecmascript.html
-or better this one: http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf
+following this link: 
+
+[http://developer.qt.nokia.com/doc/qt-4.7/ecmascript.html](http://developer.qt.nokia.com/doc/qt-4.7/ecmascript.html)
+
+or better this one: 
+
+[http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf](http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf)
 
 This is the end of the tutorial. If anybody has any doubts or experiences any problem, please report it here or in <a href='http://groups.google.com/group/tonatiuh-raytracer'>Tonatiuh discussion forum</a>.
 
-[Tutorials](Tutorials.md) | | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[Tutorials]] | [[Wiki Home|Home]]

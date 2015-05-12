@@ -6,7 +6,7 @@ Here you will find instructions to carry out this first and important step towar
 
 # Details #
 
-Download the latest version of the MinGW installer. To do it, click on the following [link](http://sourceforge.net/projects/mingw/) to go to the webpage of the MinGW project website at SourceForge. Once you reach the webpage, click on the large green button labeled "Download" (see Figure 1). This will start the downloading of the MinGW installer. When prompted if to open or to store the file in your computer, select the appropriate option to store file on your computer.
+Download the latest version of the MinGW installer. To do it, click on the following [link](http://sourceforge.net/projects/mingw/) to go to the webpage of the MinGW project website at SourceForge. Once you reach the webpage, click on the large green button labelled "Download" (see Figure 1). This will start the downloading of the MinGW installer. When prompted if to open or to store the file in your computer, select the appropriate option to store file on your computer.
 
 
 |<a href='https://picasaweb.google.com/lh/photo/7fQEZquqdmkb04TyqtIJB-hPzBptKnN6WXkW8rDyw9U?feat=directlink'><img src='https://lh6.googleusercontent.com/-SIFnx5V_H18/ThqyVa4CjAI/AAAAAAAAAJY/aGEpPaFSQ98/s400/MinGWForWindows.png' /></a>|

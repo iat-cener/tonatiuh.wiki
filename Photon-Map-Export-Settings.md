@@ -3,7 +3,7 @@ Tonatiuh generates a large amount of information when a simulation is executed. 
 <table>
 <tr>
 <td align='center'>
-<a href='https://picasaweb.google.com/lh/photo/ePHGFGVq3Mb9qjJtIxV6XdMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh6.googleusercontent.com/-AdNRZ4lRVCs/UsWFLSdXtII/AAAAAAAAAXo/WCj8e_XUpxY/s400/ExportSettingsDialog.png' height='400' width='397' /></a>
+[[images/userguide/ExportSettingsDialog.png]]
 </td>
 </tr>
 <tr>

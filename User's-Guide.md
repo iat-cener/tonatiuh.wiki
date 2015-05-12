@@ -5,7 +5,7 @@ This guide provide instructions for getting started with Tonatiuh:
   * [System Environment](TonatiuhSceneEnvironment)
   * [Configuring the ray tracer](Configuring the ray tracer)
   * [Configuring export settings](Photon Map Export Settings)
-  * [Script functions](TonatiuhScriptFunctionsv2)
+  * [Script functions](Script functions)
   * [Tutorials](Tutorials)
 
 ***

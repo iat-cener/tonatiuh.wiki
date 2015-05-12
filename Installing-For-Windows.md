@@ -1,5 +1,3 @@
-# Introduction #
-
 To be able to develop Tonatiuh under Windows XP, Windows Vista or Windows 7, you need to install the MSYS shell environment, the MinGW C++ compiler, and a series of libraries. You will also need to install and configure an Integrated Development Environment, and the ancillary libraries and software infrastructure needed to automatize the generation of the program's documentation, to do unit testing and continuous integration.
 
 Here you will find and overview of the overall process, together with links to the detailed instructions needed to execute every step of the process.
@@ -9,7 +7,7 @@ Here you will find and overview of the overall process, together with links to t
 To be able to develop Tonatiuh under Windows you need to:
 
   * Install the appropriate compilation and linking environment.
-    * [Installing MinGW and MSYS](InstallingMinGWForWindows)
+    * [Installing MinGW and MSYS](Installing MinGW For Windows)
 
   * Install the third-party libraries needed by the program.
     * [Installing Qt](InstallingQtForWindows)
@@ -33,5 +31,5 @@ To be able to develop Tonatiuh under Windows you need to:
     * [Install GoogleTest](InstallingGoogleTestForWindows)
 
 
-
+***
 [[Developer's Guide]] | [[Wiki Home|Home]]
