@@ -86,7 +86,7 @@ make install
 
 The installation process may take some time. At the end of the installation process, the SoQt dynamic library _"libSoQt-20.dll"_ and the file _"soqt-config"_ will be installed at the folder _"C:\sde\MinGW\msys\local\bin"_ and the SoQt library files "libSoQt.dll.a" and "libSoQt.la" will be installed at the folder _"C:\sde\MinGW\msys\local\lib"_. In addition, the file _"SoQt.pc"_ will be installed at the folder _"C:\sde\MinGW\msys\local\lib\pkgconfig"_ and the necessary include files will be installed at the folders _"C:\sde\MinGW\msys\local\include"_ and _"C:\sde\MinGW\msys\local\include\Inventor"_.
 
-Once the SoQt library is installed the next step is to install the SQLite library. To do it, follow the instructions in the following wiki page: [Installing SQLite](InstallingSQLiteForWindows64.md).
+Once the SoQt library is installed the next step is to install the SQLite library. To do it, follow the instructions in the following wiki page: [Installing SQLite](Installing SQLite For Windows64).
 
 ***
 [Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
