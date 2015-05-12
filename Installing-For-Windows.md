@@ -7,7 +7,7 @@ Here you will find and overview of the overall process, together with links to t
 To be able to develop Tonatiuh under Windows you need to:
 
   * Install the appropriate compilation and linking environment.
-    * [Installing MinGW and MSYS](InstallingMinGWForWindows)
+    * [Installing MinGW and MSYS](Installing MinGW For Windows)
 
   * Install the third-party libraries needed by the program.
     * [Installing Qt](InstallingQtForWindows)
