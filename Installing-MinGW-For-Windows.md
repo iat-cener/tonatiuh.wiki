@@ -31,21 +31,22 @@ During the execution of the installer do the following:
     * _"A Basic MinGW Installation"_
     * _"The GNU C++ Compiler"_,
     * _"A Basic MSYS Installation"_
-|<a href='https://picasaweb.google.com/lh/photo/QlT0ac2be5bYlgEK_ZjHpdMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh5.googleusercontent.com/-F9UZ0Su8xWc/Up7WV7Q3mTI/AAAAAAAAAQs/14ndwsbCnqo/s400/MinGWInstall4.png' height='236' width='400' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/MinGW/MinGWInstall3.png]]|
+|:------------------------------------------------|
 | **Figure 4.** MinGW Installation Manager dialog.|
 
 After the installation is completed, open a MSYS shell console at _"C:\sde\MinGW\msys\1.0\msys.bat"_ and type:
-```
+``` shell
 sh /postinstall/pi.sh
 ```
   * Type _"y"_ to continue with the installation.
   * Type _"y"_ to say that MinGW is installed.
   * Enter _"c:/sde/MinGW"_ as the MinGW installation location.
 
-By instructing the MSYS and MinGW installer to create the directory _"C:\sde\MinGW"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is succesfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
+By instructing the MSYS and MinGW installer to create the directory _"C:\sde\MinGW"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is successfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
 
-Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wike page: [InstallingQtForWindows](InstallingQtForWindows.md).
+Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wiki page: [[Installing Qt For Windows]].
 
 ***
 [Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
