@@ -9,25 +9,25 @@ Here you will find and overview of the overall process, together with links to t
 To be able to develop Tonatiuh under Windows 64 Bit you need to:
 
   * Install the appropriate compilation and linking environment.
-    * [Installing MinGW 64 Bit and MSYS](InstallingMinGWForWindows64.md)
+    * [Installing MinGW 64 Bit and MSYS](InstallingMinGWForWindows64)
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](InstallingQtForWindows64.md)
-    * [Installing Simage](InstallingSimageForWindows64.md)
-    * [Installing Coin3D](InstallingCoin3DForWindows64.md)
-    * [Installing SoQt](InstallingSoQt64.md)
-    * [Installing Marble ](InstallingMarbleForWindows64.md)
-    * [Installing SQLite](InstallingSQLiteForWindows64.md)
-    * [Install GoogleTest](InstallingGoogleTestForWindows64.md)
+    * [Installing Qt](InstallingQtForWindows64)
+    * [Installing Simage](InstallingSimageForWindows64)
+    * [Installing Coin3D](InstallingCoin3DForWindows64)
+    * [Installing SoQt](InstallingSoQt64)
+    * [Installing Marble ](InstallingMarbleForWindows64)
+    * [Installing SQLite](InstallingSQLiteForWindows64)
+    * [Install GoogleTest](InstallingGoogleTestForWindows64)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForWindows64.md)
-    * [Installing Subversive](Installing_Subversive.md)
-    * [Building Tonatiuh and plugins](BuildingTonatiuhUnderWindows64.md)
-    * [Debugging Tonatiuh with Eclipse](DebuggingTonatiuhOnWindiows.md)
+    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForWindows64)
+    * [Installing Subversive](Installing_Subversive)
+    * [Building Tonatiuh and plugins](BuildingTonatiuhUnderWindows64)
+    * [Debugging Tonatiuh with Eclipse](DebuggingTonatiuhOnWindiows)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](InstallingDoxygenForWindows.md)
+    * [Installing Doxygen](InstallingDoxygenForWindows)
 
-
-[Developer's Guide](http://code.google.com/p/tonatiuh/wiki/DevelopersGuide) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[Developer's Guide]] | [[Wiki Home|Home]]
