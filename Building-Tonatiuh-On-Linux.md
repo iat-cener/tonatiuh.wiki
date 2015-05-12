@@ -25,4 +25,5 @@ First, build Tonatiuh.
     * Build command: make
   * To generate Makefile run "qmake". When the qmake command finishes run "all".
 
-[Linux Configuration](InstallingForLinux.md) | [Developer's Guide](http://code.google.com/p/tonatiuh/wiki/DevelopersGuide) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Linux Configuration](Installing For Linux) | [[Developer's Guide]] | [[Wiki Home|Home]]
