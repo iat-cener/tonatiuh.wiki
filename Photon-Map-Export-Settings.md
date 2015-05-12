@@ -1,5 +1,3 @@
-# Photon Map Export Settings #
-
 Tonatiuh generates a large amount of information when a simulation is executed. However, the user may not need all this information and consequently some of the information can be discarded. Tonatiuh, before start a simulation, asks what data the user want to save for the analysis.
 
 <table>
@@ -47,5 +45,5 @@ The data that can be saved about each photon is the following:
   * _**Surface Side**_: surface side identifier where the intersection has been given.
   * _**Photon Previous and Next identifiers**_: Identifier of the photon of the previous/next photon in the ray path.
 
-
-[User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[User's Guide]] | [[Wiki Home|Home]]
