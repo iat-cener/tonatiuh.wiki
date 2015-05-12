@@ -9,25 +9,25 @@ Here you will find and overview of the overall process, together with links to t
 To be able to develop Tonatiuh under Windows 64 Bit you need to:
 
   * Install the appropriate compilation and linking environment.
-    * [Installing MinGW 64 Bit and MSYS](InstallingMinGWForWindows64)
+    * [Installing MinGW 64 Bit and MSYS](Installing MinGW For Windows64)
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](InstallingQtForWindows64)
-    * [Installing Simage](InstallingSimageForWindows64)
-    * [Installing Coin3D](InstallingCoin3DForWindows64)
-    * [Installing SoQt](InstallingSoQt64)
-    * [Installing Marble ](InstallingMarbleForWindows64)
-    * [Installing SQLite](InstallingSQLiteForWindows64)
-    * [Install GoogleTest](InstallingGoogleTestForWindows64)
+    * [Installing Qt](Installing Qt For Windows64)
+    * [Installing Simage](Installing Simage For Windows64)
+    * [Installing Coin3D](Installing Coin3D For Windows64)
+    * [Installing SoQt](Installing SoQt64)
+    * [Installing Marble ](Installing Marble For Windows64)
+    * [Installing SQLite](Installing SQLite For Windows64)
+    * [Install GoogleTest](Installing GoogleTest For Windows64)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForWindows64)
-    * [Installing Subversive](Installing_Subversive)
-    * [Building Tonatiuh and plugins](BuildingTonatiuhUnderWindows64)
-    * [Debugging Tonatiuh with Eclipse](DebuggingTonatiuhOnWindiows)
+    * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows64)
+    * [Installing Subversive](Installing Subversive)
+    * [Building Tonatiuh and plugins](Building Tonatiuh Under Windows64)
+    * [Debugging Tonatiuh with Eclipse](Debugging Tonatiuh On Windows)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](InstallingDoxygenForWindows)
+    * [Installing Doxygen](Installing Doxygen For Windows)
 
 ***
 [[Developer's Guide]] | [[Wiki Home|Home]]

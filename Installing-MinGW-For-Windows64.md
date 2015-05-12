@@ -16,8 +16,9 @@ Once the MinGW is in your PC, right-click upon it to extract its content. Move o
 ## Installing the MSYS ##
 Now, to download MSYS Environment go to the following [link](http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/msys+7za+wget+svn+git+mercurial+cvs-rev11.7z/download) to download the version recommended by Qt. After the download is finished, extract it to  "C:\sde\mingw64".
 
-By instructing the MSYS and MinGW installer to create the directory _"C:\sde\mingw64"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is succesfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
+By instructing the MSYS and MinGW installer to create the directory _"C:\sde\mingw64"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is successfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
 
-Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wike page: [Installing Qt](InstallingQtForWindows64.md).
+Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wiki page: [Installing Qt](Installing Qt For Windows64).
 
-[Windows 64 Bit Configuration](InstallingForWindows64.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
