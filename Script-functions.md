@@ -114,4 +114,4 @@ a
 In the [[Tutorials]] section there is an example of how use this functions to create a tower system a simulate it. Go to [Small heliostats Tower using script](TutorialSmallHeliostatsTowerUsingScriptv2).
 
 ***
-[User Guide](UsersGuide.md)| [[Wiki Home|Home]]
+[User Guide](UsersGuide.md) | [[Wiki Home|Home]]
