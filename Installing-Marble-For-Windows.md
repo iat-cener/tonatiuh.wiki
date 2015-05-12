@@ -7,8 +7,9 @@ Here you will find instructions to install the Marble library in your computer a
 ## CMake ##
 To compile Marble you need CMake -a cross-platform make. To obtain it follow this [link](http://www.cmake.org/cmake/resources/software.html) to go to the CMake webpage. Once you reach de webpage, click on the link titled _"cmake-2.8.12.1-win32-x86.exe"_, which is the CMake binary installer for Windows (see Figure 1). This will start the downloading of the CMake installer. When prompted, select the appropriate option to store the excutable file in your computer. Then, left-click twice on the installer and install CMake at the folder _"C:\sde\CMake"_.
 
-|<a href='https://picasaweb.google.com/lh/photo/iTHC8hGDk8Nj-ypClgbkFNMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh5.googleusercontent.com/-eSKy-5rJv-w/UqAll_6x0WI/AAAAAAAAAUs/eeLavPXob04/s400/CMakeDownload.png' height='287' width='400' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|     [[images/marble/CMakeDownload.png]]   |
+|:------------------------------------------|
 | **Figure 1.** View of the "CMake" webpage.|
 
 
@@ -24,7 +25,7 @@ Now, you need to download the latest stable version of the [Marble](http://marbl
 
 Click _"Clone"_ to start the code download process. Before start with the compilation, it is necessary to do some changes in the code to avoid some compilation errors:
   * File _"src/CMakeLists.txt"_: Go to the line 57 and delete
-```
+``` cmake
 # FIXME: The original QT4_ADD_RESOURCES should be extended to support this filetype too
 #
 # QT4_ADD_RESOURCE2(outfiles inputfile ... )
@@ -58,7 +59,7 @@ ENDMACRO (QT4_ADD_RESOURCES2)
 ENDIF(MINGW)
 ```
   * File _"src/apps/marble-qt/CMakeLists.txt"_: go to the line 5 and delete
-```
+``` cmake
 if(MSVC)
   set(marble_SRCS ${marble_SRCS} marble.rc)
 endif(MSVC)
@@ -68,7 +69,7 @@ if(MINGW)
 endif(MINGW)
 ```
   * File _"src/apps/marble-ui/CMakeLists.txt"_: go to line 4 and delete
-```
+``` cmake
 if(MSVC)
   set(marble_SRCS ${marble_SRCS} marble.qrc)
 endif(MSVC)
@@ -80,39 +81,39 @@ endif(MINGW)
 
 
 After doing these changes in the marble source code, using the MSYS shell navigate to the marble directory just created in your computer and type:
-```
+``` shell
 export QTDIR=/c/sde/Qt/Desktop/Qt/version/mingw
 export PATH=$QTDIR/bin:$PATH:/c/sde/CMake/bin
 ```
 
 The command to create Makefiles on release mode is:
-```
+``` shell
 $ cmake -G"MSYS Makefiles" -DQTONLY=ON -DCMAKE_INSTALL_PREFIX=. -DPACKAGE_ROOT_PREFIX=. -DCMAKE_BUILD_TYPE=Release ../marble
 ```
 
 Then,
-```
-make
+``` shell
+make 
 make install
 ```
 
 Copy Marble include files to the folder "/local/include/marble".
-```
+``` shell
 $ cp -r include/marble /usr/local/include
 ```
 Copy executable files to the folder "/local/local/bin".
-```
+``` shell
 cp src/marble.exe /usr/local/bin
 cp src/tilecreator/tilecreator.exe /usr/local/bin
 cp src/lib/geodatatest.exe /usr/local/bin
 ```
 Copy main library files to the appropriate "/usr/local" folders.
-```
+``` shell 
 cp src/lib/marble/libmarblewidget.dll /usr/local/bin
 cp src/lib/marble/libmarblewidget.dll.a /usr/local/lib
 ```
 Copy Marble plugins to the folder "/usr/local/bin/marble".
-```
+``` shell
 mkdir -p /usr/local/bin/marble
 cp src/plugins/network/qnam/libQNamNetworkPlugin.dll /usr/local/bin/marble
 cp src/plugins/render/compass/libCompassFloatItem.dll /usr/local/bin/marble 
@@ -129,6 +130,7 @@ cp src/plugins/render/wikipedia/libWikipedia.dll /usr/local/bin/marble
 ```
 At the end of the process, the Marble dynamic library _"libmarblewidget.dll"_ and the programs _"marble.exe"_ and _"tilecreator.exe"_ will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\bin"_. The plugins _"ibCompassFloatItem.dll"_, _"libCrosshairsPlugin.dll"_, _"libGeoRendererPlugin.dll"_, _"libMapScaleFloatItem.dll"_, _"libNavigationFloatItem.dll"_, _"libOverviewMap.dll"_, and _"libStarsPlugin.dll"_ will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\bin\marble"_ and the Marble library file "libmarblewidget.dll.a" will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\lib"_. In addition, the necessary include files will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\include\marble"_.
 
-Once the Marble library is installed the next step is to install the SQLite. To do it, follow the instructions in the following wiki page: [Installing SQLite](InstallingQSLiteForWindows.md)
+Once the Marble library is installed the next step is to install the SQLite. To do it, follow the instructions in the following wiki page: [Installing SQLite](Installing SQLite For Windows)
 
-[Windows Configuration](InstallingForWindows.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
