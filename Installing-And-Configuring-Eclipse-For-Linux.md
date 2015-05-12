@@ -1,7 +1,6 @@
-# Introduction #
-![http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/eclipseIcon.png](http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/eclipseIcon.png)
+[[images/eclipse/eclipseIcon.png]]
 
-Eclipse is an open source community whose projects are focus on building an extensible development platform, runtimes and application frameworks for building, deploying and managing software across the entire software lifecycle.
+Eclipse is an open source community whose projects are focus on building an extensible development platform, runtime and application frameworks for building, deploying and managing software across the entire software life cycle.
 
 Here you will find instructions to install the Eclipse Integrated Development Environment for C/C++ Developers and to configure it for the development of Tonatiuh.
 
@@ -22,11 +21,14 @@ And within the _"Associated editors"_ window, associate this file types with the
   * /usr/local/Trolltech/Qt-4.7.0/bin/designer
   * /usr/local/Trolltech/Qt-4.7.0//bin/linguist
 
-|<a href='http://picasaweb.google.com/lh/photo/qsb4_Ia8dQQ4MpdeF904fA?feat=embedwebsite'><img src='http://lh4.ggpht.com/_tmEVMS15i5Y/TLONfbgLfYI/AAAAAAAAAq4/1Yxl6FBiHU8/s400/Eclipse_file_associations.png' height='299' width='400' /></a>|
-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+
+|[[images/eclipse/Eclipse_file_associations.png]]|
+|:---------------------------------------------------------------------------------------|
 | **Figure 1.** View of the Eclipse IDE and the _"Preferences\File Associations"_ dialog.|
 
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing_Subversive.md).
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](Installing Subversive).
 
-[Linux Configuration](InstallingForLinux.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Linux Configuration](Installing For Linux ) | [[Wiki Home|Home]]
