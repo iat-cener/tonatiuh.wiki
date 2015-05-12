@@ -40,4 +40,5 @@ The following images show the scheme to identify this parameters:
 </tr>
 </table>
 
-[Type of Nodes](TonatiuhNodeTypesDescription.md) | [User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Type of Nodes](TonatiuhNodeTypesDescription) | [[User's Guide]] | [[Wiki Home|Home]]
