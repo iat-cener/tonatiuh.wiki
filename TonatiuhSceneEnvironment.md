@@ -24,5 +24,5 @@ Tonatiuh has the following models implemented:
   * "VantHull Transmissivity"
   * "VittitoeBiggs Transmissivity"
 
-
-[User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[User's Guide]] | [[Wiki Home|Home]]

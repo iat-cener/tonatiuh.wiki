@@ -32,13 +32,16 @@ The following images show the scheme to identify this parameters:
 
 <table cellspacing='0' border='red 5px solid'>
 <tr>
-<td><a href='https://picasaweb.google.com/lh/photo/N8FHxMo-j51HdTKlzgxUUtMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh5.googleusercontent.com/-uu-fGgpLfAc/Up8YfOG1eLI/AAAAAAAAAUE/Kit5gbIqqdI/s400/SchemaAsymmetricCPC1.png' height='269' width='400' /></a> </td>
-<td><a href='https://picasaweb.google.com/lh/photo/v5uUS4A3xOv7sP2r-hi8d9MTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh3.googleusercontent.com/-QyXyB4uhnL8/Up8Y-IunwsI/AAAAAAAAAUM/7aDI-8aHtgg/s400/SchemaAsymmetricCPC2.png' height='276' width='400' /></a></td>
+<td> [[images/userguide/shapes/SchemaAsymmetricCPC1.png]] </td>
+<td> [[images/userguide/shapes/SchemaAsymmetricCPC2.png]] </td>
 </tr>
 <tr>
-<td align='center'><b>Figure 2.</b> Trough Asymmetric CPC scheme.</td>
+<td colspan=2 align='center'><b>Figure 2.</b> Trough Asymmetric CPC scheme.</td>
 </tr>
 </table>
+
+
+
 
 ***
 [Type of Nodes](Node types description) | [[User's Guide]] | [[Wiki Home|Home]]

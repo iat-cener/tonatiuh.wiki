@@ -9,4 +9,5 @@ The trumpet is rotational hyperbolic concentrator. The hyperbola is rotated arou
 </table>
 
 
+***
 [[Type of Nodes|Node types description]] | [[User's Guide]] | [[Wiki Home|Home]]
