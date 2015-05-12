@@ -25,7 +25,7 @@ The following links will guide the developer through all the process:
     * [Installing Doxygen](Installing Doxygen For Mac)
 
   * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](Installing GoolgeTest ForMac)
+    * [Install GoogleTest](Installing GoolgeTest For Mac)
 
 ***
 [[Developer's Guide]] | [[Wiki Home|Home]]
