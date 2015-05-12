@@ -4,84 +4,84 @@ Tonatiuh has de capability to design and run the simulations using the scripting
 
 Those are the functions to develop a system by scripting. They are explained following an alphabetic order:
 
-  * **AddExportSurfaceURL( QString nodeURL )** : Adds the surface with the URL _nodeURL_ to the export surfaces list. The _nodeURL_ is the tree nodes names starting form the root ("\\SunNode\ROOTNODENAME ", where ROOTNODENAME is the name of the root node in the scene ) to the surface node ( the node that contains the surface shape and material).
+  * **`AddExportSurfaceURL( QString nodeURL )`** : Adds the surface with the URL _nodeURL_ to the export surfaces list. The _nodeURL_ is the tree nodes names starting form the root ("\\SunNode\ROOTNODENAME ", where ROOTNODENAME is the name of the root node in the scene ) to the surface node ( the node that contains the surface shape and material).
+a
+  * **`ChangeSunPosition(double azimuth, double elevation)`**: Sets the sun azimuth and sun elevation to those new values. The sun will be automatically  updated.
 
-  * **ChangeSunPosition(double azimuth, double elevation)**: Sets the sun azimuth and sun elevation to those new values. The sun will be automatically  updated.
+  * **`ChangeSunPosition( int year, int month, int day, double hours, double minutes, double seconds, double latitude, double longitude )`**: Changes the sun position to the position defined for a location ( `latitude` and `longitude` in degrees) and for the time in UT.
 
-  * **ChangeSunPosition( int year, int month, int day, double hours, double minutes, double seconds, double latitude, double longitude )**: Changes the sun position to the position defined for a location ( latitude and _longitude_ in degrees) and for the time in UT.
+  * **`Copy()`**: Copies the selected node to the clipboard.
 
-  * **Copy()**: Copies the selected node to the clipboard.
+  * **`Copy( QString nodeURL )`**: Copies the node defined by `nodeURL` to the clipboard.
 
-  * **Copy( QString nodeURL )**: Copies the node defined by _nodeURL_ to the clipboard.
+  * **`CreateGroupNode()`**: Creates a separator node as a child of current selected node.
 
-  * **CreateGroupNode()**: Creates a separator node as a child of current selected node.
+  * **`CreateAnalyzerNode()`**: Creates an analyzer node as a child of current selected node.
 
-  * **CreateAnalyzerNode()**: Creates an analyzer node as a child of current selected node.
+  * **`CreateMaterial( QString materialType )`**: Creates material node of type `materialType` as a child of current selected node.
 
-  * **CreateMaterial( QString materialType )**: Creates material node of type _materialType_ as a child of current selected node.
+  * **`CreateShape( QString shapeType )`**: Creates a new shape node of type `shapeType` as a child of current selected node.
 
-  * _CreateShape( QString shapeType )_: Creates a new shape node of type _shapeType_ as a child of current selected node.
+  * **`CreateSurfaceNode()`**: Creates a Surface node as a child of current selected node.
 
-  * **CreateSurfaceNode()**: Creates a Surface node as a child of current selected node.
+  * **`CreateTracker( QString trackerType )`**: Creates a new tracker of type `trackerType` as child of the current selected node.
 
-  * **CreateTracker( QString trackerType )**: Creates a new tracker of type _trackerType_ as child of the current selected node.
+  * **`Cut()`**: Cuts the selected node and saves it at the clipboard.
 
-  * **Cut()**: Cuts the selected node and saves it at the clipboard.
+  * **`Cut( QString nodeURL )`**: Cuts the node defined as `nodeURL` and saves it at the clipboard.
 
-  * **Cut( QString nodeURL )**: Cuts the node defined as _nodeURL_ and saves it at the clipboard.
+  * **`Delete()`**: Deletes selected node.
 
-  * **Delele()**: Deletes selected node.
+  * **`Delete( QString nodeURL )`**: Deletes the node defined as `nodeURL` and the children of this node form the scene.
 
-  * **Delete( QString nodeURL )**: Deletes the node defined as _nodeURL_ and the childreon of this node form the scene.
+  * **`InsertFileComponent( QString componentFileName )`**: Inserts as a child of the selected node the Tonatiuh component saved at the file `componentFileName`.
 
-  * **InsertFileComponent( QString componentFileName )**: Inserts as a child of the selected node the Tonatiuh component saved at the file _componentFileName_.
+  * **`New()`**: Opens an empty Tonatiuh scene.
 
-  * **New()**: Opens an empty Tonatiuh scene.
+  * **`Open( QString fileName )`**: Opens the `fileName` file.
 
-  * **Open( QString fileName )**: Opens the _fileName_ file.
+  * **`Paste( QString nodeURL, QString pasteType )`**: Pastes the node allocated on the clipboard as a child of `nodeURL`. The second argument, `pasteType`, indicates the type of paste, `Shared` or `Copied`.
 
-  * **Paste( QString nodeURL, QString pasteType )**: Pastes the node allocated on the clipboard as a child of _nodeURL_. The second argument, _pasteType_, indicates the type of paste, _Shared_ or _Copied_.
+  * **`PasteCopy()`**: Pastes the node allocated on the clipboard as a new child of the selected node.
 
-  * **PasteCopy()**: Pastes the node allocated on the clipboard as a new child of the selected node.
+  * **`PasteLink()`**: Pastes the node allocated on the clipboard as a child of the selected node. Instead a new node, this function creates a new pointer to the physical node.
 
-  * **PasteLink()**: Pastes the node allocated on the clipboard as a child of the selected node. Instead a new node, this function creates a new pointer to the physical node.
+  * **`Run()`**: Runs the ray tracer for the current scene.
 
-  * **Run()**: Runs the ray tracer for the current scene.
+  * **`ResetAnalyzerValues()`**: Resets analyzer values.
 
-  * **ResetAnalyzerValues()**: Resets analyzer values.
+  * **`SaveAs( QString fileName )`**: Saves the current system into `fileName`.
 
-  * **SaveAs( QString fileName )**: Saves the current system into _fileName_.
+  * **`SelectNode( QString nodeURL )`**: Selects the `nodeURL`.
 
-  * **SelectNode( QString nodeURL )**: Selects the _nodeURL_.
+  * **`SetAimingPointAbsolute()`**: Sets the _AimingPoint_ parameter value to _Absolute_ value.
 
-  * **SetAimingPointAbsolute()**: Sets the _AimingPoint_ parameter value to _Absolute_ value.
+  * **`SetAimingPointRelative()`**: Sets the _AimingPoint_ parameter value to _Relative_ value.
 
-  * **SetAimingPointRelative()**: Sets the _AimingPoint_ parameter value to _Relative_ value.
+  * **`SetExportAllPhotonMap()`**: Sets to save all intersection photons.
 
-  * **SetExportAllPhotonMap()**: Sets to save all intersection photons.
+  * **`SetExportCoordinates( bool enabled, bool global )`**: If `enabled` is `false` the photons coordintates will not be saved into simulations results. Otherwise, the coordinates will be saved into scene coordinates if `global` is `true` or in local coordinates relative to intersection surface.
 
-  * **SetExportCoordinates( bool enabled, bool global )**: If _enabled_ is _false_ the photons coordintates will not be saved into simulations results. Otherwise, the coordinates will be saved into scene coordiantes if _global_ is true or in local coordinates relative to ntersection surface.
+  * **`SetExportIntesectionSurface( bool enabled )`**: If `enabled` is `true` the intersection surface will be saved for all photons. Otherwise, this information will not be saved.
 
-  * **SetExportIntesectionSurface( bool enabled )**: If _enabled_ is _true_ the intersection surface will be saved for all photons. Otherwise, this information will not be saved.
+  * **`SetExportIntesectionSurfaceSide( bool enabled )`**: If `enabled` is `true` the side of the surface where ray has been intersected. Otherwise, this information will not be saved.
 
-  * **SetExportIntesectionSurfaceSide( bool enabled )**: If _enabled_ is _true_ the side of the surface where ray has been intersected. Otherwise, this information will not be saved.
+  * **`SetExportPhotonMapType( QString exportModeType )`**: Sets the export photon type to `exportModeType`. Currently the `SQL_Database`, `Binary_file` and `Not export` are available.
 
-  * **SetExportPhotonMapType( QString exportModeType )**: Sets the export photon type to _exportModeType_. Currently the _"SQL\_Database"_, _"Binary\_file"_ and _"Not export"_ are available.
+  * **`SetExportPreviousNextPhotonID( bool enabled )`**:  If _enabled_ is _true_ the photon previous and next photons ID will be saved. Otherwise, this information will not be saved.
 
-  * **SetExportPreviousNextPhotonID( bool enabled )**:  If _enabled_ is _true_ the photon previous and next photons ID will be saved. Otherwise, this information will not be saved.
+  * **`SetExportTypeParameterValue( QString parameterName, QString parameterValue )`**: Sets to current selected export type parameter called `parameterName` the value `parameterValue`.
+    * For `Binary_file` the parameters are:
+      * "`ExportDirectory`": the directory path to store binary files.
+      * "`ExportFile`": the binary files root name.
+      * "`FileSize`": the maximum photons that can be stored into a file. Use "-1" to save into a one file.
+    * For `SQL_Database` the parameters are:
+      * `ExportDirectory`: the path of directory where the DB will be stored.
+      * `DBFilename`: The file name for the database.
 
-  * **SetExportTypeParameterValue( QString parameterName, QString parameterValue )**: Sets to current selected export type parameter called _parameterName_ the value _parameterValue_.
-    * For _"Binary\_file"_ the parameters are:
-      * "ExportDirectory": the directory path to store binary files.
-      * "ExportFile": the binary files root name.
-      * "FileSize": the maximum photons that can be stored into a file. Use "-1" to save into a one file.
-    * For _"QSL\_Database"_ the parameters are:
-      * "ExportDirectory": the path of directory where the DB will be stored.
-      * "DBFilename": The file name for the database.
+  * **`SetIncreasePhotonMap( bool increase )`**: Decides whether increase the photonMap or not for consecutive ray tracer executions.
 
-  * **SetIncreasePhotonMap( bool increase )**: Decides whether increase the photonMap or not for consecutive ray tracer executions.
-
-  * **SetNodeName( QString nodeName )**: Changes the selected node name to _nodeName_.
+  * **`SetNodeName( QString nodeName )`**: Changes the selected node name to _nodeName_.
 
   * **SetPhotonMapBufferSize( unsigned int nPhotons )**: Sets to _nPhoton_ the maximum number of photons that the photon map can store.
 
