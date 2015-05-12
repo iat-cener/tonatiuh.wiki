@@ -9,22 +9,23 @@ Install and configurate development enviroment
 The following links will guide the developer through all the process:
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](InstallingQtForMac.md)
-    * [Installing Simage](InstallingSimageForMac.md)
-    * [Installing Coin3D](InstallingCoin3DForMac.md)
-    * [Installing SoQt](InstallingSoQtForMac.md)
-    * [Installing Marble](InstallingMarbleForMac.md)
-    * [Installing Berkeley DB](InstallingBerkeleyDBForMac.md)
+    * [Installing Qt](Installing Qt For Mac)
+    * [Installing Simage](Installing Simage For Mac)
+    * [Installing Coin3D](Installing Coin3D For Mac)
+    * [Installing SoQt](Installing SoQt For Mac)
+    * [Installing Marble](Installing Marble For Mac)
+    * [Installing Berkeley DB](Installing BerkeleyDB For Mac)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForMac.md)
-    * [Installing Subversive](Installing_Subversive.md)
-    * [Building Tonatiuh and plugins](BuildingTonatiuhOnMac.md)
+    * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Mac)
+    * [Installing Subversive](Installing Subversive)
+    * [Building Tonatiuh and plugins](Building Tonatiuh On Mac)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](InstallingDoxygenForMac.md)
+    * [Installing Doxygen](Installing Doxygen For Mac)
 
   * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](InstallingGoolgeTestForMac.md)
+    * [Install GoogleTest](Installing GoolgeTest ForMac)
 
-[Developer's Guide](http://code.google.com/p/tonatiuh/wiki/DevelopersGuide) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[Developer's Guide]] | [[Wiki Home|Home]]
