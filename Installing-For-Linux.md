@@ -10,22 +10,22 @@ To be able to develop Tonatiuh under Linux you need to:
   * Install the appropriate compilation and linking environment.
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](InstallingQtForLinux.md)
-    * [Installing Simage](InstallingSimageForLinux.md)
-    * [Installing Coin3D](InstallingCoin3DForLinux.md)
-    * [Installing SoQt](InstallingSoQtForLinux.md)
-    * [Installing Marble](InstallingMarbleForLinux.md)
-    * [Installing SQLite](InstallingSQLiteForLinux.md)
+    * [Installing Qt](Installing Qt For Linux)
+    * [Installing Simage](Installing Simage For Linux)
+    * [Installing Coin3D](Installing Coin3D For Linux)
+    * [Installing SoQt](Installing SoQt For Linux)
+    * [Installing Marble](Installing Marble For Linux)
+    * [Installing SQLite](Installing SQLite For Linux)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForLinux.md)
-    * [Installing Subversive](Installing_Subversive.md)
-    * [Building Tonatiuh and plugins](BuildingTonatiuhOnLinux.md)
+    * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Linux)
+    * [Installing Subversive](Installing Subversive)
+    * [Building Tonatiuh and plugins](Building Tonatiuh On Linux)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](InstallingDoxygenForLinux.md)
+    * [Installing Doxygen](Installing Doxygen For Linux)
 
   * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](InstallingGoogleTestForLinux.md)
+    * [Install GoogleTest](Installing Google Test For Linux)
 
-[Developer's Guide](http://code.google.com/p/tonatiuh/wiki/DevelopersGuide) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[[Developer's Guide]] | [[Wiki Home|Home]]
