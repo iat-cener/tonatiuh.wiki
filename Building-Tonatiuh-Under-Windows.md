@@ -39,9 +39,9 @@ In the _"Candidates for conversion"_ section of the dialog, verify that the fold
 
 Once Tonatiuh is set up as a C++ project within Eclipse, you need to defining several environment variables which are needed by qmake to properly process the many Tonatiuh qt project files (**_.pro_) which are necessary to build Tonatiuh.**
 
-On the C/C++ Eclipse perspective, right-click on the _"TonatiuhProject"_ folder to display the pop-up menu. Go to the bottom of the menu and click on _"Properties"_. This will display the _"Properties for TonatiuhProject"_ dialog. There, on the tree-view at the left, click on the _"C/C++ Build"_ Item to expand it, and then click on the _"Environment"_ sub-item. This will display the _"Environment"_ form-view to the right of the tree-view of the _"Properties for TonatiuhProject"_ dialog.
+On the C/C++ Eclipse perspective, right-click on the _"TonatiuhProject"_ folder to display the pop-up menu. Go to the bottom of the menu and click on _"Properties"_. This will display the _"Properties for TonatiuhProject"_ dialog. There, on the tree-view at the left, click on the _"C/C++ Build"_ item to expand it, and then click on the _"Environment"_ sub-item. This will display the _"Environment"_ form-view to the right of the tree-view of the _"Properties for TonatiuhProject"_ dialog.
 
-To create the new environment variable TDE\_ROOT, first, click on the _"Add..."_ button of the _"Environment"_ form-view to display the _"New variable"_ pop-up dialog, then on this dialog check the _"Add to all configurations"_ option, enter the following information:
+To create the new environment variable TDE_ROOT, first, click on the _"Add..."_ button of the _"Environment"_ form-view to display the _"New variable"_ pop-up dialog, then on this dialog check the _"Add to all configurations"_ option, enter the following information:
 
 ``` 
 Name: TDE_ROOT
@@ -67,17 +67,17 @@ And click the "OK" button.
 
 At the end of the process the "Properties for TonatiuhProject" pop-up dialog, should look like Figure 4.
 
-|<a href='http://picasaweb.google.com/lh/photo/0SVavIM49WiZV73jIm_Giw?feat=embedwebsite'><img src='http://lh6.ggpht.com/_tmEVMS15i5Y/TMC9NZ1grUI/AAAAAAAAAs0/piELeKya_78/s400/Eclipse_PropertiesDialog.png' height='220' width='400' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Figure 4.** _Eclipse C/C++ Environment variables pop-up dialog._|
+|[[images/eclipse/Eclipse_PropertiesDialog.png]]|
+|:------------------------------------------------------------------|
+| **Figure 4.** _Eclipse C/C++ Environment variables pop-up dialog. |
 
-After defining the two environment variables of Tonatiuh needed by qmake, go the tree-like window of the _"Properties for TonatiuhProject"_ dialog and under the _"C/C++ Build"_ item click on the _"Settings" sub-item to display the_"Settings"_form-like view.
-There, select the_"Binary parser"_tab, and within the_"Binary parser:"_section make sure that only the option_"PE Windows Parser"_is checked. Then, click on the_"OK"_button to close the_"Properties for TonatiuhProject"_dialog._
+After defining the two environment variables of Tonatiuh needed by qmake, go the tree-like window of the _"Properties for TonatiuhProject"_ dialog and under the _"C/C++ Build"_ item click on the _"Settings"_ sub-item to display the _"Settings"_ form-like view.
+There, select the _"Binary parser"_ tab, and within the _"Binary parser:"_ section make sure that only the option _"PE Windows Parser"_ is checked. Then, click on the _"OK"_ button to close the _"Properties for TonatiuhProject"_ dialog.
 
 ### Create Make Targets ###
 
 #### qmake ####
-On the Make Target tab, right click on the folder titled "TonatiuhProject"_. Then, on the pop-up menu select_"New..."_. Finally, on the pop-up dialog titled_"Create Make Target"_fill the differend fields as follows:_
+On the Make Target tab, right click on the folder titled "TonatiuhProject"_. Then, on the pop-up menu select _"New..."_. Finally, on the pop-up dialog titled _"Create Make Target"_ fill the different fields as follows:
 
 ```
 Target name: qmake
@@ -122,5 +122,5 @@ qmake TonatiuhProject.pro
 
 Once qmake finishes creating the project Makefiles, double-click on the _"all"_ target in the _"Make Target"_ tab of the _"C/C++"_ Eclipse perspective. This will trigger the building of Tonatiuh and its plug-ins. The process will take a while to execute. If you look at the _"Console"_ of the _"C/C++"_ Eclipse perspective you will see the display of compiler and linking instructions related to compilation and linking of the set of source code files of Tonatiuh and its plug-ins.
 
-
-[Windows Configuration](InstallingForWindows.md) | [Developer's Guide](http://code.google.com/p/tonatiuh/wiki/DevelopersGuide) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows Configuration](Installing For Windows) | [[Developer's Guide]] | [[Wiki Home|Home]]
