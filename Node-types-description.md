@@ -43,7 +43,7 @@ Now, we can use this shapes into Tonatiuh:<br>
 </li><li>Sphere<br>
 </li><li>Spherical polygon<br>
 </li><li>Spherical rectangle<br>
-</li><li>[[ShapeTroughAsymmetricCPC]]
+</li><li>[[Trough Asymmetric CPC]]
 </li><li>Trough CHC<br>
 </li><li>Trough CPC<br>
 </li><li>Trough hyperbola<br>
