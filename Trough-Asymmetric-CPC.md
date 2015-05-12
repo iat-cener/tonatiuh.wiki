@@ -1,11 +1,9 @@
-# Trough Asymmetric CPC #
-
 Here you can find the parameters definition for the Trough Asymmetric CPC concentrator. This geometry concentrates the radiation into a tube, but the tube is not created when the shape is added to Tonatiuh scene.
 
 <table>
 <tr>
 <td align='center'>
-<a href='https://picasaweb.google.com/lh/photo/wxy0SQyzDXgMBFL2GLgEBdMTjNZETYmyPJy0liipFm0?feat=embedwebsite'><img src='https://lh4.googleusercontent.com/-GZGSwlLoE7A/Up8W3yN9IaI/AAAAAAAAAT0/7H_b7cx6juE/s640/TroughAsymmetricCPC.png' height='387' width='640' /></a>
+[[images/userguide/shapes/TroughAsymmetricCPC.png]]
 </td>
 </tr>
 <tr>
@@ -42,4 +40,5 @@ The following images show the scheme to identify this parameters:
 </tr>
 </table>
 
-[Type of Nodes](TonatiuhNodeTypesDescription.md) | [User's Guide](UsersGuide.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Type of Nodes](Node types description) | [[User's Guide]] | [[Wiki Home|Home]]
