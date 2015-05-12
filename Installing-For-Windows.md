@@ -10,25 +10,25 @@ To be able to develop Tonatiuh under Windows you need to:
     * [Installing MinGW and MSYS](Installing MinGW For Windows)
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](InstallingQtForWindows)
-    * [Installing Simage](InstallingSimageForWindows)
-    * [Installing Coin3D](InstallingCoin3DForWindows)
-    * [Installing SoQt](InstallingSoQt)
-    * [Installing Marble ](InstallingMarbleForWindows)
-    * [Installing SQLite](InstallingQSLiteForWindows)
+    * [Installing Qt](Installing Qt For Windows)
+    * [Installing Simage](Installing Simage For Windows)
+    * [Installing Coin3D](Installing Coin3D For Windows)
+    * [Installing SoQt](Installing SoQt)
+    * [Installing Marble](Installing Marble For Windows)
+    * [Installing SQLite](Installing SQLite For Windows)
 
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForWindows)
+    * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows)
     * [Installing Subversive](Installing_Subversive)
-    * [Building Tonatiuh and plugins](BuildingTonatiuhUnderWindows)
-    * [Debugging Tonatiuh with Eclipse](DebuggingTonatiuhOnWindiows)
+    * [Building Tonatiuh and plugins](Building Tonatiuh Under Windows)
+    * [Debugging Tonatiuh with Eclipse](Debugging Tonatiuh On Windows)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](InstallingDoxygenForWindows)
+    * [Installing Doxygen](Installing Doxygen For Windows)
 
   * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](InstallingGoogleTestForWindows)
+    * [Install GoogleTest](Installing Google Test For Windows)
 
 
 ***
