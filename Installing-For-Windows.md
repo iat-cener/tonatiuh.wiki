@@ -20,7 +20,7 @@ To be able to develop Tonatiuh under Windows you need to:
 
   * Install and configure the Integrated Development Environment.
     * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows)
-    * [Installing Subversive](Installing_Subversive)
+    * [Installing Subversive](Installing Subversive)
     * [Building Tonatiuh and plugins](Building Tonatiuh Under Windows)
     * [Debugging Tonatiuh with Eclipse](Debugging Tonatiuh On Windows)
 
