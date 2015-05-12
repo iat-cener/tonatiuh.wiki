@@ -97,4 +97,4 @@ The installation process may take some time. At the end of the installation proc
 Once the Coin library is installed, the next step in setting up the Tonatiuh development environment is to install the SoQt library. To do it, follow the instructions in the following wiki page: [Installing SoQt](Installing SoQt64)
 
 ***
-[Windows 64 Bit Configuration](Installing-For-Windows64) | [[Wiki Home|Home]]
+[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
