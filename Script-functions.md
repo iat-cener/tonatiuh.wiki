@@ -68,49 +68,50 @@ a
 
   * **`SetExportPhotonMapType( QString exportModeType )`**: Sets the export photon type to `exportModeType`. Currently the `SQL_Database`, `Binary_file` and `Not export` are available.
 
-  * **`SetExportPreviousNextPhotonID( bool enabled )`**:  If _enabled_ is _true_ the photon previous and next photons ID will be saved. Otherwise, this information will not be saved.
+  * **`SetExportPreviousNextPhotonID( bool enabled )`**:  If `enabled` is `true` the photon previous and next photons ID will be saved. Otherwise, this information will not be saved.
 
   * **`SetExportTypeParameterValue( QString parameterName, QString parameterValue )`**: Sets to current selected export type parameter called `parameterName` the value `parameterValue`.
     * For `Binary_file` the parameters are:
-      * "`ExportDirectory`": the directory path to store binary files.
-      * "`ExportFile`": the binary files root name.
-      * "`FileSize`": the maximum photons that can be stored into a file. Use "-1" to save into a one file.
+      * `ExportDirectory`: the directory path to store binary files.
+      * `ExportFile`: the binary files root name.
+      * `FileSize`: the maximum photons that can be stored into a file. Use "-1" to save into a one file.
     * For `SQL_Database` the parameters are:
       * `ExportDirectory`: the path of directory where the DB will be stored.
       * `DBFilename`: The file name for the database.
 
   * **`SetIncreasePhotonMap( bool increase )`**: Decides whether increase the photonMap or not for consecutive ray tracer executions.
 
-  * **`SetNodeName( QString nodeName )`**: Changes the selected node name to _nodeName_.
+  * **`SetNodeName( QString nodeName )`**: Changes the selected node name to `nodeName`.
 
-  * **SetPhotonMapBufferSize( unsigned int nPhotons )**: Sets to _nPhoton_ the maximum number of photons that the photon map can store.
+  * **`SetPhotonMapBufferSize( unsigned int nPhotons )`**: Sets to `nPhotons` the maximum number of photons that the photon map can store.
 
-  * **SetRandomDeviateType( QString typeName )**: Sets the type of random number generator to _typeName_. Current Tonatiuh version has available _"Mersenne Twister"_ and _"Rng Stream"_ generators.
+  * **`SetRandomDeviateType( QString typeName )`**: Sets the type of random number generator to `typeName`. Current Tonatiuh version has available `Mersenne Twister` and `Rng Stream` generators.
 
-  * **SetRayCastingGrid(int widthDivisions, int heightDivisions)**: Sets the number of sun divisions.
+  * **`SetRayCastingGrid(int widthDivisions, int heightDivisions)`**: Sets the number of sun divisions.
 
-  * **SetRaysDrawingOptions( bool drawRays, bool drawPhotons )**: Sets to draw rays and photons after simulations.
+  * **`SetRaysDrawingOptions( bool drawRays, bool drawPhotons )`**: Sets to draw rays and photons after simulations.
 
-  * **SetRaysPerIteration( unsigned int rays )**: Sets the number of rays to trace per each ray trace execution.
+  * **`SetRaysPerIteration( unsigned int rays )`**: Sets the number of rays to trace per each ray trace execution.
 
-  * **SetSunshape( QString sunshapeType )**: Sets the sunshape type to _sunshapeType_ if it is valid type. Currently _"Buie\_Sunshape"_ and _"Pillbox\_Sunshape"_.
+  * **`SetSunshape( QString sunshapeType )`**: Sets the sunshape type to `sunshapeType` if it is valid type. Currently `Buie_Sunshape` and `Pillbox_Sunshape`.
 
-  * **SetRaysDrawingOptions( double raysFraction, bool drawPhotons)**: cks between display or not the Photons and the percent of rays to draw after running the system.
+  * **`SetRaysDrawingOptions( double raysFraction, bool drawPhotons)`**: cks between display or not the Photons and the percent of rays to draw after running the system.
 
-  * **SetSunShapeParameter( QString parameter, QString value )**: Assigns the _value_ to the sun parameter _parameter_.
+  * **`SetSunShapeParameter( QString parameter, QString value )`**: Assigns `value` to the sun parameter `parameter`.
 
-  * **SetTransmissivity( QString transmissivityType )**: Sets the scene transmissivity to _transmissivityType_. The following types are available currently:
-    * _"Default Transmissivity"_
-    * _"Ballestrin Transmissivity"_
-    * _"Mirval Transmissivity"_
-    * _"Sengupta-NREL Transmissivity"_
-    * _"VantHull Transmissivity"_
-    * _"VittitoeBiggs Transmissivity"_
+  * **`SetTransmissivity( QString transmissivityType )`**: Sets the scene transmissivity to `transmissivityType`. The following types are available currently:
+    * `Default Transmissivity`
+    * `Ballestrin Transmissivity`
+    * `Mirval Transmissivity`
+    * `Sengupta-NREL Transmissivity`
+    * `VantHull Transmissivity`
+    * `VittitoeBiggs Transmissivity`
 
-  * **SetTransmissivityParameter( QString parameter, QString value )**: Assings the value into _value_ to the _parameter_ into the current defined transmissivity.
+  * **`SetTransmissivityParameter( QString parameter, QString value )`**: Assings the value into `value` to the `parameter` into the current defined transmissivity.
 
-  * **SetValue( QString nodeURL,QString parameter, QString value)**: Sets to parameter with the name _parameter_ of the node _nodeURL_, the value defined into _value_.
+  * **`SetValue( QString nodeURL,QString parameter, QString value)`**: Sets to parameter with the name `parameter` of the node `nodeURL`, the value defined into `value`.
 
-In the Tutorials section there is an example of how use this functions to create a tower system a simulate it. Go to [Smal heliostats Tower using script](TutorialSmallHeliostatsTowerUsingScriptv2.md).
+In the [[Tutorials]] section there is an example of how use this functions to create a tower system a simulate it. Go to [Smal heliostats Tower using script](TutorialSmallHeliostatsTowerUsingScriptv2).
 
-[User Guide](UsersGuide.md)| [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[User Guide](UsersGuide.md)| [[Wiki Home|Home]]
