@@ -27,7 +27,7 @@ cmake -G"Unix Makefiles" ..
 make
 ```
 
-Now, to install builded libray type:
+Now, to install built library type:
 ```shell
 cp -r ../include/gtest /usr/local/include
 cp lib*.a /usr/local/lib
