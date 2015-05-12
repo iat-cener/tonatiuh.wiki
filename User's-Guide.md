@@ -1,4 +1,4 @@
-This guide provide instructions for getting started with Tonatiuh.
+This guide provide instructions for getting started with Tonatiuh:
 
   * [Installation](Tonatiuh Binaries Installation)
   * [Type of Nodes](Node types description)
@@ -8,4 +8,5 @@ This guide provide instructions for getting started with Tonatiuh.
   * [Script functions](TonatiuhScriptFunctionsv2)
   * [Tutorials](Tutorials)
 
+***
 [[Wiki Home|Home]]
