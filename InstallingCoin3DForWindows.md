@@ -1,6 +1,4 @@
-![http://tonatiuh.googlecode.com/svn/wiki/images/coin3d/coin3dLogo.png](http://tonatiuh.googlecode.com/svn/wiki/images/coin3d/coin3dLogo.png)
-
-# Introduction #
+[[images/coin3d/coin3dLogo.png]]
 
 Coin is a high-level 3D graphics toolkit for developing cross-platform real-time 3D visualization and visual simulation software. This toolkit is implemented as a library. The Coin library is used within Tonatiuh to implement the programs 3D views of the concentrating system being simulated and to provide the architecture for the underlying 3D scene graph.
 
@@ -19,14 +17,14 @@ Download the latest realese of the Coin source package, currently Coin 3.1.3. To
 Once the coin source code package is on your PC, place it into the user directory under your MSYS folder. This will typically be _C:\sde\MinGW\msys\1.0\home\username_.
 
 Open an MSYS shell console. Navigate to your MSYS user directory and extract the archive by typing:
-```
+``` shell
 tar -zxvf Coin-3.1.3.tar.gz
 ```
 
 This will create a directory called _Coin-3.1.3_ in your user directory. Using the MSYS shell navigate to just created Coin-3.1.0 directory.
 
 To build the library in release mode type:
-```
+``` shell
 export QTDIR=/c:/sde/Qt/version/mingw
 export COINDIR=/usr/local
 export INCLUDE=/usr/local/include:/c:/sde/MinGW/include
@@ -41,28 +39,29 @@ This will start the configuration process. Depending on your computer, this proc
 
 To compile the code without errors, it is necessary to do some changes in the code:
   * File _"src/base/dict.h"_, line 31: comment the code.
-```
+``` c++
 //#include <cstdlib>
 ```
   * File _"src/fonts/freetype:cpp"_: comment line 121
-```
+``` c++
 //#include <math.h>
-```
+``` 
   * File _"src/fonts/glyph.h"_, line 40: Add
-```
+``` c++
 #include <cstdlib>
 ```
 
 
 
 Now, you can install the Coin3D library by typing:
-```
+``` shell
 make 
 make install
 ```
 
 The installation process may take some time. At the end of the installation process, the Coin dynamic library _"libCoin-60.dll"_ and the file _"coin-config"_ will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\bin"_ and the Coin library files "libCoin.dll.a" and "libCoin.la" will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\lib"_. In addition, the file _"Coin.pc"_ will be installed at the folder _"C:\sde\MinGW\msys\1.0\local\lib\pkgconfig"_ and the necessary include files will be installed at the folders _"C:\sde\MinGW\msys\1.0\local\include"_ and _"C:\sde\MinGW\msys\1.0\local\include\Inventor"_.
 
-Once the Coin library is installed, the next step in setting up the Tonatiuh development environment is to install the SoQt library. To do it, follow the instructions in the following wiki page: [Installing SoQt](InstallingSoQt.md)
+Once the Coin library is installed, the next step in setting up the Tonatiuh development environment is to install the SoQt library. To do it, follow the instructions in the following wiki page: [Installing SoQt](InstallingSoQt)
 
-[Windows Configuration](InstallingForWindows.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
