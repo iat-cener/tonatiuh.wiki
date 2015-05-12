@@ -1,5 +1,4 @@
-# Eclipse #
-![http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/eclipseIcon.png](http://tonatiuh.googlecode.com/svn/wiki/images/eclipse/eclipseIcon.png)
+[[images/eclipse/eclipseIcon.png]]
 
 [Eclipse](http://www.eclipse.org/) is an open source community whose projects are focus on building an extensible development platform, runtimes and application frameworks for building, deploying and managing software across the entire software lifecycle.
 
