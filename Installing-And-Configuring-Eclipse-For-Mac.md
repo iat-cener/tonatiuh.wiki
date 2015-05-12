@@ -18,7 +18,7 @@ Under File Associations add the new types:
  2.     .ts  /usr/local/Trolltech/Qt-47.0/bin/linguist
 
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing\_Subversive](Installing Subversive).
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](Installing Subversive).
 
 ***
 [Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
