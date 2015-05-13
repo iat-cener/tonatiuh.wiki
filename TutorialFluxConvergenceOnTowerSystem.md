@@ -1,6 +1,6 @@
 # Introduction #
 
-The main aim of this tutorial is explain how to analyze the tonatiuh output data to stimate the flux distribution on the target. Basically, we want to know when Tonatiuh converges. The convergence is how many rays we have to display with tonatiuh to get a stable FluxMax and relative FluxMax error. This tutorial has been updated to the Tonatiuh lastest version. The release 1.2.6 is the latest update of Tonatiuh. If you have an older version, please, upload it either by clicking on on Help-->Check for updates in Tonatiuh or by visiting <a href='http://code.google.com/p/tonatiuh/downloads/list'> tonatiuh downloads site </a>.
+The main aim of this tutorial is explain how to analyze the tonatiuh output data to estimate the flux distribution on the target. Basically, we want to know when Tonatiuh converges. The convergence is how many rays we have to display with tonatiuh to get a stable FluxMax and relative FluxMax error. This tutorial has been updated to the Tonatiuh latest version. The release 1.2.6 is the latest update of Tonatiuh. If you have an older version, please, upload it either by clicking on on Help-->Check for updates in Tonatiuh or by visiting <a href='http://code.google.com/p/tonatiuh/downloads/list'> tonatiuh downloads site </a>.
 
 # Characteristics of the system #
 
@@ -10,15 +10,16 @@ The system we want to simulate consists of:
   * One heliostat.
   * A flat plane as a receiver.
 
-|<a href='https://picasaweb.google.com/lh/photo/yJNpX9SSCXLkuMfaAfsCTQ?full-exif=true?'><img src='https://lh4.googleusercontent.com/-mYxx1L76YPk/To2JSGxekaI/AAAAAAAAA9Y/9hq7wwYNVco/s510/EsquemaTutorialFlux.png' width='300' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/tutorials/EsquemaTutorialFlux.png]]|
+|:----------------------------------------------------------------|
 | **Figure 1.** Tower system layout.|
 
 # General aspects of the system #
 
-The system we are going to simulate is made up of a flat square of 15 x 15 meters located on the top of a cylindric tower of 150 meters heigth.
-400 meters away of the tower, we are going to create a flat square with a surface of 60 m<sup>2</sup> . This flate rectangle, called Heliostat, is going to with an inclination of 45º compared to the North.
-We are asumming that the solar concentrating system is placed in Sevilla, Spain at 11.00 A.M.
+The system we are going to simulate is made up of a flat square of 15 x 15 meters located on the top of a cylindric tower of 150 meters height.
+400 meters away of the tower, we are going to create a flat square with a surface of 60 m<sup>2</sup> . This flat rectangle, called Heliostat, is going to with an inclination of 45º compared to the North.
+We are assuming that the solar concentrating system is placed in Seville, Spain at 11.00 A.M.
 
 # Modeling the system #
 
@@ -68,8 +69,8 @@ activeSide   FRONT
 ```
   * Select the last TShapeKit created and add a "Specular\_Standar\_Material" as a child.
 
-|<a href='https://picasaweb.google.com/lh/photo/uiDtAvD00LfqhEY273bOOw?full-exif=true'><img src='https://lh4.googleusercontent.com/-BLQv-KY_p6U/To2CkTqlXDI/AAAAAAAAA9E/Y8K0OQvIQ8s/s640/TowerImage2.png' height='240' width='400' /></a>|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[[images/tutorials/TowerImage2.png]]|
+|:---------------------------------------------------------------------|
 | **Figure 2.** Tonatiuh's GUI after modeling the target and the tower.|
 
 ## Modeling the heliostat ##
@@ -83,14 +84,17 @@ translation    282.85 0 -282.85
   * Select "Heliostat" and add a new TSeparatorKit. Rename it to "HeliostatTrackerNode".
 
   * Select the last node created and add a "!Heliostat\_tracker" traker type. In the transform options,change the aimingPoint to:
+
 ```
 aimingPoint   0 100 0
 ```
-> The main property of this element is to make the heliostat change the position  while the sun is moving. Doing that, we can project more rays from the sun to the target.
+
+The main property of this element is to make the heliostat change the position  while the sun is moving. Doing that, we can project more rays from the sun to the target.
   * Select the "HeliostatSurface" node and add a TShapeKit node.
   * Now, add a "Flat\_Rectangle" shape and a "Specular\_Standar\_Material" as a child on the previous TShapeKit.
   * Select the "Standar\_Specular\_Material" and change the m\_reflectivity to 1.
   * We want a square flat which surface of with a surface of 60 m<sup>2</sup>. So we have to set it values to:
+
 ```
 width         7.7399998
 heigth        7.7399998
@@ -115,7 +119,7 @@ The main purpose of Tonatiuh is to get information about how rays can reach the 
 
 
   * The other, is using the script editor.Please, select Automation -->script editor. This will display a new window. A basic script can be like this:
-```
+``` javascript
  {{{ 
  //load a file 
  tonatiuh_filename( "HeliostatSunSevilla.tnh" );  
@@ -143,57 +147,69 @@ The main purpose of Tonatiuh is to get information about how rays can reach the 
  }}} 
 ```
 
-> In this case, we want to get 5000000 of rays in the target. The previous script creates 250 files of 2000000 of rays to reach the desided number of photons in the target. We have to do that because of the memory limitations to get that amount of data doing one interaction.
+In this case, we want to get 5000000 of rays in the target. The previous script creates 250 files of 2000000 of rays to reach the desided number of photons in the target. We have to do that because of the memory limitations to get that amount of data doing one interaction.
 
-|<a href='https://picasaweb.google.com/lh/photo/QHVJLKrPP5ewfcbLBsu5zQ?full-exif=true'><img src='https://lh3.googleusercontent.com/-S_x8vA4PYPU/To2qlbmM92I/AAAAAAAAA9w/76sPARv1i4Y/s800/FluxTutorialModel.png' height='240' width='400' /></a>|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[[images/tutorials/FluxTutorialModel.png]]|
+|:---------------------------------------------------|
 | **Figure 3.** Tonatiuh's GUI after modeling system.|
 
 # Tonatiuh post-processing #
 
-Tonatiuh doesn't provide a photon map results analizer so it's necessary to use an external aplication such as Mathematica and R. The output photon map is saved in a .dat extension in a seven-tuple for each photon.
+Tonatiuh doesn't provide a photon map results analizer so it's necessary to use an external application such as Mathematica and R. The output photon map is saved in a .dat extension in a seven-tuple for each photon.
 
 ## Data post-processing with Mathematica ##
 We use mathematica to know when photon maps converge. When we compare the convergence two by two, we get the relative error. If this error reaches a value lower than 0.5% in at least 5 cases, we will admit the result.
 
-> ### How to create a post-proccess script using Mathematica ###
+### How to create a post-proccess script using Mathematica ###
 
-> The following steps explain how we can make a script in Mathematica to read photons properly. In this case the taget was a flat square plane:
+The following steps explain how we can make a script in Mathematica to read photons properly. In this case the target was a flat square plane:
+
   * First, set the way Mathematica has to read the data and how to transform the coordinate to the target we are using currently. In this case we only need x and z to create a flat plane.
-```
+
+``` mathematica
 ReadTonatiuhResults[filename_] :=  BinaryReadList[ filename, "Real64", ByteOrdering -> +1];
 transform01[{x_, y_, z_}] := { x , z }
 ```
+
   * Select the width and the heigth of the flat plane and calculate the area:
-```
+
+```mathematica
 absorberLength = 20
 absorberWidth = 20
 absorberArea = absorberLength*absorberWidth
 ```
   * Define the number of cells in which the target is divided up. The more number you put, the more number of rays need simulating to reach the goal.
-```
+```mathematica
 widthDivisions = 50;
 lengthDivisions = 50;
 ```
   * We have to set the workspace of mathematica in the directory we have the data. First create the Notebook in this directory and set the directory with:
-```
+
+```mathematica
 SetDirectory[NotebookDirectory[]]
 ```
   * Search the folders (DirectoryQ) in the current directory  where we have the .dat files.
-```
+
+```mathematica
 directoryList = Select[FileNames["Folder_Name"], DirectoryQ]
 ```
+
   * Get all the .dat files allocates in the directory "directoryList{{i}}"; i is folder of the directoryList we are going to use) found in the previous step.
-```
+
+``` mathematica
 fileList = FileNames[directoryList[[1]] <> "*.dat", directoryList]
 ```
+
   * Once we have got all the files, we have to get their photons.
-```
+
+```mathematica
 binsFilesList = Map[FluxMatrix, fileList];
 ```
+
 This instruction applies the FluxMatrix function in all files of the directory.
 FluxMatrix convert the .dat file to a .txt file. The .txt file has as many columns and files as the number of lengthDivisions and widthDivisions we have set and they have the number of rays in the target per cell.
-```
+
+```mathematica
 FluxMatrix[fileName_] := 
  Module[{data, powerPerPhoton, photonsData2D, totalPhotons, totalPowerAtAbsorberTube, 
 ElementWidth, ElementLength, photonCounts,
@@ -233,17 +249,22 @@ minimumFlux, maximumFlux, zmin, zmax, contourLevels, tonatiuhContour},
 ```
 
   * Now, we have to mix the element in the variable binsFileList to create a table with the simulation files. The first element of this new table only contains the first element of the table binsFileList;the second element contains the first and the second element of binsFilelist;the last element of this new table will contain all the files of the table binsFileList.
-```
+
+```mathematica
 simulationsFiles = Table[{ binsFilesList[[1 ;; i]], i}, {i, 1, Lengt[binsFilesList]}] ;
 ```
-> > Each element of simulationFiles is made with two elements. The first one is a table of files and the second one is the number of elements of the first element.
 
-  * Using the funtion PositionFluxMatrix, we will create the simulation files with the elements of the table simulationFiles.
-```
+Each element of simulationFiles is made with two elements. The first one is a table of files and the second one is the number of elements of the first element.
+
+  * Using the function PositionFluxMatrix, we will create the simulation files with the elements of the table simulationFiles.
+
+``` mathematica
 simulationsBinsFiles = Map[PositionFluxMatrix[#[[1]], #[[2]]] &, simulationsFiles] ;
 ```
+
 In the function PositionFluxMatrix, which has two parametes(the first one is the list, and the second is the number of elements in the list),create a new file by adding the elements of the file list all together. So, finally, the first simulation file will be compounded with the first "bins.txt" files; the second with the first and the second file;the last simulation file will contain the addition of all the bins files.
-```
+
+``` mathematica
 PositionFluxMatrix[binsFileList_, number_] := Module[{bins},
   (Read all files of the list and we add all together in another to know the total of rays at this momment *)
 
@@ -259,25 +280,32 @@ PositionFluxMatrix[binsFileList_, number_] := Module[{bins},
 ```
 
 To make it easier, in case you have lots of photon map files, you can do a parallel simulation. Instead of the last step, we have to use the following ones:
-```
+
+``` mathematica
 LaunchKernels[2]
 DistributeDefinitions["Global`"]
 simulationsBinsFiles = ParallelMap[PositionFluxMatrix[#[[1]], #[[2]]] &, simulationsFiles] ;
 ```
+
 **Note:This only will work if the computer has more than one core. If it not your case, you will not be able to use this step.
+
   * For each simulation, calculate the power per photon. The power per photon is the same in all the files of this simulation because there are the same number of rays traced on each cells that the sun is divided. So we can calculate the power per photon as we show bellow:
-```
+
+``` mathematica
 fileList = FileNames[directoryList[[1]] <> "*_*.dat", directoryList];
 powerPerPhoton = ReadTonatiuhResults[fileList[[1]]][[1]]
 wPhotons = Table[powerPerphoton/i, {i, 1, Length[simulationsBinsFiles]}] // N ;
 ```
-  * With those lines you can get a result and some graphics about how the flux distribution is going on:
-```
-results = Table[fluxAnalysis[{simulationsBinsFiles[[i]],wPhotons[[i]]}],{i, 1, Length[simulationsBinsFiles]}];
-```**
 
-The funtion fluxAnalysis returns, for each files, the photons, the power, the maximunmFlux and the minimum. It may be like this:
+  * With those lines you can get a result and some graphics about how the flux distribution is going on:
+
+```mathematica
+results = Table[fluxAnalysis[{simulationsBinsFiles[[i]],wPhotons[[i]]}],{i, 1, Length[simulationsBinsFiles]}];
 ```
+
+The function fluxAnalysis returns, for each files, the photons, the power, the maximunmFlux and the minimum. It may be like this:
+
+```mathematica
 fluxAnalysis[{fileName_, powerPerPhoton_}] := 
  Module[{totalPhotons, totalPower, ElementWidth, 
    ElementLength, photonCounts, elementArea, 
@@ -318,21 +346,25 @@ tonatiuh3D = ListPlot3D[incidentFluxMatrix, PlotRange -> All,
 
   * If you want to represent graphically the results of the flux in the target,only this line is required:
 
-```
+```mathematica
 fluxAnalysis[{simulationsBinsFiles[[-1]], powerPerPhoton/100}]
 ```
-|<a href='https://picasaweb.google.com/lh/photo/wCUuCooUVM0oE2-7q2h6VA?full-exif=true?'><img src='https://lh4.googleusercontent.com/-HacP8YPkuSI/Tsp5yNUhr7I/AAAAAAAABAk/3anJI0Br_mQ/s500/100Simulation_bins3D.jpg' height='240' width='450' /></a>|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/tutorials/100Simulation_bins3D.jpg]]|
+|:-----------------------------------------------------------|
 | **Figure 4.** Example of a flux distribution on the target.|
 
   * To see if the results are good or not,we have to get the relative error:
-```
+
+```mathematica
  errorFluxMax = Table[100*(results[[i, 5]] - results[[i - 1, 5]])/results[[i 1, 5]], {i, 2, Length[results]}]
 ```
+
 **The simulation will be a success if the relative error result is lower than 0.5 in, at least, 5 consecutive cases.**
 
   * We can plot and get a graphical file of the results of the relative error by typing:
-```
+
+```mathematica
 rel = ListPlot[errorFluxMax, Joined -> True, 
   LabelStyle -> Directive["Helvetica", 14], 
   AxesLabel -> {"Rays", 
@@ -342,16 +374,16 @@ previous estimate)"}, PlotRange -> {All, {-5, 5}}  ,
 Export["TargetMFlux_error.png", rel]
 ```
 
-|<a href='https://picasaweb.google.com/lh/photo/NRTamUJ3Bli2n3ZNFrQVrw?full-exif=true?'><img src='https://lh4.googleusercontent.com/-kvECkvg7Xrg/Tsp64jlXCdI/AAAAAAAABA0/NTrN20idqZo/s912/TargetMFlux_error.png' height='140' width='600' /></a>|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Figure 5.** Relative error graphical output.The red vertical line 
 
-&lt;BR&gt;
+|[[images/tutorials/TargetMFlux_error.png]]|
+|:----------------------------------------------------------------|
+| **Figure 5.** Relative error graphical output.The red vertical line |
 
- determines the last element which has a relative error >|0.5%| |
 
-  * Another interesting result might be how the maximun flux is going. To know that, type:
-```
+ determines the last element which has a relative error >|0.5%|
+
+  * Another interesting result might be how the maximum flux is going. To know that, type:
+``` mathematica
 fluxMax = 
   Table[{results[[i, 2]], results[[i, 5]]}, {i, 1, Length[results] }];
 
@@ -363,11 +395,12 @@ flux = ListPlot[fluxMax, Joined -> True,
 Export["TargetMaximumFlux.png", flux] 
 ```
 
-|<a href='https://picasaweb.google.com/lh/photo/uGqpzkO7CY2ihd4kWs0k4Q?full-exif=true?'><img src='https://lh6.googleusercontent.com/-yJF0v4fzogg/Tsp64ge5API/AAAAAAAABAw/Y0rU0Ga_Esc/s912/TargetMaximumFlux.png' height='140' width='600' /></a>|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Figure 6.** Graphical representationof the Maximum Flux.|
+|[[images/tutorials/TargetMaximumFlux.png]]|
+|:----------------------------------------------------------|
+| **Figure 6.** Graphical representation of the Maximum Flux.|
 
 
-This is a basic tonatiuh data proccessing. You can look into Mathematica to get other results. If there are any problem or something is wrong either in this tutorial or in Tonatiuh, please, type your discussion at the <a href='http://code.google.com/p/tonatiuh/issues/list'> issues tab </a> or better adding it to <a href='http://groups.google.com/group/tonatiuh-raytracer'>Tonatiuh users group forum. </a>
+This is a basic Tonatiuh data processing. You can look into Mathematica to get other results. If there are any problem or something is wrong either in this tutorial or in Tonatiuh, please, type your discussion at the <a href='http://code.google.com/p/tonatiuh/issues/list'> issues tab </a> or better adding it to <a href='http://groups.google.com/group/tonatiuh-raytracer'>Tonatiuh users group forum. </a>
 
-[Tutorials](Tutorials.md) | | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+***
+[[Tutorials]] | [[Wiki Home|Home]]
