@@ -1,0 +1,29 @@
+tonatiuh.Open( "ParabolicDish.tnh" );
+tonatiuh.SetRaysPerIteration( 1000000  );
+tonatiuh.SetRaysDrawingOptions( false, false );
+tonatiuh.SetRandomDeviateType("Mersenne Twister");
+tonatiuh.SetPhotonMapBufferSize( 5000000 );
+
+var exportDir = "XXXXXX";
+
+tonatiuh.SetExportPhotonMapType( "Binary_file" );
+tonatiuh.SetExportTypeParameterValue( "ExportDirectory",  exportDir );
+var fileNames = "SolarFurnaceData";
+tonatiuh.SetExportTypeParameterValue( "ExportFile",  fileNames );
+tonatiuh.SetExportTypeParameterValue( "FileSize",  "1000000" );
+
+tonatiuh.SetExportCoordinates( true, true );
+tonatiuh.SetExportIntesectionSurface( true );
+tonatiuh.SetExportIntesectionSurfaceSide( true );
+tonatiuh.SetExportPreviousNextPhotonID( true );
+
+var concentratorSurface = "//SunNode/RootNode/EuroDish/Eurodish/Concentrator/ConcentratorSurface";
+var receiverSurface = "//SunNode/RootNode/EuroDish/Eurodish/Receiver/Receiver/ReceiverFrontSurface";
+tonatiuh.AddExportSurfaceURL( concentratorSurface );
+tonatiuh.AddExportSurfaceURL( receiverSurface );
+tonatiuh.SetIncreasePhotonMap( true );
+
+for( var i = 1; i <= 2; ++i ){
+tonatiuh.Run();
+
+}

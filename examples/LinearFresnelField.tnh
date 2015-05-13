@@ -1,0 +1,2499 @@
+#Inventor V2.1 ascii
+
+
+TSceneKit {
+  fields [ SFDouble azimuth, SFDouble zenith, SFNode callbackList, SFNode cameraList, SFNode lightList, SFNode childList, SFNode topSeparator ]
+  azimuth 1.570796326794897
+  zenith 0.5235987755982988
+  lightList 
+  NodeKitListPart {
+    childTypeNames "LightKit"
+    containerNode 
+    Group {
+
+      DEF Light+0 TLightKit {
+        fields [ SFDouble azimuth, SFDouble zenith, SFNode callbackList, SFNode transform, SFNode light, SFNode icon, SFNode iconMaterial, SFNode iconTexture, SFNode tsunshape, SFNode transformGroup, SFNode iconSeparator ]
+        azimuth 1.570796326794897
+        zenith 0.5235987755982988
+        transform 
+        Transform {
+          translation 0 32.074844 0
+
+        }
+        light 
+        DirectionalLight {
+          direction 0 -1 0
+
+        }
+        icon 
+        TLightShape {
+          fields [ SFDouble xMin, SFDouble xMax, SFDouble zMin, SFDouble zMax, SFDouble delta ]
+          xMin -51.35128608052518
+          xMax 51.35128608052518
+          zMin -28.42426314656522
+          zMax 28.20641341511991
+          delta 1.251276162312289
+
+        }
+        iconMaterial 
+        Material {
+          transparency 0.5
+
+        }
+        iconTexture 
+        Texture2 {
+          image 69 66 1
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+          0x0 0x0 0x0 0x0 0x0 0xff 0xff 0xff
+          0xff 0xff 0xff 0xff 0xff 0xff 0xff 0xff
+          0xff 0xff 
+          wrapS CLAMP
+          wrapT CLAMP
+          model BLEND
+          blendColor 0.93300003 0.91000003 0.66600001
+
+        }
+        tsunshape 
+        SunshapePillbox {
+          fields [ SFDouble irradiance, SFDouble thetaMax ]
+          irradiance 1000
+          thetaMax 0.00465
+
+        }
+
+      }
+    }
+
+  }
+  childList 
+  NodeKitListPart {
+    childTypeNames [ "ShapeKit",
+        "SeparatorKit" ]
+    containerNode 
+    Group {
+
+      DEF SunNode TSeparatorKit {
+        fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+        transform 
+        Transform {
+          translation 0 0 0 =
+          DEF +1 TSceneTracker {
+            fields [ SFDouble m_azimuth, SFDouble m_zenith ]
+            m_azimuth 1.570796326794897 =
+            USE Light+0            . azimuth
+            m_zenith 0.5235987755982988 =
+            USE Light+0            . zenith
+
+          }          . outputTranslation
+          rotation -0.25056282 -0.93511319 0.25056282  1.6378337 =
+          USE +1          . outputRotation
+          scaleFactor 1 1 1 =
+          USE +1          . outputScaleFactor
+          scaleOrientation 0 0 1  0 =
+          USE +1          . outputScaleOrientation
+          center 0 0 0 =
+          USE +1          . outputCenter
+
+        }
+        childList 
+        NodeKitListPart {
+          containerTypeName "Separator"
+          childTypeNames [ "ShapeKit",
+              "SeparatorKit" ]
+          containerNode 
+          Separator {
+
+            DEF RootNode TSeparatorKit {
+              fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+              transform 
+              Transform {
+
+              }
+              childList 
+              NodeKitListPart {
+                containerTypeName "Separator"
+                childTypeNames [ "ShapeKit",
+                    "SeparatorKit" ]
+                containerNode 
+                Separator {
+
+                  DEF LinearFresnelField TSeparatorKit {
+                    fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                    transform 
+                    Transform {
+
+                    }
+                    childList 
+                    NodeKitListPart {
+                      containerTypeName "Separator"
+                      childTypeNames [ "ShapeKit",
+                          "SeparatorKit" ]
+                      containerNode 
+                      Separator {
+
+                        DEF Receiver TSeparatorKit {
+                          fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                          transform 
+                          Transform {
+                            translation 0 8 -50
+
+                          }
+                          childList 
+                          NodeKitListPart {
+                            containerTypeName "Separator"
+                            childTypeNames [ "ShapeKit",
+                                "SeparatorKit" ]
+                            containerNode 
+                            Separator {
+
+                              DEF Soportes TSeparatorKit {
+                                fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                transform 
+                                Transform {
+
+                                }
+                                childList 
+                                NodeKitListPart {
+                                  containerTypeName "Separator"
+                                  childTypeNames [ "ShapeKit",
+                                      "SeparatorKit" ]
+                                  containerNode 
+                                  Separator {
+
+                                    DEF Pies TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF Pie1 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF Pie+2 TSeparatorKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                                  transform 
+                                                  Transform {
+                                                    translation 0 -0.5 0
+                                                    rotation 1 0 0  1.5707964
+
+                                                  }
+                                                  childList 
+                                                  NodeKitListPart {
+                                                    containerTypeName "Separator"
+                                                    childTypeNames [ "ShapeKit",
+                                                        "SeparatorKit" ]
+                                                    containerNode 
+                                                    Separator {
+
+                                                      DEF PieSurface TShapeKit {
+                                                        fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                        shape 
+                                                        DEF Pie ShapeCylinder {
+                                                          fields [ SFDouble radius, SFDouble length, SFDouble phiMax, SFEnum activeSide ]
+                                                          radius 0.1
+                                                          length 7.5
+
+                                                        }
+
+                                                      }
+                                                    }
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie2 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 10
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie3 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 20
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie4 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 30
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie5 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 40
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie6 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 50
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie7 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 60
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie8 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 70
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie9 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 80
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie10 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 90
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Pie11 TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 100
+                                              rotation 0 0 1  0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Pie+2
+                                              }
+
+                                            }
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Receiver TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 0 0 50
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF Base TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 -0.5 0
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF TShapeKit1 TShapeKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                  shape 
+                                                  DEF Flat_Rectangle ShapeFlatRectangle {
+                                                    fields [ SFDouble width, SFDouble height, SFEnum activeSide ]
+                                                    width 100
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF Top TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF TShapeKit1 TShapeKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                  shape 
+                                                  DEF Flat_Rectangle ShapeFlatRectangle {
+                                                    fields [ SFDouble width, SFDouble height, SFEnum activeSide ]
+                                                    width 100
+                                                    height 0.5
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF West TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation -0.375 -0.25 0
+                                              rotation 0 0 1  1.10715
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF TShapeKit1 TShapeKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                  shape 
+                                                  DEF Flat_Rectangle ShapeFlatRectangle {
+                                                    fields [ SFDouble width, SFDouble height, SFEnum activeSide ]
+                                                    width 100
+                                                    height 0.6250000000000003
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+
+                                          }
+                                          DEF East TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0.375 -0.25 0
+                                              rotation 0 0 -1  1.10715
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF TShapeKit1 TShapeKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                  shape 
+                                                  DEF Flat_Rectangle ShapeFlatRectangle {
+                                                    fields [ SFDouble width, SFDouble height, SFEnum activeSide ]
+                                                    width 100
+                                                    height 0.6250000000000003
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                  }
+
+                                }
+
+                              }
+                            }
+
+                          }
+
+                        }
+                        DEF Field TSeparatorKit {
+                          fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                          transform 
+                          Transform {
+
+                          }
+                          childList 
+                          NodeKitListPart {
+                            containerTypeName "Separator"
+                            childTypeNames [ "ShapeKit",
+                                "SeparatorKit" ]
+                            containerNode 
+                            Separator {
+
+                              DEF EastField TSeparatorKit {
+                                fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                transform 
+                                Transform {
+
+                                }
+                                childList 
+                                NodeKitListPart {
+                                  containerTypeName "Separator"
+                                  childTypeNames [ "ShapeKit",
+                                      "SeparatorKit" ]
+                                  containerNode 
+                                  Separator {
+
+                                    DEF Fila1 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +3 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                typeOfAimingPoint Absolute
+                                                activeAxis Z
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0002091  0.017496612 =
+                                              USE +3                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +3                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +3                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +3                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                DEF Fila+4 TSeparatorKit {
+                                                  fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                                  transform 
+                                                  Transform {
+                                                    translation 0 0 0
+                                                    rotation 0 0 1  0
+                                                    scaleFactor 1 1 1
+                                                    scaleOrientation 0 0 1  0
+                                                    center 0 0 0
+
+                                                  }
+                                                  childList 
+                                                  NodeKitListPart {
+                                                    containerTypeName "Separator"
+                                                    childTypeNames [ "ShapeKit",
+                                                        "SeparatorKit" ]
+                                                    containerNode 
+                                                    Separator {
+
+                                                      DEF FilaSurface TShapeKit {
+                                                        fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode materialBinding, SFNode normalBinding, SFNode textureCoordinateBinding, SFNode shapeHints, SFNode coordinate3, SFNode coordinate4, SFNode normal, SFNode textureCoordinate2, SFNode textureCoordinateFunction, SFNode profileCoordinate2, SFNode profileCoordinate3, SFNode profileList, SFNode localTransform, SFNode shape, SFNode topSeparator, SFNode shapeSeparator ]
+                                                        appearance 
+                                                        AppearanceKit {
+                                                          material 
+                                                          DEF Specular_Standard_Material MaterialStandardSpecular {
+                                                            fields [ SFDouble m_reflectivity, SFDouble m_sigmaSlope, SFEnum m_distribution, MFColor m_ambientColor, MFColor m_diffuseColor, MFColor m_specularColor, MFColor m_emissiveColor, MFFloat m_shininess, MFFloat m_transparency ]
+                                                            m_reflectivity 1
+                                                            m_sigmaSlope 0
+                                                            m_diffuseColor 0.69999999 0.69999999 0.80000001
+
+                                                          }
+
+                                                        }
+                                                        shape 
+                                                        DEF Flat_Rectangle ShapeFlatRectangle {
+                                                          fields [ SFDouble width, SFDouble height, SFEnum activeSide ]
+                                                          width 100
+                                                          height 0.8
+
+                                                        }
+
+                                                      }
+                                                    }
+
+                                                  }
+
+                                                }
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +3
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila2 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 7.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +5 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000079  0.11477534 =
+                                              USE +5                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +5                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +5                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +5                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +5
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila3 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 10 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +6 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 0.99999833  0.18622862 =
+                                              USE +6                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +6                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +6                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +6                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +6
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila4 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 12.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +7 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                activeAxis Z
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000005  0.23894206 =
+                                              USE +7                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +7                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +7                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +7                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +7
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila5 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 15 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +8 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000002  0.27862006 =
+                                              USE +8                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +8                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +8                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +8                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +8
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila6 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 17.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +9 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000001  0.30920973 =
+                                              USE +9                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +9                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +9                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +9                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +9
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila7 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 20 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +10 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000001  0.33334556 =
+                                              USE +10                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +10                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +10                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +10                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +10
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila8 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 22.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +11 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 0.99999923  0.35279131 =
+                                              USE +11                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +11                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +11                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +11                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +11
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila9 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 25 0 0
+                                        rotation 0 0 1  0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +12 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation 0 0 1.0000008  0.368747 =
+                                              USE +12                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +12                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +12                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +12                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +12
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila0 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation 2.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +13 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1.0000004  0.11035692 =
+                                              USE +13                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +13                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +13                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +13                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +13
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                  }
+
+                                }
+
+                              }
+                              DEF WestField TSeparatorKit {
+                                fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                transform 
+                                Transform {
+
+                                }
+                                childList 
+                                NodeKitListPart {
+                                  containerTypeName "Separator"
+                                  childTypeNames [ "ShapeKit",
+                                      "SeparatorKit" ]
+                                  containerNode 
+                                  Separator {
+
+                                    DEF Fila1 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +14 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1.0000001  0.54109901 =
+                                              USE +14                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +14                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +14                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +14                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +14
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila2 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -7.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +15 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -0.99999988  0.63837516 =
+                                              USE +15                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +15                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +15                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +15                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +15
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila3 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -10 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +16 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1.0000001  0.70982701 =
+                                              USE +16                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +16                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +16                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +16                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +16
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila4 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -12.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +17 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -0.99999976  0.76254112 =
+                                              USE +17                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +17                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +17                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +17                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +17
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila5 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -15 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +18 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -0.99999994  0.80221897 =
+                                              USE +18                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +18                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +18                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +18                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +18
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila6 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -17.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +19 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1  0.83280855 =
+                                              USE +19                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +19                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +19                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +19                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +19
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila7 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -20 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +20 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -0.99999994  0.85694444 =
+                                              USE +20                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +20                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +20                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +20                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +20
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila8 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -22.5 0 0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +21 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1.0000001  0.87638974 =
+                                              USE +21                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +21                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +21                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +21                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +21
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila9 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -25 0 0
+                                        rotation 0 0 1  0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +22 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -1  0.89234608 =
+                                              USE +22                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +22                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +22                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +22                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +22
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                    DEF Fila0 TSeparatorKit {
+                                      fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                      transform 
+                                      Transform {
+                                        translation -2.5 0 0
+                                        rotation 0 0 1  0
+
+                                      }
+                                      childList 
+                                      NodeKitListPart {
+                                        containerTypeName "Separator"
+                                        childTypeNames [ "ShapeKit",
+                                            "SeparatorKit" ]
+                                        containerNode 
+                                        Separator {
+
+                                          DEF FilaTracker TSeparatorKit {
+                                            fields [ SFEnum renderCaching, SFEnum boundingBoxCaching, SFEnum renderCulling, SFEnum pickCulling, SFNode callbackList, SFNode pickStyle, SFNode appearance, SFNode units, SFNode transform, SFNode texture2Transform, SFNode childList, SFNode tracker, SFNode topSeparator ]
+                                            transform 
+                                            Transform {
+                                              translation 0 0 0 =
+                                              DEF +23 TrackerLinearFresnel {
+                                                fields [ SFDouble m_azimuth, SFDouble m_zenith, SFEnum typeOfAimingPoint, SFEnum activeAxis, SFVec2d axisOrigin ]
+                                                m_azimuth 1.570796326794897 =
+                                                USE Light+0                                                . azimuth
+                                                m_zenith 0.5235987755982988 =
+                                                USE Light+0                                                . zenith
+                                                axisOrigin 0 8
+
+                                              }                                              . outputTranslation
+                                              rotation -0 -0 -0.99999976  0.41324192 =
+                                              USE +23                                              . outputRotation
+                                              scaleFactor 1 1 1 =
+                                              USE +23                                              . outputScaleFactor
+                                              scaleOrientation 0 0 1  0 =
+                                              USE +23                                              . outputScaleOrientation
+                                              center 0 0 0 =
+                                              USE +23                                              . outputCenter
+
+                                            }
+                                            childList 
+                                            NodeKitListPart {
+                                              containerTypeName "Separator"
+                                              childTypeNames [ "ShapeKit",
+                                                  "SeparatorKit" ]
+                                              containerNode 
+                                              Separator {
+
+                                                USE Fila+4
+                                              }
+
+                                            }
+                                            tracker 
+                                            USE +23
+
+                                          }
+                                        }
+
+                                      }
+
+                                    }
+                                  }
+
+                                }
+
+                              }
+                            }
+
+                          }
+
+                        }
+                      }
+
+                    }
+
+                  }
+                }
+
+              }
+
+            }
+          }
+
+        }
+        tracker 
+        USE +1
+
+      }
+    }
+
+  }
+
+}

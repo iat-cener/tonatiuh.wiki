@@ -1,0 +1,20 @@
+tonatiuh_filename( "ParabolicDish.tnh" );
+tonatiuh_numrays( 100000  );
+tonatiuh_sunposition( 90, 0, 10 );
+tonatiuh_photon_map("PhotonMapDefault");
+tonatiuh_random_generator("Mersenne Twister");
+
+var concentratorSurface = "//EuroDish/Eurodish/Concentrator/ConcentratorSurface";
+var receiverSurface = "//EuroDish/Eurodish/Receiver/Receiver/ReceiverFrontSurface";
+
+var concentratorFileName = "concentratorSurfaceData";
+var receiverFileName = "receiverSurfaceData";
+
+for( var i = 1; i <= 2; ++i ){
+
+	tonatiuh_trace();
+	var s = i.toString();
+
+	tonatiuh_export(  concentratorFileName.concat( "_", s, ".dat" ),  concentratorSurface, false );
+	tonatiuh_export( receiverFileName.concat( "_", s, ".dat" ), receiverSurface, false );
+}

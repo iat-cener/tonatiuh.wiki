@@ -1,0 +1,16 @@
+tonatiuh_filename( "C:/Tonatiuh/examples/ParabolicDish.tnh" );
+tonatiuh_numrays( 1000000  );
+tonatiuh_sunposition( 90, 0, 10 );
+tonatiuh_photon_map("PhotonMapDefault");
+tonatiuh_random_generator("Mersenne Twister");
+
+var photonMapFile = "photonMapData";
+
+for( var i = 1; i <= 2; ++i ){
+
+	tonatiuh_trace();
+	var s = i.toString();
+
+	tonatiuh_exportAll(  photonMapFile.concat( "_", s, ".dat" ) );
+
+}
