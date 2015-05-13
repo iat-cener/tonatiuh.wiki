@@ -30,7 +30,7 @@ After starting Tonatiuh release 2.0.1, do the following:
 
 After doing this, Tonatiuh's user interface should look like this:
 
-https://lh3.googleusercontent.com/-tt0_mGfueDI/Ur8wSe08dnI/AAAAAAAAE5g/L9tUnJ6fN1Y/w1117-h698-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture01.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture01.JPG]]
 
 The 3D pane view located to the left of Tonatiuh's Graphics User Interface (GUI) does not show any surfaces, since we have not defined them yet. The Symbolic pane view located to the right of Tonatiuh's GUI shows the Group Node tree structure we have just created. In this tree structure, the Group Nodes represent three-dimensional reference frames. Each one of these reference frames can be translated and rotated with respect to the reference frame of their parents. The dimensions along the axes of each reference frame can be independently scaled. By default Tonatiuh creates the Group Note with the x-z plane as the horizontal plane and with the y-axis as the vertical axis, positive upwards. Since we have not changed the default parameters, the three reference frames created with the three Group Nodes just defined ("ConcentratingSystem", "ParabolicDish", "Receiver") are all coincident with the world reference frame represented by the Group Node "RootNode".
 
@@ -43,7 +43,7 @@ The 3D pane view located to the left of Tonatiuh's Graphics User Interface (GUI)
 
 After doing this, if you select within the "View" menu the option "Edit Mode" and set up the four 3D-Windows of the 3D pane view appropriately, Tonatiuh's user interface should look like this:
 
-https://lh4.googleusercontent.com/-oPSZUatZbKI/Ur9uYW4CZ2I/AAAAAAAAE6E/oaRBUlX0AQU/w1118-h603-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture02.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture02.JPG]]
 
 As Tonatiuh's GUI shows, we have managed to create a parabolic dish. However, the parabolic dish that we have created is not the parabolic dish we wanted to model. The reason for this is that we have not changed the default values that Tonatiuh assigns to any newly created parabolic dish. This default values are:
 
@@ -62,7 +62,7 @@ Obviously, we have to change the values assigned to some of the above listed var
 
 After doing this, Tonatiuh's user interface should look like this:
 
-https://lh3.googleusercontent.com/-pqokBTgdvzw/Ur91Wx6lAHI/AAAAAAAAE6U/IHHTJ3psXCw/w1118-h601-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture03.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture03.JPG]]
 
 Although, we have modelled the geometry of the parabolic dish, we still have to model its physical properties. To do this, we select the "Specular\_Standard\_Material" node and change the values of the following variables from their default values to the following ones:
 
@@ -82,7 +82,7 @@ By setting the reflectivity to 1 and the sigma slope to 0 we are telling Tonatiu
 
 After doing this, if you select within the "View" menu the option "Edit Mode" and set up the four 3D-Windows of the 3D pane view appropriately, Tonatiuh's user interface should look like this:
 
-https://lh6.googleusercontent.com/-ajjNpeVy6pA/UsIDNqmJI6I/AAAAAAAAE6o/i5mDgtOdAE8/w1118-h600-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture04.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture04.JPG]]
 
 # Modelling the direct solar radiation #
 
@@ -98,7 +98,7 @@ Once we have modelled the solar concentrating system and the incoming direct sol
 
 To specify how many rays we want to generate, and other ray tracing options we go to the main menu bar and select "Ray Trace>Ray Trace Options" in order to make the program to display the "Ray Trace Options" pop up dialog, shown in the Figure below.
 
-https://lh5.googleusercontent.com/-3GWf9q98T8w/Uskv-2OMaiI/AAAAAAAAE7o/ZqPYuYaVuOg/w360-h550-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture05.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture05.JPG]]
 
 In this dialogue let us just modify the number of rays to be traced by Tonatiuh from the default value of 10000 to 75 million rays, and click the "OK" button.
 
@@ -106,8 +106,8 @@ Once this is done, let us run the ray tracer by selecting on the main menu the o
 
 In this dialogue, change the values of the following options from their default values to the ones indicated below:
 
-  * Store type = Binary\_file
-  * Directory name = [directory you want to store the results](The.md)
+  * Store type = Binary_file
+  * Directory name = The directory where you want to store the results
   * File name = Receiver
   * Select photons to store = Export surfaces
   * Select photons information to store:
@@ -119,11 +119,11 @@ Since we have selected "Export surfaces" as the option of "Select photons to sto
 
 Once we have finished selecting and entering the appropriate values in the "Photon Map Export Settings" dialog, the content of such dialog should look like the Figure below:
 
-https://lh4.googleusercontent.com/-G6Z6Vn7QqIo/UspGqGvSPDI/AAAAAAAAE80/Ew6cgp_EUhI/w665-h669-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture06.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture06.JPG]]
 
 Now, to run the program we just need to click on the "OK" button of the "Photon Map Export Settings" dialog. How much time Tonatiuh will need to trace the 75 million rays depends on the characteristics of the computer in which we are running Tonatiuh. In principle, Tonatiuh should be able to detect the number of cores you have on your computer system and parallelize the ray tracing accordingly. When carrying out the ray tracing, Tonatiuh will display a dialog informing the user of the number threads it is using and degree of completion of the ray tracing activity, as shown in the Figure below.
 
-https://lh4.googleusercontent.com/-rZrzgBByruo/Usoqs2g4o-I/AAAAAAAAE8c/CIT_cXMgzoo/w1598-h871-no/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture07.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_TonatiuhScreenCapture07.JPG]]
 
 > In the computer I used to develop this tutorial (a Dell laptop with an Intel Core i5.3360M at 2.8 GHz and 4 GB of RAM, running a 32/bit Windows 7 Enterprise operating system) it took Tonatiuh around 4 minutes to trace the 75 million rays and store the related information on disk.
 
@@ -171,7 +171,7 @@ Since we selected "Local Coordinates" in the "Photon Map Export Settings" before
 
 To process Tonatiuh's results binary data files with Mathematica the first thing we need to do is to specify Mathematica the directory where the data files are located.
 
-One way to do this is to set up the working directory of our Mathematica notebook file as the directory where Tonatiuh's binary data files are located, and one way to do this is to locate our Mathematica notebook in that directory, and instruct Mathematic to consider as its working directory the directory where the notebook is located. This is done, with the following instruction:
+One way to do this is to set up the working directory of our Mathematica notebook file as the directory where Tonatiuh's binary data files are located, and one way to do this is to locate our Mathematica notebook in that directory, and instruct Mathematica to consider as its working directory the directory where the notebook is located. This is done, with the following instruction:
 
 ``` Mathematica
 SetDirectory[NotebookDirectory[]]
@@ -417,7 +417,7 @@ ListContourPlot[fluxDistribution, Contours -> 10,
 
 The graph generated by Mathematica as a result of executing the previous statement is the following:
 
-https://lh3.googleusercontent.com/-TYt6ARXREpM/Usym3q2iWdI/AAAAAAAAE9I/T9vZcLHwUcE/w424-h357-no/Tutorial_ParabolicDish_V201_MathematicaScreenCapture01.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_MathematicaScreenCapture01.JPG]]
 
 To represent the flux as a ListPlot3D we can use the following Mathematica statement:
 
@@ -428,6 +428,7 @@ ListPlot3D[fluxDistribution, InterpolationOrder -> 1, Mesh -> None,
 
 The graph generated by Mathematica as a result of executing the previous statement is the following:
 
-https://lh5.googleusercontent.com/-tmi8W0C2A2Y/UsyuNJUtjqI/AAAAAAAAE9c/Vg4rWyKpzs8/w438-h290-no/Tutorial_ParabolicDish_V201_MathematicaScreenCapture02.JPG
+[[images/tutorials/Tutorial_ParabolicDish_V201_MathematicaScreenCapture02.JPG]]
 
+***
 [[Tutorials]] | | [[Wiki Home|Home]]
