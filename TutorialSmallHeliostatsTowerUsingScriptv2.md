@@ -1,6 +1,6 @@
 # Introduction #
 
-This tutorial is going to be an introduction to tonatiuh script tool, which will allow users to create easier solar concentrating systems.
+This tutorial is going to be an introduction to Tonatiuh script tool, which will allow users to create easier solar concentrating systems.
 
 
 # Main functions #
@@ -9,17 +9,17 @@ The list of functions available for the scripting is defined in the [[Script fun
 
 # How to use the functions #
 
-Once the script editor window is opened, you can use a function only by typing tonatiuh and then, the name of the function to use. For example:
+Once the script editor window is opened, you can use a function only by typing Tonatiuh and then, the name of the function to use. For example:
 
 ``` javascript
 tonatiuh.New(); //Creates a new file
-tonatiuh.!CreateShape("Cone"); //Creates a cone.
+tonatiuh.CreateShape("Cone"); //Creates a cone.
 ```
-Pressing the buttom Run will ejecute it.
+Pressing the button Run will execute it.
 
 # Script Example #
 
-To explain more in detail the script funcionality we are going to develop <a href='http://code.google.com/p/tonatiuh/wiki/http://code.google.com/p/tonatiuh/wiki/TutorialSmallHeliostatsTower'> this tutorial </a> using above functions.
+To explain more in detail the script functionality we are going to develop [[this tutorial|TutorialSmallHeliostatsTower]] using above functions.
 
 ## Modeling the tower ##
 
