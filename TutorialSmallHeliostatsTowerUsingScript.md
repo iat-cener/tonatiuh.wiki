@@ -145,42 +145,34 @@ Pressing the button Run will execute it.
 
 # Script Example #
 
-To explain more in detail the script funcionality we are going to develop [[TutorialFluxConvergenceOnTowerSystem| this tutorial]] <a href='http://code.google.com/p/tonatiuh/wiki/TutorialFluxConvergenceOnTowerSystem'> this tutorial </a>
+To explain more in detail the script funcionality we are going to develop [[this tutorial|TutorialFluxConvergenceOnTowerSystem]] 
 
 ## Modeling the tower ##
 
 The tower is the element in which surface will be fixed the target frame. It will have 130 meters height.
 To build it, click Automation-->Script Editor to open the script editor window and, please,type:
 
-```
+``` javascript
 
 //Select the RootNode
-
-
 tonatiuh.SelectNode("//SunNode/RootNode");
 
 //Creates a new TSeparatorKit
-
 tonatiuh.CreateGroupNode();
 
 //Select it
-
 tonatiuh.SelectNode("//SunNode/RootNode/TSeparatorKit1");
 
 //Change the default name to Tower_Frame
-
 tonatiuh.SetNodeName("Tower_Frame");
 
 //Change in Tower_Frame the values of the "translation" parameter to "0 0 76.35"
-
 tonatiuh.SetValue("//SunNode/RootNode/Tower_Frame","translation","0 0 76.35");
 
 //Set Tower_Frame values of "rotation" parameter to "0 0 1 0"
-
 tonatiuh.SetValue("//SunNode/RootNode/Tower_Frame","rotation"," 0 0 1 0");
 
 //Create a SurfaceNode as a child of "Tower_Frame"
-
 tonatiuh.CreateSurfaceNode();
 
 //Select the last node created and rename it to "Tower_shapekit"
@@ -188,14 +180,12 @@ tonatiuh.SelectNode("//SunNode/RootNode/Tower_Frame/TShapeKit1");
 tonatiuh.SetNodeName("Tower_shapeKit");
 
 //Creates a cone shape as a child of Tower_shapeKit.
-
 tonatiuh.CreateShape("Cone");
-//Creates a variable with the route to avoid typing it  the whole time
 
+//Creates a variable with the route to avoid typing it  the whole time
 var tower_shapeKitCone= "//SunNode/RootNode/Tower_Frame/Tower_shapeKit/Cone";
 
 //Change some cone properties such as baseRadius, topRadius, height and activeSide
-
 tonatiuh.SetValue(tower_shapeKitCone,"baseRadius","3");
 tonatiuh.SetValue(tower_shapeKitCone,"topRadius","2");
 tonatiuh.SetValue(tower_shapeKitCone,"height","130");
@@ -212,7 +202,7 @@ As soon as those lines were typed, please, click Run button and the tower will b
 Now, continue modeling, in that case, with the receiver. This shape will receive the whole rays reflected on the heliostats field. (The field will be created later). It will be a 10m x 10 m square.
 So the following piece of code will create it:
 
-```
+``` javascript
 //Create the target
 //Select the RootNode
 
@@ -271,7 +261,7 @@ tonatiuh.SetValue(Target_shapekitpath.concat("/Specular_Standard_Material"),"m_s
 Once the tower and the target are created, it is time to create the heliostats field. We want to create a 20 rows x 25 columns shape of heliostats. In this case, the centers of the facets of two adjacent heliostats located in a row, or column, is 5.5 meters.
 
 
-```
+``` javascript
 //Create a variable with the path
 var rootnode="//SunNode/RootNode";
 
@@ -368,7 +358,7 @@ for(i=1;i<=20;++i){
 
 In the previous step we have created the struct in which the heliostats will be located. Now, we are going to insert them using the Pastelink way. This technique consists of the creation of an heliostat and the creation of a pointer to it to save memory.
 
-```
+``` javascript
 //Creating the first heliostat
 
 var i=1;
@@ -436,17 +426,17 @@ Now we have the whole system created.
 
   * Now, we can use some functions to define the sun or the amount of rays desired to simulate the system and then use Run() to simulate it.
 
-  * We decided that we want to simulate 1000000 rays. To do that, type:  tonatiuh.SetRaysPerIteration(1000000);
+  * We decided that we want to simulate 1000000 rays. To do that, type:  `tonatiuh.SetRaysPerIteration(1000000);`
 
   * Now we need to define the sun. A default sun shape can be created one of the following lines:
-```
+``` javascript
  tonatiuh.SetSunshape("Buie_Sunshape");  //define a Buie_sunshape type
  tonatiuh.SetSunshape("Pillbox_Sunshape"); // define a Pillbox_sunshape type
 ```
 
   * If we want to change the sun azimuth and zenith we have two ways to do it:
 
-```
+```javascript
 tonatiuh.ChangeSunPosition(123,25); //Set the azimuth to 123 and zenith to 25
 
 tonatiuh.ChangeSunPosition(2010,12,11,10,0,0,35.5,-5.23); 
@@ -455,7 +445,7 @@ tonatiuh.ChangeSunPosition(2010,12,11,10,0,0,35.5,-5.23);
 ```
 
   * There are two functions to export Tonatiuh data, or we export all photon map or only a certain part.
-```
+```javascript
 tonatiuh.ExportAllPhotonMap("exportAll.dat"); 
 //export the photon in a file called exportAll.dat
 
@@ -470,3 +460,6 @@ following this link: http://developer.qt.nokia.com/doc/qt-4.7/ecmascript.html
 or better this one: http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf
 
 This is the end of the tutorial. If anybody has any doubts or experiences any problem, please report it here or in <a href='http://groups.google.com/group/tonatiuh-raytracer'>Tonatiuh discussion forum</a>.
+
+****
+[[Tutorials]] | [Wiki Home|Home]]
