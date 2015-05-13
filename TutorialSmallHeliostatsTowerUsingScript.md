@@ -7,108 +7,145 @@ This tutorial is going to be an introduction to tonatiuh script tool, which will
 
 Those are the functions to develop a system by scripting. They are explained following an alphabetic order:
 
+``` c++
+// Sets the sun azimuth and sun elevation to those new values. The sun will be automatically  updated.
+ChangeSunPosition(double azimuth, double elevation);
+
+//Sets the sun azimuth and sun elevation to the position the sun should be at the date and geographical position defined.
+ChangeSunPosition(int year, int month, int day, double hours, double minutes, double seconds, double latitude, double longitude ); 
+
+// Copy the selected node.
+Copy();
+
+// Copy the nodeURL defined.
+Copy(QString nodeURL);
+
+// Creates a separator node
+CreateGroupNode();
+
+// Creates an analyzer node
+CreateAnalyzerNode();
+
+// Creates a material surface
+CreateMaterial();
+
+// Creates a new shape
+CreateShape(QString shapeType);
+
+// Creates a TShapeKit node
+CreateSurfaceNode();
+
+// Creates a new tracker
+CreateTracker(QString trackerType);
+
+// Cuts the selected node
+Cut();
+
+// Cuts the node defined as nodeURL
+Cut(QString nodeURL);
+
+// The node selected is deleted
+Delele();
+
+// Deletes the node defined as nodeURL
+Delete( QString nodeURL);
+
+// saves all PhotonMap in fileName
+ExportAllPhotonMap(QString fileName);
+
+// Saves the nodeURL photonMap in global or relative coordinates into the fileName file
+ExportPhotonMap(QString fileName, QString nodeURL, bool globalCoord);
+
+// insert a component previously saved in fileName
+InsertFileComponent(QString fileName);
+
+// Opens a new window
+New();
+
+// Opens the fileName file
+Open(QString fileName);
+
+//Paste the node allocated on the clipboard as a child of nodeURL. pasteType is to indicate the type of paste between Shared or Copied.
+Paste(QString nodeURL, QString pasteType);
+
+// Pastes the node allocated on the clipboard as a new child of the selected node.
+PasteCopy();
+
+// Pastes the node allocated on the clipboard as a new child of the selected node. Instead a new node, this function creates a new pointer to the physical node.
+PasteLink();
+
+// Runs tonatiuh system.
+Run();
+
+// Resets analyzer values.
+ResetAnalyzerValues();
+
+// Saves the current system into fileName
+SaveAs(QString fileName);
+
+// Selects the nodeURL.
+SelectNode(QString nodeURL);
+
+// AimingPoint set to Absolute value
+SetAimingPointAbsolute();
+
+// AimingPoint set to Relative value.
+SetAimingPointRelative();
+
+// Decides whether increase the photonMap or not.
+SetIncreasePhotonMap(bool increase);
+
+// Changes the selected node name to nodeName.
+SetNodeName(QString nodeName);
+
+// Selects the typeName photon map.
+SetPhotonMapType(QString typeName); 
+
+// Selects the typeName random seed.
+SetRandomDeviateType(QString typeName);
+
+// Sets the number of sun divisions.
+SetRayCastingGrid(int widthDivisions, int heightDivisions);
+
+// Checks between display or not the Photons and the percent of rays to draw after running the system.
+SetRaysDrawingOptions(double raysFraction, bool drawPhotons);
+
+// Sets the number of desired rays to launch the system.
+SetRaysPerIteration(int rays);
+
+// Selects the type of sun to simulate the system.
+SetSunshape( QString sunshapeType);
+
+// Assigns the value to the parameter of the sun.
+SetSunShapeParameter(QString parameter, QString value);
+
+// Set the transmissivityType transmissivity to the system.
+SetTransmissivity(QString transmissivityType);
+
+// Assigns the value to the parameter of the transmissivity.
+SetTransmissivityParameter(QString parameter, QString value);
+
+// Set to nodeURL, the value to the parameter.
+SetValue(QString nodeURL,QString parameter, QString value);
+
 ```
-ChangeSunPosition(double azimuth, double elevation) --> 
-Sets the sun azimuth and sun elevation to those new values. The sun will be automatically  updated.
-
-ChangeSunPosition(int year, int month, int day, double hours, double minutes, double seconds, double latitude, double longitude ) --> 
-Sets the sun azimuth and sun elevation to the position the sun should be at the date and geographical position defined.
-
-Copy()-->Copy the selected node.
-
-Copy(QString nodeURL)-->Copy the nodeURL defined.
-
-CreateGroupNode() --> Creates a separator node.
-
-CreateAnalyzerNode() --> Creates an analyzer node.
-
-CreateMaterial() --> Creates a material surface.
-
-CreateShape(QString shapeType) --> Creates a new shape.
-
-CreateSurfaceNode() --> Creates a TShapeKit node.
-
-CreateTracker(QString trackerType) --> Creates a new tracker.
-
-Cut() --> Cuts the selected node.
-
-Cut(QString nodeURL) --> Cuts the node defined as nodeURL.
-
-Delele() --> The node selected is deleted.
-
-Delete( QString nodeURL) --> Deletes the node defined as nodeURL.
-
-ExportAllPhotonMap(QString fileName) --> saves all PhotonMap in fileName.
-
-ExportPhotonMap(QString fileName, QString nodeURL, bool globalCoord) -->
-Saves the nodeURL photonMap in global or relative coordinates into the fileName file.
-
-InsertFileComponent(QString fileName) --> insert a component previously saved in fileName.
-
-New() --> Opens a new window.
-
-Open(QString fileName) --> Opens the fileName file.
-
-Paste(QString nodeURL, QString pasteType) --> Paste the node allocated on the clipboard as a child of nodeURL. pasteType is to indicate the type of paste
-between Shared or Copied.
-
-PasteCopy() --> Pastes the node allocated on the clipboard as a new child of the selected node.
-
-PasteLink() --> Pastes the node allocated on the clipboard as a new child of the selected node.Instead a new node, this function creates a new pointer to the physical node.
-
-Run() --> Runs tonatiuh system.
-
-ResetAnalyzerValues() --> Resets analyzer values.
-
-SaveAs(QString fileName)  --> Saves the current system into fileName.
-
-SelectNode(QString nodeURL) --> Selects the nodeURL.
-
-SetAimingPointAbsolute() --> AimingPoint set to Absolute value.
-
-SetAimingPointRelative() --> AimingPoint set to Relative value.
-
-SetIncreasePhotonMap(bool increase) --> Decides whether increase the photonMap or not.
-
-SetNodeName(QString nodeName) --> Changes the selected node name to nodeName.
-
-SetPhotonMapType(QString typeName)--> Selects the typeName photon map.
-
-SetRandomDeviateType(QString typeName) --> Selects the typeName random seed.
-
-SetRayCastingGrid(int widthDivisions, int heightDivisions) --> Sets the number of sun divisions.
-
-SetRaysDrawingOptions(double raysFraction, bool drawPhotons) -->Checks between display or not the Photons and the percent of rays to draw after running the system.
-
-SetRaysPerIteration(int rays) --> Sets the number of desired rays to launch the system.
-
-SetSunshape( QString sunshapeType) -->  Selects the type of sun to simulate the system.
-
-SetSunShapeParameter(QString parameter, QString value) -->Assigns the value to the parameter of the sun.
-
-SetTransmissivity(QString transmissivityType) --> Set the transmissivityType transmissivity to the system.
-
-SetTransmissivityParameter(QString parameter, QString value) --> Assigns the value to the parameter of the transmissivity.
-
-SetValue(QString nodeURL,QString parameter, QString value) --> Set to nodeURL, the value to the parameter.
-
-
-```
-
 
 # How to use the functions #
 
 Once the script editor window is opened, you can use a function only by typing tonatiuh and then, the name of the function to use. For example:
 
-tonatiuh.New(); //Creates a new file
+``` c++
 
+tonatiuh.New(); //Creates a new file
 tonatiuh.CreateShape("Cone"); //Creates a cone.
 
-Pressing the buttom Run will ejecute it.
+``` 
+
+Pressing the button Run will execute it.
 
 # Script Example #
 
-To explain more in detail the script funcionality we are going to develop <a href='http://code.google.com/p/tonatiuh/wiki/TutorialFluxConvergenceOnTowerSystem'> this tutorial </a>
+To explain more in detail the script funcionality we are going to develop [[TutorialFluxConvergenceOnTowerSystem| this tutorial]] <a href='http://code.google.com/p/tonatiuh/wiki/TutorialFluxConvergenceOnTowerSystem'> this tutorial </a>
 
 ## Modeling the tower ##
 
