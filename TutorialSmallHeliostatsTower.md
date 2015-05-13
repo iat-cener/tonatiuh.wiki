@@ -38,18 +38,19 @@ Figure 1 shows the basic layout the heliostat field and the relative location of
 From the dimensions presented in the figure, knowing that the distance between the centers of the facets of two adjacent heliostats located in a row, or column, is 5.5 meters, it is straightforward to compute the relative coordinates of the center of the facet of each heliostat in the field. Obviously, to do that you need to select the position of the origin of coordinates. For convenience, we fix this origin at the center of the heliostat field, with the positive x-axis towards the East, the postive y-axis towards the zeinth, and the positive z-axist towards the North.
 
 
-|<a href='http://picasaweb.google.com/lh/photo/JBzpCgVhq3QwISwRFbHMfA?feat=embedwebsite'><img src='http://lh4.ggpht.com/_tmEVMS15i5Y/TOhEIsgtySI/AAAAAAAAAw0/0DiglFztcs4/s400/tutorial_01_plant_layout.png' height='360' width='400' /></a>|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/tutorials/tutorial_01_plant_layout.png]]|
+|:------------------------------------------------|
 | **Figure 1.** Tower system layout.|
 
 We will assume that all of the heliostats will aim to the center of the input aperture, which is a 10 meters by 10 meters target with its center 130 m above the plane defined by the centers of the facets of the heliostats.
 
 # Modeling the central receiver input aperture #
-To model the input aperture of the central recevier do the following:
+To model the input aperture of the central receiver do the following:
   1. In Tonatiuh's Tree View click on the TSeparatorKit "RootNode".
   1. Go to the plug-ins Menu Bar and click on the TSeparatorKit icon, to add a new TSeparator as a new children of "RootNode".
   1. Double click on the newly created TSeparatorKit node and change its name to "Target\_Frame".
-  1. With the "Target\_Frame" node selected, go to the "Transform" properties dialog, just below the tree view, and set the transform propoerties as follows:
+  1. With the "Target\_Frame" node selected, go to the "Transform" properties dialog, just below the tree view, and set the transform properties as follows:
 ```
 translation        0 130 74.25
 rotation           -1 0 0 1.5707964
@@ -109,11 +110,11 @@ phiMax      6.2831855
 activeSide  OUTSIDE
 ```
 
-|<a href='http://picasaweb.google.com/lh/photo/x_ATOJ5ILVGgstJebfQb6A?feat=embedwebsite'><img src='http://lh6.ggpht.com/_tmEVMS15i5Y/TOg6pWWULDI/AAAAAAAAAwg/vuVwjagNfcU/s400/tutorial_01_TargetAndTower.png' height='240' width='400' /></a>|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[[images/tutorials/tutorial_01_TargetAndTower.png]]|
+|:---------------------------------------------------------------------|
 | **Figure 2.** Tonatiuh's GUI after modeling the target and the tower.|
 
-Figure 2 shows the GUI of Tonatiuh after finishing the above steps. In four different 3D views you can see, from differente point of views, the 10 m x 10 m flat rectangle modeling the aperture and the 130 meters tall cone modeling the tower. Furthremore, in the Tree View, you can see the tree-node structure that makes up the current definition of the solar concentrating system, which up this point is only composed of the central receiver input aperture model or target and the tower model.
+Figure 2 shows the GUI of Tonatiuh after finishing the above steps. In four different 3D views you can see, from different point of views, the 10 m x 10 m flat rectangle modeling the aperture and the 130 meters tall cone modeling the tower. Furthermore, in the Tree View, you can see the tree-node structure that makes up the current definition of the solar concentrating system, which up this point is only composed of the central receiver input aperture model or target and the tower model.
 
 # Modeling the heliostat field #
 
@@ -193,7 +194,7 @@ aimingPoint 0 130 74.25
   1. Now, right-click on the "Heliostat" TSeparatorKit node and in the pop-up menu that will be shown as a result select "copy" to copy the "Heliostat" node and its children, which in this case is only the Heliostat\_tracker node. Alternatively, click on the "Heliostat" node and with the node selected in the Tree View push "Ctrl + c".
   1. After you have copied the "Heliostat" node and its child (the Heliostat\_tracker node) to the clip-board, select one by one the remaining 24 "HeliostatXX\_Frame" nodes, which are children of the node "Row", and in each one of them do "Ctrl + v" to paste a copy of the "Heliostat" node below each those TSeparatorKit nodes.
   1. After executing the previous step, every "HeliostatXX\_Frame" TSeparatorKit node, which is below the "Row" TSeparatorKit node, should have a "Heliostat" node as a child. Once this is achieved, select the "Row" TSeparatorKit and do "Ctrl + c" to copy it to the clip-board.
-  1. With the "Row" TSeparatorKit and its 25 "HeliostatXX\_Frame" as its children copied to the clip-board, select each one of the 19 remaining "RowXX\_Frame" nodes and do "Ctrl + v" to paste a copy of "Row" belowe each one of them.
+  1. With the "Row" TSeparatorKit and its 25 "HeliostatXX\_Frame" as its children copied to the clip-board, select each one of the 19 remaining "RowXX\_Frame" nodes and do "Ctrl + v" to paste a copy of "Row" below each one of them.
 
 After executing the steps above, the origins of the local coordinate frames of each one of the heliostats in the field will be specified. Furthermore all of those frames will have a "heliostat tracker" node that will change their orientation so that a central ray coming from the sun and incident upon their origins will be reflected towards the defined aiming point, which in this case is the center of the central receiver aperture (0 130 74.25).
 
@@ -221,14 +222,16 @@ activeSide INSIDE
   1. Once the first "Heliostat\_ShapeKit" node is completed with its two childre nodes: "Facet\_Geometry" and "Specular\_Standard\_Material", this same node has to be "paste-linked" into the 499 remaining "Heliostat" nodes, which are located under the following paths "HeliostatField\_Frame\!RowXX\_Frame\Row\!HeliostatYY\_Frame\", where XX is the row number, which goes from 0 to 20, and YY is the heliostat number in a given row, which goes from 0 to 25.
   1. To "paste link" the "Heliostat\_ShapeKit" node, first copy it to the clip-board, by selecting it and doing "Ctrl + c", then right-click on the "Heliostat" node in which you want to do the "paste link" and, with the "Heliostat" node selected, in the menu that will pop-up select the "Paste Link" option, which is located just below the "Paste" option. By doing "Paste Link" instead of "Paste" you are obtaining a substantial amount of memory savings, since instead of copying 500 times the objects that compose the "Heliostat\_ShapeKit" you are adding just 500 references (i.e., pointers) to original objects you created.
 
-|<a href='http://picasaweb.google.com/lh/photo/S5g07Ts9LQMyb0vKsE_GmQ?feat=embedwebsite'><img src='http://lh3.ggpht.com/_tmEVMS15i5Y/TOmkVRPo-QI/AAAAAAAAAxM/7JqCn9-ITSk/s400/tutorial_01_HeliostatFieldConstruction.png' height='239' width='400' /></a>|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/tutorials/tutorial_01_HeliostatFieldConstruction.png]]|
+|:--------------------------------------------------------|
 | **Figure 3.** Modeling the heliostat field in Tonatiuh.|
 
 Figure 3 shows Tonatiuh's GUI during the process of "Paste Link" the "Heliostat\_ShapeKit" in each one of the 500 nodes named "Heliostat" that are defined in the different rows of heliostats that form the heliostat field. The figure shows the instant in which the "Heliostat\_ShapeKit" node has been "paste linked" in the all the nodes named "Heliostat" of the first three rows (further away from the tower) and in 20 "Heliostat" nodes of fourth row. This is the reason the number in parenthesis before the "Heliostat\_ShapeKit" name indicates 95, since that number indicates the number of time a given object is referenced within Tonatiuh's physical description model.
 
-|<a href='http://picasaweb.google.com/lh/photo/MjMTOE4vNtrs8bKa7Tnp4g?feat=embedwebsite'><img src='http://lh4.ggpht.com/_tmEVMS15i5Y/TOmyU_63hLI/AAAAAAAAAxY/dsLy1GURYQw/s400/tutorial_01_HeliostatField.png' height='240' width='400' /></a>|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+|[[images/tutorials/tutorial_01_HeliostatField.png]]|
+|:--------------------------------------------------------------|
 | **Figure 4.** The heliostat field of 500 one-facet heliostats.|
 
 Figure 4. Shows the Tonatiuh's GUI after the process of "Past Link" the "Heliostat\_ShapeKit" in each one of the 500 nodes named "Heliostat" has finished. You can see the 20 rows of 25 heliostats each that define the heliostat field. In the figure, all heliostats are aiming upwards, since the position of the sun and the rest of the characteristics that define the direct solar radiation reaching the heliostats has still to be defined.
@@ -254,16 +257,19 @@ Azimuth (Degrees North towards East):        0.0
 Elevation (Degrees from horizontal plane):  90.0
 Distance (m)                             : 200.0
 ```
-  1. After all the appripiate "Sun Shape" dialog's values have been defined, click on the pop-up dialog's "OK" button to close the dialog and create the corresponding Light object within Tonatiuh.
+  1. After all the appropriate "Sun Shape" dialog's values have been defined, click on the pop-up dialog's "OK" button to close the dialog and create the corresponding Light object within Tonatiuh.
 
 After following the steps indicated above, a special node labeled "Light" will appear in Tonatiuh's Tree View. Furthermore, each one of the 500 heliostats that compose the heliostat field will be appropiately oriented so that the direct solar radiation incident upon them will be reflected towards the center of the central receiver aperture.
 
-|<a href='http://picasaweb.google.com/lh/photo/hUF2jqdKMUM_uYvJfTyc_g?feat=embedwebsite'><img src='http://lh5.ggpht.com/_tmEVMS15i5Y/TOr6GzwDFHI/AAAAAAAAAyA/PNjYPADuykM/s400/tutorial_01_HeliostatField_with_Sun.png' height='239' width='400' /></a>|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[[images/tutorials/tutorial_01_HeliostatField_with_Sun.png]]|
+|:-----------------------------------------------------------|
 | **Figure 5.** Testing the heliostat trackers in Tonatiuh.|
 
 To verify that all heliostats are properly oriented by their "trackers" just hit the "Execute" button in the Menu Bar to cast a few sun rays over the heliostat field and represent them and their reflections on the heliostats in Tonatiuh's 3D View. Figure 5
-shows the results of such a test. As you can see in the figure, the heliostats are apropiately reflecting the direct solar radiation towards the center of the central receiver aperture. With this verification ends the modeling of the small central receiver system considered for this tutorial.
+shows the results of such a test. As you can see in the figure, the heliostats are appropriately reflecting the direct solar radiation towards the center of the central receiver aperture. With this verification ends the modeling of the small central receiver system considered for this tutorial.
 
 # Calculating the concentrated solar flux at the input aperture of the central receiver #
-Once the tower system is modeled, Tonatiuh can be used to simulate the system's optical behavior. With Tonatiuh you can simulate how the system will work under different solar conditions. These conditions are characterized by the Sun position in the sky, which define the main direction of the incoming direct solar radiation, and the direct solar irradiance, which defines the amount of radiant power per unit area normal to the main direction of the incoming solar radiation associated with that radiation.
+Once the tower system is modeled, Tonatiuh can be used to simulate the system's optical behaviour. With Tonatiuh you can simulate how the system will work under different solar conditions. These conditions are characterized by the Sun position in the sky, which define the main direction of the incoming direct solar radiation, and the direct solar irradiance, which defines the amount of radiant power per unit area normal to the main direction of the incoming solar radiation associated with that radiation.
+
+***
+[[Tutorials]] | [[Wiki Home|Home]]
