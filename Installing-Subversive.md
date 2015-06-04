@@ -3,7 +3,7 @@ Open Eclipse. In the main menu select _"Help"_ and then _"Install New Software"_
 At the end of the search, the dialog's tree view will be populated with many lists and items. Expand the _"Collaboration"_ list, select only the item _"Subversive SVN Team Provider"_, and click on the "Next" button (see Figure 1).
 
 
-|<img src="images/eclipse/Eclipse_available_software.png" width="400px" />|
+|        <img src="images/eclipse/Eclipse_available_software.png" width="600px" />       |
 |:---------------------------------------------------------------------------------------|
 | **Figure 1.** View of the Eclipse IDE and the _"Install / Available Software"_ dialog. |
 
