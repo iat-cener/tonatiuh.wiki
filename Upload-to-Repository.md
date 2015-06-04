@@ -1,9 +1,9 @@
-You will need a password generate for you by google code at "http://code.google.com/p/tonatiuh/source/checkout".  Simply click on the link to googlecode.com password and copy the password.
+You will need to generate an account in GitHub at "https://github.com/join".  Once you have an username and password:
 
   * Open Eclipse
   * Go to Window->Open Perspective->Other... and select SVN Repository Exploring
   * In the SVN Repositories tab, right click and select new.
-  * Use the url https://tonatiuh.googlecode.com/svn/trunk/ and enter your google user name and the google password you received earlier, then click finish.
+  * Use the url https://github.com/iat-cener/tonatiuh/trunk/ and enter your user name and the password, then click finish.
 
 [[images/eclipse/uploadLocation.png]]
 
