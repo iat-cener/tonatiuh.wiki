@@ -11,14 +11,14 @@ In the next Install dialog's screen titled _"Install Details"_ click again on th
 
 Once the software installation process ends, you will be prompted to restart Eclipse. Click on the _"Restart Now"_ button, to do it. At the restart of Eclipse you will be presented a new _"Welcome"_ view(see Figure 2).
 
-|           [[images/eclipse/Eclipse_welcome_overview.png]]                 |
+|   <img src="images/eclipse/Eclipse_welcome_overview.png" width=600px" />  |
 |:--------------------------------------------------------------------------|
 | **Figure 2.** Eclipse's _"Welcome"_ view after installing the SVN plug-in.|
 
 Now, go to the Windows menu and select _"Open Perspective"_, and then _"SVN Repository Exploring"_. The first time you select this perspective, a pop-up dialog will be displayed entitled _"Install Connectors"_. Within the dialog you will be informed that in order for the SVN plug-in and the Eclipse perspective _"SVN Repository Exploring"_ to work, you need to install one of the SVN connector listed on the dialog (see Figure 3).
 
 
-|[[images/eclipse/Marble_svn_connectors.png]]|
+|   <img src="images/eclipse/Marble_svn_connectors.png" width=600px" />  |
 |:-------------------------------------------------------------------|
 | **Figure 3.** Eclipse's Subversive SVN Connectors selection dialog.|
 
