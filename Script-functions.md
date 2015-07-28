@@ -18,6 +18,7 @@ a
 
   * **`CreateAnalyzerNode()`**: Creates an analyzer node as a child of current selected node.
 
+  * **`CreateComponentNode( QString componentType, QString nodeName, int numberOfParameters, QVector< QVariant > parametersList )`**: Creates a component structure using `componentType´ . The node that groups the component will be called `nodeNam´. The parameters needed for the component are defined in `parametersList´ and `numberOfParameters´ is the length of the previous mentioned list.
   * **`CreateMaterial( QString materialType )`**: Creates material node of type `materialType` as a child of current selected node.
 
   * **`CreateShape( QString shapeType )`**: Creates a new shape node of type `shapeType` as a child of current selected node.
