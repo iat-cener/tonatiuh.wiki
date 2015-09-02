@@ -14,7 +14,7 @@ The parameters exported for each photon are between the lines with the string �
 Next the information related with surfaces is defined. Only surfaces related with the photons saved are defined in this file. This information the user must extract the lines between “START SURFACES” and “END SURFACES”. Each line between two strings defines the information about one surface that is the identifier used for the surface in the binary files and the URL of that surface.
 Finally, the last line of the file is power per photon of the simulation.
 
-|     [[<a href="https://picasaweb.google.com/lh/photo/EJVPhJwKBUCXXcyqo0hp8dMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-DDGBIcjjuYI/VebA_Q5ISKI/AAAAAAAAAdA/aT138F0G2hM/s800-Ic42/binary.png" height="144" width="432" /></a>]]                               |
+|     [[<a href="https://picasaweb.google.com/lh/photo/EJVPhJwKBUCXXcyqo0hp8dMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-DDGBIcjjuYI/VebA_Q5ISKI/AAAAAAAAAdA/aT138F0G2hM/s800-Ic42/binary.png" height="204" width="640" /></a>]]                               |
 |:-------------------------------------------------|
 | **Figure 1.** View of a ASCII file created after a simulation.|
 
