@@ -20,14 +20,14 @@ Finally, the last line of the file is power per photon of the simulation.
 
 As mentioned, the file starts with the line "START PARAMETERS". The following lines are the parameters per each photon stored. In the image there are six lines before the string “END PARAMETERS”, so in the binary file 6 parameters per each photon have stored. The ASCII file also shows that only photons related with one surface have been stored, because there is only one line between “START SURFACES” and “END SURFACES”. Finally, the line for the power per photon is defined.
 The values of the parameters for each photon are in the binary file or binary files stored using double precision real number in big-endian format. If the user defines a maximum size for the binary files, the information could be stored in more than one file. All the files are created with the same name and a suffix, the suffix is a number that represents the file index.
-The file or files only have a sequence of real numbers, the values of the parameters. The values of a photon are not grouped, so taking into account the number of parameters stored per photon ( defined in the ASCII file ) and after reading and tuples of values of a photon can be created. After that, the user can execute desired post-processing.
+The file or files only have a sequence of real numbers, the values of the parameters. The values of a photon are not grouped, so taking into account the number of parameters stored per photon (defined in the ASCII file) and after reading and tuples of values of a photon can be created. After that, the user can execute desired post-processing.
 
 Tonatiuh does not provide means for post-processing and representing the results of the ray tracing it carries out. At [CENER](http://www.cener.com/es/index.asp) either Mathematica or R applications are used for it. Here some of the functions that can be used to read parameter files can be seen:
 ``` mathematica
 (* Function to Read Tonatiuh's binary output file *)
 ReadTonatiuhResults[filename_] := BinaryReadList[ filename, "Real64",  ByteOrdering -> +1];
 
-(* Read parameters from Tonatiuh outputs ASCII file. *)
+(* Read parameters from Tonatiuh's ASCII ouput  file. *)
 ReadParameters[filename_] := 
  Module[{parametersFileData, parametersStartIndex, parametersEndIndex,`parameters},
   parametersFileData = ReadList[filename, String]; 
@@ -39,7 +39,7 @@ ReadParameters[filename_] :=
    ];
   parameters]
 
-(* Read surfaces from Tonatiuh outputs ASCII file. *)
+(* Read surfaces from Tonatiuh's ASCII ouput file. *)
 ReadSurfaces[filename_] := 
  Module[{parametersFileData, surfacesStartIndex, surfacesEndIndex, surfaces},  
   parametersFileData = ReadList[filename, String];
@@ -69,6 +69,14 @@ After executing the last function with the ASCII file filename the output will b
 ```
 {parameters, surfaces, powerPerPhoton} =  ReadTonatiuhParametersFile[filename].
 ```
+In order to create a list of tuples (one tuple per photon data) with the values of the binary files, some of the functions that can be used are listed bellow:
+``` 
+nElementsPerPhoton = Length[parameters];
+photonMapAll = Partition[ReadTonatiuhResults[filename ], nElementsPerPhoton];
+numberOfPhotons = Length[photonMapAll];
+``` 
+Si deseamos utilizar R, estas son algunas de las funciones que podemos implementar para obtener la información necesaria:
+
 
 ***
 [[User's Guide]] | [[Wiki Home|Home]]
