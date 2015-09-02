@@ -75,8 +75,76 @@ nElementsPerPhoton = Length[parameters];
 photonMapAll = Partition[ReadTonatiuhResults[filename ], nElementsPerPhoton];
 numberOfPhotons = Length[photonMapAll];
 ``` 
-Si deseamos utilizar R, estas son algunas de las funciones que podemos implementar para obtener la información necesaria:
+Some useful functions for R to help us read Tonatiuh output files could be: 
+``` 
 
+#Read parameter file
+ReadParameters<- function(filename ){
+	parameterFileStrings<-scan(filename, sep="\n", what='string', quiet=TRUE);
+
+	parametersStartIndex<-match("START PARAMETERS", parameterFileStrings );
+	parametersEndIndex<-match("END PARAMETERS", parameterFileStrings); 
+
+	if( ( parametersEndIndex - parametersStartIndex ) > 1 ){
+		parameters <-parameterFileStrings[(parametersStartIndex+1):(parametersEndIndex-1)];
+	}else{
+		parameters<-c();	 
+	}
+	return( parameters );
+}
+
+#Read surfaces from ASCII file
+ReadSurfaces<- function(filename ){
+	parameterFileStrings<-scan(filename, sep="\n", what='string', quiet=TRUE);
+
+	surfacesStartIndex <- match("START SURFACES", parameterFileStrings );
+	surfacesEndIndex <- match("END SURFACES", parameterFileStrings); 
+
+
+	if( ( surfacesEndIndex - surfacesStartIndex ) > 1 ){
+		surfacesData <- parameterFileStrings[( surfacesStartIndex + 1 ):( surfacesEndIndex- 1 )];
+		surfaces<-matrix( nrow=length(surfacesData),ncol=2 );
+		for( i in 1:length(surfacesData) ){
+			s<-strsplit( surfacesData[i], " ")[[1]];
+			surfaces[i,1]<-as.numeric( s[1] );
+			surfaces[i,2]<-s[2];
+		}
+		
+	}else{
+		surfaces<-c();
+	}
+
+	return( surfaces [order( as.numeric( surfaces [,1] )),]);
+}
+
+#Read power per photon value from ASCII file
+ReadPowerPerPhoton<- function( filename ){
+	parameterFileStrings<-scan(filename, sep="\n", what='string', quiet=TRUE);
+	powerPerPhoton <- as.numeric( tail( parameterFileStrings, n=1 ) );
+	return( powerPerPhoton )
+}
+
+#Read a binary file an creates a matrix of (nPhotons x nElementsPerPhoton)
+ReadTonatiuhData <- function(tonatiuhDataFile,nParameters){
+
+  #file: creates or opens a file. "rb":open to read in binary mode
+  fileName <- file(tonatiuhDataFile, "rb")  
+  #file.info: extracts information about the file. $size: file size in bytes
+  fileSize <- file.info(tonatiuhDataFile)$size
+  photonData <- readBin(fileName,what="numeric",n=(fileSize)/8,endian="big")
+
+  #close: close the file
+  close(fileName)
+
+nPhotons <- length(photonData)/nParameters
+
+photonMap<-photonData
+dim(photonMap)<-c(nParameters,nPhotons)
+photonMap<-t(photonMap)
+
+return(photonMap)
+}
+``` 
 
 ***
 [[User's Guide]] | [[Wiki Home|Home]]
