@@ -22,8 +22,53 @@ As mentioned, the file starts with the line "START PARAMETERS". The following li
 The values of the parameters for each photon are in the binary file or binary files stored using double precision real number in big-endian format. If the user defines a maximum size for the binary files, the information could be stored in more than one file. All the files are created with the same name and a suffix, the suffix is a number that represents the file index.
 The file or files only have a sequence of real numbers, the values of the parameters. The values of a photon are not grouped, so taking into account the number of parameters stored per photon ( defined in the ASCII file ) and after reading and tuples of values of a photon can be created. After that, the user can execute desired post-processing.
 
-Tonatiuh does not provide means for post-processing and representing the results of the ray tracing it carries out. At CENER either Mathematica or R applications are used for it. Here some of the functions that can be used to read parameter files can be seen:
+Tonatiuh does not provide means for post-processing and representing the results of the ray tracing it carries out. At [CENER](http://www.cener.com/es/index.asp) either Mathematica or R applications are used for it. Here some of the functions that can be used to read parameter files can be seen:
+``` mathematica
+(* Function to Read Tonatiuh's binary output file *)
+ReadTonatiuhResults[filename_] := BinaryReadList[ filename, "Real64",  ByteOrdering -> +1];
 
+(* Read parameters from Tonatiuh outputs ASCII file. *)
+ReadParameters[filename_] := 
+ Module[{parametersFileData, parametersStartIndex, parametersEndIndex,`parameters},
+  parametersFileData = ReadList[filename, String]; 
+  parametersStartIndex = Flatten[Position[parametersFileData, "START PARAMETERS"]][[1]]; 
+  parametersEndIndex = Flatten[Position[parametersFileData, "END PARAMETERS"]][[1]];
+  If[(parametersEndIndex - parametersStartIndex) > 1, 
+   parameters = Take[parametersFileData, {parametersStartIndex + 1, parametersEndIndex - 1}],
+   parameters = {};
+   ];
+  parameters]
+
+(* Read surfaces from Tonatiuh outputs ASCII file. *)
+ReadSurfaces[filename_] := 
+ Module[{parametersFileData, surfacesStartIndex, surfacesEndIndex, surfaces},  
+  parametersFileData = ReadList[filename, String];
+  surfacesStartIndex = Flatten[Position[parametersFileData, "START SURFACES"]][[1]];
+  surfacesEndIndex = Flatten[Position[parametersFileData, "END SURFACES"]][[1]];
+  If[(surfacesStartIndex - surfacesEndIndex) > 1, 
+   surfaces = Take[parametersFileData, {surfacesStartIndex + 1, 
+      surfacesEndIndex - 1}],
+   surfaces = {};
+   ];
+    surfaces]
+
+(* Read ASCII output file information. *)
+ReadTonatiuhParametersFile[filename_] := 
+  Module[{parametersFileData, parameters, nParameters, surfaces, data, powerPerPhoton, photonsList},
+  parametersFileData = ReadList[filename, String];
+    parameters = ReadParameters[filename];
+    nParameters = Length[parameters];
+    surfaces = Sort[ReadSurfaces[filename], #1[[1]] < #2[[1]] &];
+    powerPerPhoton = ToExpression[ Last[parametersFileData]];
+    {parameters, surfaces, powerPerPhoton}
+    ]
+
+....
+```
+After executing the last function with the ASCII file filename the output will be the following:
+```
+{parameters, surfaces, powerPerPhoton} =  ReadTonatiuhParametersFile[filename].
+```
 
 ***
 [[User's Guide]] | [[Wiki Home|Home]]
