@@ -26,5 +26,5 @@ The file or files only have a sequence of real numbers, the values of the parame
 Tonatiuh does not provide means for post-processing and representing the results of the ray tracing it carries out. At CENER either Mathematica or R applications are used for it. Here some of the functions that can be used to read parameter files can be seen:
 
 
-*** 
+***
 [[User's Guide]] | [[Wiki Home|Home]]
