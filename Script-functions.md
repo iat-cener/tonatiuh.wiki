@@ -98,7 +98,7 @@ a
 
   * **`SetRaysDrawingOptions( double raysFraction, bool drawPhotons)`**: cks between display or not the Photons and the percent of rays to draw after running the system.
 
-  * **`SetSunShapeParameter( QString parameter, QString value )`**: Assigns `value` to the sun parameter `parameter`.
+  * **`SetSunshapeParameter( QString parameter, QString value )`**: Assigns `value` to the sun parameter `parameter`.
 
   * **`SetTransmissivity( QString transmissivityType )`**: Sets the scene transmissivity to `transmissivityType`. The following types are available currently:
     * `Default Transmissivity`
