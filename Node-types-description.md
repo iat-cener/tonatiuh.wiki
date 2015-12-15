@@ -32,6 +32,7 @@ Shape nodes always are leaf nodes in the scene.<br>
 <br>
 Now, we can use this shapes into Tonatiuh:<br>
 <ul><li>Bezier Surface<br>
+</li><li>[[CAD |Shape CAD]]<br>
 </li><li>Cone<br>
 </li><li>Cylinder<br>
 </li><li>Flat disk<br>
