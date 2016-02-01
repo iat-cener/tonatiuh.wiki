@@ -1,5 +1,3 @@
-# **Flux Distribution Tool**
-
 Tonatiuh has a tool to analyse the flux distribution in a selected surface. To execute the tool click on the shortcut which is in the Ray Trace taskbar near the Run button (see Figure 1) or in the Ray Trace menu (see Figure 2). "Ray Trace">"Run Flux Analysis ...".
 
 Note that this new tool only works for three kind of surfaces: cylinder, flat disk and flat rectangle. 
