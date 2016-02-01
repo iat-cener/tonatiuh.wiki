@@ -6,6 +6,7 @@ This guide provide instructions for getting started with Tonatiuh:
   * [Configuring the ray tracer](Configuring the ray tracer)
   * [Configuring export settings](Photon Map Export Settings)
   * [Tonatiuh's output files format] (Output files format)
+  * [Flux Distribution Tool] (Flux Distribution Tool)
   * [Script functions](Script functions)
   * [Tutorials](Tutorials)
 
