@@ -102,3 +102,7 @@ It is possible to export the flux distribution. It can be exported as an image o
 <b>Figure 6.</b> Export settings.</td>
 </tr>
 </table> 
+
+
+***
+[[User's Guide]] | [[Wiki Home|Home]]
