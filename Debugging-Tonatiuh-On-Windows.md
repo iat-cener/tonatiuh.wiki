@@ -19,5 +19,6 @@ To create a run configuration:
 ## Debug ##
   * In the C/C++ Projects view, select the project.
   * Click Run > Debug.
+
 ***
 [Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
