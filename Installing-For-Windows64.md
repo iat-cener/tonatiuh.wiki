@@ -15,7 +15,7 @@ To be able to develop Tonatiuh under Windows 64 Bit you need to:
     * [Installing Qt](Installing Qt For Windows64)
     * [Installing Simage](Installing Simage For Windows64)
     * [Installing Coin3D](Installing Coin3D For Windows64)
-    * [Installing SoQt](Installing SoQt64)
+    * [Installing SoQt](Installing SoQt For Windows64)
     * [Installing Marble ](Installing Marble For Windows64)
     * [Installing SQLite](Installing SQLite For Windows64)
     * [Install GoogleTest](Installing Google Test For Windows64)
