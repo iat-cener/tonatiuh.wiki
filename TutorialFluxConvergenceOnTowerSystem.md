@@ -1,6 +1,6 @@
 # Introduction #
 
-The main aim of this tutorial is explain how to analyze the tonatiuh output data to estimate the flux distribution on the target. Basically, we want to know when Tonatiuh converges. The convergence is how many rays we have to display with tonatiuh to get a stable FluxMax and relative FluxMax error. This tutorial has been updated to the Tonatiuh latest version. The release 1.2.6 is the latest update of Tonatiuh. If you have an older version, please, upload it either by clicking on on Help-->Check for updates in Tonatiuh or by visiting <a href='http://code.google.com/p/tonatiuh/downloads/list'> tonatiuh downloads site </a>.
+The main aim of this tutorial is explain how to analyze the tonatiuh output data to estimate the flux distribution on the target. Basically, we want to know when Tonatiuh converges. The convergence is how many rays we have to display with tonatiuh to get a stable FluxMax and relative FluxMax error. This tutorial has been updated to the Tonatiuh version 1.2.6.
 
 # Characteristics of the system #
 
