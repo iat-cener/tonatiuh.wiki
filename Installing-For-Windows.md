@@ -13,7 +13,7 @@ To be able to develop Tonatiuh under Windows you need to:
     * [Installing Qt](Installing Qt For Windows)
     * [Installing Simage](Installing Simage For Windows)
     * [Installing Coin3D](Installing Coin3D For Windows)
-    * [Installing SoQt](Installing SoQt for Windows)
+    * [Installing SoQt](Installing SoQt For Windows)
     * [Installing Marble](Installing Marble For Windows)
     * [Installing SQLite](Installing SQLite For Windows)
 
