@@ -14,8 +14,7 @@ The following links will guide the developer through all the process:
     * [Installing Coin3D](Installing Coin3D For Mac)
     * [Installing SoQt](Installing SoQt For Mac)
     * [Installing Marble](Installing Marble For Mac)
-    * [Installing Berkeley DB](Installing BerkeleyDB For Mac)
-
+ 
   * Install and configure the Integrated Development Environment.
     * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Mac)
     * [Installing Subversive](Installing Subversive)
