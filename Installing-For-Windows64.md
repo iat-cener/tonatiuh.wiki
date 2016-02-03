@@ -18,7 +18,7 @@ To be able to develop Tonatiuh under Windows 64 Bit you need to:
     * [Installing SoQt](Installing SoQt64)
     * [Installing Marble ](Installing Marble For Windows64)
     * [Installing SQLite](Installing SQLite For Windows64)
-    * [Install GoogleTest](Installing GoogleTest For Windows64)
+    * [Install GoogleTest](Installing Google Test For Windows64)
 
   * Install and configure the Integrated Development Environment.
     * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows64)
