@@ -51,6 +51,8 @@ var arg = new Array("C:/Cube.stl" );
 tonatiuh.CreateShape( "CAD_Shape", 1, arg );
 ```
 
+***
+[[Type of Nodes|Node types description]] | [[User's Guide]] | [[Wiki Home|Home]]
 
 
  
