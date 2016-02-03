@@ -14,7 +14,7 @@ Once the "SVN Repository Exploring" is open under Eclipse, right click on the mi
 |:---------------------------------------------------------------|
 | **Figure 1.** Eclipse _"SVN Repository Exploring"_ perspective.|
 
-This will display a pop-up dialog, with several tabs. Under the _"General"_ tab, in the dialog's URL field enter _"http://tonatiuh.googlecode.com/svn/trunk"_, then in the _"Label"_ section check either the option _"Use repository URL as label"_ or the option _"Use a custom label"_. If you select the second option, you need to provide the custom label you want to use to designate Tonatiuh's SVN repository at Googlecode.
+This will display a pop-up dialog, with several tabs. Under the _"General"_ tab, in the dialog's URL field enter _"https://github.com/iat-cener/tonatiuh"_, then in the _"Label"_ section check the option _"Use repository URL as label"_.
 
 If you are a member of the Tonatiuh software development team, enter your username and password, in the _"Authentication"_ section of the _"General"_ tab of the pop-up dialog.  If you are not a member of the team, leave this section blank to make an anonymous download of the Tonatiuh code.
 
