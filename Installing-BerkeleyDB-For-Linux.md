@@ -49,7 +49,7 @@ Also, add the library to LIBS variable:
 LIBS += -L$$(TDE_ROOT)/local/lib -ldb_cxx
 ```
 
-Once the Berkeley DB library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForLinux.md)
+Once the Berkeley DB library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](InstallingAndConfiguringEclipseForLinux)
 
 
-[Linux Configuration](InstallingForLinux.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[Linux Configuration](InstallingForLinux) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
