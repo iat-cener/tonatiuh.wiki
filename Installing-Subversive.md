@@ -30,7 +30,7 @@ At the end of the software installation process you will be asked to restart Ecl
 
 Once this is done, any time you will upload a file to a Subversion repository, the corresponding mime-type will automatically be set for that file.
 
-Now, if you are a member of Tonatiuh's software development team, please, go to the wiki page [Upload to Repository](Upload to Repository) for instructions on how to check out Tonatiuh's source files, how to update your local copy of the Tonatiuh, and how to commit code changes to Tonatiuh's SVN repository at Googlecode.
+Now, if you are a member of Tonatiuh's software development team, please, go to the wiki page [Upload to Repository](Upload to Repository) for instructions on how to check out Tonatiuh's source files, how to update your local copy of the Tonatiuh, and how to commit code changes to Tonatiuh's SVN repository.
 
 If you are not a member of Tonatiuh's software development team, but you are, however, interested in downloading a copy of the most current version of the Tonatiuh's source code, please, go to the wiki page [Anonymous Download](Anonymous Download) for instructions on how to carry out an anonymous download of the Tonatiuh code.
 
