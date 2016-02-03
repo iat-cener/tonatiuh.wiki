@@ -303,7 +303,6 @@ or better this one:
 
 [http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf](http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf)
 
-This is the end of the tutorial. If anybody has any doubts or experiences any problem, please report it here or in <a href='http://groups.google.com/group/tonatiuh-raytracer'>Tonatiuh discussion forum</a>.
 
 ***
 [[Tutorials]] | [[Wiki Home|Home]]
