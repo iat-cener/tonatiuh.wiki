@@ -37,7 +37,7 @@ The 3D pane view located to the left of Tonatiuh's Graphics User Interface (GUI)
 ## Modelling the parabolic dish ##
 
   1. Click on the "ParabolicDish" Group Node to select it. Add to it a Surface Node and keep the automatic label "!TShapeKit1" provided by Tonatiuh.
-  1. Click on the just created "!TShapeKit1" Surface Node and add to it:
+  1. Click on the just created "TShapeKit1" Surface Node and add to it:
     * A "Parabolic\_Dish" node.
     * A "Specular\_Standard\_Material" node.
 
