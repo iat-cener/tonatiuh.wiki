@@ -20,7 +20,7 @@ Tonatiuh has the following models implemented:
   * "Default Transmissivity"
     * _ta = exp( -constant * S ), with S the slant distance in the units used to define the system._  
   * "AMT Parameters Transmissivity"
-    * _ta = 1 – ( ATM<sub>1</sub> + ATM<sub>2</sub>* S + ATM<sub>3</sub> * S * S + ATM<sub>4</sub>* S * S * S ) /100. For system defined in meters  and S is en km._
+    * _ta = 1 – ( ATM<sub>1</sub> + ATM<sub>2</sub>* S + ATM<sub>3</sub> * S<sup>2</sup> + ATM<sub>4</sub>* S<sup>3</sup> ) /100. For system defined in meters  and S is en km._
   * "Ballestrin Transmissivity"
     * _Reference: Ballestrín, J., Marzo, A. 2012. Solar radiation attenuation in solar tower plants. Solar Energy 86 (2012) 388–392._
   * "Mirval Transmissivity"
