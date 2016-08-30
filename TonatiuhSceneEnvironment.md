@@ -19,10 +19,15 @@ The transmissivity is other factor that can change the system result. In the lit
 Tonatiuh has the following models implemented:
   * "Default Transmissivity"
   * "Ballestrin Transmissivity"
+    * _Reference: Ballestrín, J., Marzo, A. 2012. Solar radiation attenuation in solar tower plants. Solar Energy 86 (2012) 388–392._
   * "Mirval Transmissivity"
+    * _Reference: Leary, P.L., Hankins, J.D., 1979. A user’s guide for MIRVAL- a computer code for programming designs of heliostat-receiver optics for central receiver solar power plants. Sandia Laboratories Report, SAND77-8280. pp. 14._
   * "Sengupta-NREL Transmissivity"
+    * _Reference: Manajit Sengupta and Michael J. Wagner. IMPACT OF AEROSOLS ON ATMOSPHERIC ATTENUATION LOSS. Solar paces 2011, 20-23 sept Granada (Spain)._
   * "VantHull Transmissivity"
+    * _Reference: Pitman. C.L., Vant-Hull, L.L., 1982. Atmospheric transmittance model for a solar beam propagating between an heliostat and a receiver. ASES progress in Solar Energy, 1247-1251._
   * "VittitoeBiggs Transmissivity"
+    * _Reference: Reference: Vittitoe, C.N., Biggs, F., 1978. Terrestrial propagation loss presented  Amer. Sec. ISES meeting, Denver, August 1978. Sandia release SAND78-1137C, May 26._
 
 ***
 [[User's Guide]] | [[Wiki Home|Home]]
