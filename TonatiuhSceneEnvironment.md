@@ -18,6 +18,9 @@ The transmissivity is other factor that can change the system result. In the lit
 
 Tonatiuh has the following models implemented:
   * "Default Transmissivity"
+    * _ta = exp( -constant * S ), with S the slant distance in the units used to define the system._  
+  * "AMT Parameters Transmissivity"
+    * _ta = 1 – ( ATM1 + ATM2* S + ATM3* S * S + ATM4* S * S * S ) /100. For system defined in meters  and S is en km._
   * "Ballestrin Transmissivity"
     * _Reference: Ballestrín, J., Marzo, A. 2012. Solar radiation attenuation in solar tower plants. Solar Energy 86 (2012) 388–392._
   * "Mirval Transmissivity"
