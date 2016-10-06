@@ -63,9 +63,9 @@ a
 
   * **`SetExportCoordinates( bool enabled, bool global )`**: If `enabled` is `false` the photons coordintates will not be saved into simulations results. Otherwise, the coordinates will be saved into scene coordinates if `global` is `true` or in local coordinates relative to intersection surface.
 
-  * **`SetExportIntesectionSurface( bool enabled )`**: If `enabled` is `true` the intersection surface will be saved for all photons. Otherwise, this information will not be saved.
+  * **`SetExportIntersectionSurface( bool enabled )`**: If `enabled` is `true` the intersection surface will be saved for all photons. Otherwise, this information will not be saved.
 
-  * **`SetExportIntesectionSurfaceSide( bool enabled )`**: If `enabled` is `true` the side of the surface where ray has been intersected. Otherwise, this information will not be saved.
+  * **`SetExportIntersectionSurfaceSide( bool enabled )`**: If `enabled` is `true` the side of the surface where ray has been intersected. Otherwise, this information will not be saved.
 
   * **`SetExportPhotonMapType( QString exportModeType )`**: Sets the export photon type to `exportModeType`. Currently the `SQL_Database`, `Binary_file` and `Not export` are available.
 
