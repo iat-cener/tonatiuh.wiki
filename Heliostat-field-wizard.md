@@ -92,3 +92,7 @@ The main and more common strategies for the aiming of the heliostats are availab
 <b>Figure 6.</b> Aiming strategy section.</td>
 </tr>
 </table>
+
+
+***
+[[User's Guide]] | [[Wiki Home|Home]]
