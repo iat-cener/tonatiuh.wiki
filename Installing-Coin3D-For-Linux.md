@@ -27,6 +27,27 @@ Type the following command to build the release version of the Coin3D library:
 ./configure
 ```
 
+
+To solve some compilation errors, change the following:
+  * File _"include/Inventor/SbBasic.h"_ (line 26):
+``` 
+  +#include <Inventor/C/errors/debugerror.h>
+```
+
+
+  * File _"src/fonts/freetype.cpp"_ (line 50):
+```
+  +#include <cstdlib>
+```
+<p>  The code in this lines will be:
+
+```
+ #ifdef __cplusplus
+ #include <cstdlib>
+ extern "C" {
+ #endif /* __cplusplus */>
+```
+
 This will start the configuration process. Depending on your computer, this process may take some time to finish. When it does, install the Coin3D libraries by typing:
 ```shell
 make 
