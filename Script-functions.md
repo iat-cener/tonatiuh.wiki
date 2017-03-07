@@ -56,6 +56,7 @@ Through the functions that are implemented it is possible to build and simulate 
 
   * **`SetNodeName( QString nodeName )`**: Changes the selected node name to `nodeName`.
 
+  * **`SetValue( QString nodeURL,QString parameter, QString value)`**: Sets the parameter with the name `parameter` of the node `nodeURL`, to the value defined into `value`.
 
 ## Setting the environment ## 
 
@@ -115,30 +116,6 @@ Through the functions that are implemented it is possible to build and simulate 
   * **`SetRaysDrawingOptions( bool drawRays, bool drawPhotons )`**: Sets to draw rays and photons after simulations.
 
   * **`SetRaysPerIteration( unsigned int rays )`**: Sets the number of rays to trace per each ray trace execution.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 In the [[Tutorials]] section there is an example of how use this functions to create a tower system a simulate it. Go to [Small heliostats Tower using script](TutorialSmallHeliostatsTowerUsingScriptv2).
