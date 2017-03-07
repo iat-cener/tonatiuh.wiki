@@ -72,7 +72,7 @@ Makefile
 .qmake.super
 ```
 
-Copy this folder also in _"C:\sde\qt\qtbase"_. Now, the configuration process can be started. Open Windows command prompt (Cmd-shell) and type:
+Copy this file also in _"C:\sde\qt\qtbase"_. Now, the configuration process can be started. Open Windows command prompt (Cmd-shell) and type:
 ``` shell
 cd C:\sde\qt
 set INCLUDE=C:\sde\qt\qt5_deps\icu\dist\include;C:\sde\qt\qt5_deps\openssl-1.0.1e\dist\include
