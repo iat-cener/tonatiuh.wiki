@@ -4,7 +4,7 @@ Tonatiuh has de capability to design and run the simulations using the scripting
 
 Through the functions that are implemented it is possible to build and simulate optic systems. All these functions are collected herein, they have been sorted based on an functionality and alphabetic order.
 
-## Dealing with Tonatiuh files ## 
+## Dealing with Tonatiuh files  
 
   * **`New()`**: Opens an empty Tonatiuh scene.
 
@@ -14,7 +14,7 @@ Through the functions that are implemented it is possible to build and simulate 
 
   * **`SaveAs( QString fileName )`**: Saves the current system into `fileName`.
 
-## Building and managing nodes ## 
+## Building and managing nodes 
 
   * **`Copy()`**: Copies the selected node to the clipboard.
 
@@ -58,7 +58,7 @@ Through the functions that are implemented it is possible to build and simulate 
 
   * **`SetValue( QString nodeURL,QString parameter, QString value)`**: Sets the parameter with the name `parameter` of the node `nodeURL`, to the value defined into `value`.
 
-## Setting the environment ## 
+## Setting the environment  
 
   * **`ChangeSunPosition(double azimuth, double elevation)`**: Sets the sun azimuth and sun elevation to those new values. The sun will be automatically updated.
 
