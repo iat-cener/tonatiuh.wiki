@@ -82,7 +82,7 @@ Through the functions that are implemented it is possible to build and simulate 
 
   * **`SetTransmissivityParameter( QString parameter, QString value )`**: Assings the value into `value` to the `parameter` into the current defined transmissivity.
 
-## Run and simulation setting ## 
+## Run and simulation setting  
 
   * **`AddExportSurfaceURL( QString nodeURL )`** : Adds the surface with the URL _nodeURL_ to the export surfaces list. The _nodeURL_ is the tree node name of the surface node ( the node that contains the surface shape and material) starting form the root ("\\SunNode\ROOTNODENAME ", where ROOTNODENAME is the name of the root node in the scene ).
 
