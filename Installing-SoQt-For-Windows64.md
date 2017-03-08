@@ -62,10 +62,12 @@ To solve some compilation errors, change the following:
     +#include <QColormap>
 ```    
    
-    * (line 871)
-   
+    * (line 871)   
+
+```    
     -SbString w = obj->objectName().toAscii().constData();
     +SbString w = obj->objectName().toLatin1().constData();
+```    
 
 
   * File src/Inventor/Qt/SoQtComponent.cpp (lines 135, 182):
