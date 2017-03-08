@@ -63,7 +63,6 @@ To solve some compilation errors, change the following:
 ```    
    
     * (line 871)   
-
 ```    
     -SbString w = obj->objectName().toAscii().constData();
     +SbString w = obj->objectName().toLatin1().constData();
