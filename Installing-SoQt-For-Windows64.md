@@ -57,17 +57,17 @@ To solve some compilation errors, change the following:
 ```
   * File src/Inventor/Qt/SoQtGLWidget.cpp
     * (line 76)
-```
+```    
     -#include <QtGui/QColormap>
     +#include <QColormap>
-```
-
+```    
+   
     * (line 871)
-
-```
+   
     -SbString w = obj->objectName().toAscii().constData();
     +SbString w = obj->objectName().toLatin1().constData();
-```
+
+
   * File src/Inventor/Qt/SoQtComponent.cpp (lines 135, 182):
 ```
   -unsigned long 
