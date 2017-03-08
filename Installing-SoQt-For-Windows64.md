@@ -55,15 +55,13 @@ To solve some compilation errors, change the following:
   -#include <QtGui/QMenu>
   +#include <QMenu>
 ```
-  * File src/Inventor/Qt/SoQtGLWidget.cpp
-    * (line 76)
+  * File src/Inventor/Qt/SoQtGLWidget.cpp (line 76):
 ```    
     -#include <QtGui/QColormap>
     +#include <QColormap>
 ```    
-   
-    * (line 871)   
-```    
+  * File src/Inventor/Qt/SoQtGLWidget.cpp (line 871) :  
+```
     -SbString w = obj->objectName().toAscii().constData();
     +SbString w = obj->objectName().toLatin1().constData();
 ```    
@@ -75,7 +73,7 @@ To solve some compilation errors, change the following:
   +unsigned long long
 ```
 
-  * File src/Inventor/Qt/SoQtComponentCommon.cpp.in (lines 444, 451, 458, 479, 491):
+  * File src/Inventor/Qt/common/SoQtComponentCommon.cpp.in (lines 444, 451, 458, 479, 491):
 ```
   -long
   +long long
