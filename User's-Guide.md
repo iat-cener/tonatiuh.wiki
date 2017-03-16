@@ -7,7 +7,6 @@ This guide provide instructions for getting started with Tonatiuh:
   * [Configuring export settings](Photon Map Export Settings)
   * [Tonatiuh's output files format] (Output files format)
   * [Flux Distribution Tool] (Flux Distribution Tool)
-  * [Heliostat Field Wizard] (Heliostat Field Wizard)
   * [Script functions](Script functions)
   * [Tutorials](Tutorials)
 
