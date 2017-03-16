@@ -22,7 +22,7 @@ Through the functions that are implemented it is possible to build and simulate 
 
   * **`CreateGroupNode()`**: Creates a separator node as a child of the current selected node.
 
-  * **`CreateComponentNode( QString componentType, QString nodeName, int numberOfParameters, QVector< QVariant > parametersList )`**: Creates a component structure using `componentType´ . The node that groups the component will be called `nodeName´. The parameters needed for the component are defined in `parametersList´ and `numberOfParameters´ is the length of the previous mentioned list.
+  * **`CreateComponentNode( QString componentType, QString nodeName, int numberOfParameters, QVector< QVariant > parametersList )`**: Creates a component structure using `componentType` . The node that groups the component will be called `nodeName`. The parameters needed for the component are defined in `parametersList` and `numberOfParameters` is the length of the previous mentioned list.
 
   * **`CreateMaterial( QString materialType )`**: Creates material node of type `materialType` as a child of current selected node.
 
@@ -87,6 +87,8 @@ Through the functions that are implemented it is possible to build and simulate 
   * **`AddExportSurfaceURL( QString nodeURL )`** : Adds the surface with the URL _nodeURL_ to the export surfaces list. The _nodeURL_ is the tree node name of the surface node ( the node that contains the surface shape and material) starting form the root ("\\SunNode\ROOTNODENAME ", where ROOTNODENAME is the name of the root node in the scene ).
 
   * **`Run()`**: Runs the ray tracer for the current scene.
+
+  * **`RunFluxAnalysis( QString nodeURL, QString sufaceSide, unsigned int rays, int heightDivisions, int widthDivisions, QString directory, QString filename, bool saveCoords )`**: Runs ray trace to calculate a flux distribution map in the surface of the node `nodeURL` related to the side `surfaceSide`. The map will be calculated with the parameters `nOfRays`, `heightDivisions` and `heightDivisions`. The results will save in a file called `filename` allocated in the `directory`. The coordinates of the cells will be saved depending on the variable `saveCoord`.
 
   * **`SetExportAllPhotonMap()`**: Sets to save all intersection photons.
 
