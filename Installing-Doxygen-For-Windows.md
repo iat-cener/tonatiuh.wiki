@@ -30,4 +30,4 @@ Now, indicate to Eclipse to use installed doxygen version:
   * Accept and verificate that added version is selected. Apply changes before finish.
 
 ***
-[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
+[Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
