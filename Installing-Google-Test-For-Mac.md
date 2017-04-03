@@ -34,4 +34,4 @@ cp lib*.a /usr/local/lib
 ```
 
 ***
-[Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
+[Mac Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Mac) | [[Wiki Home|Home]]
