@@ -9,25 +9,25 @@ Here you will find and overview of the overall process, together with links to t
 To be able to develop Tonatiuh under Windows 64 Bit you need to:
 
   * Install the appropriate compilation and linking environment.
-    * [Installing MinGW 64 Bit and MSYS](Installing MinGW For Windows64)
+    * [Installing MinGW 64 Bit and MSYS](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows64)
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](Installing Qt For Windows64)
-    * [Installing Simage](Installing Simage For Windows64)
-    * [Installing Coin3D](Installing Coin3D For Windows64)
-    * [Installing SoQt](Installing SoQt For Windows64)
-    * [Installing Marble ](Installing Marble For Windows64)
-    * [Installing SQLite](Installing SQLite For Windows64)
-    * [Install GoogleTest](Installing Google Test For Windows64)
+    * [Installing Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Windows64)
+    * [Installing Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Windows64)
+    * [Installing Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Windows64)
+    * [Installing SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Windows64)
+    * [Installing Marble ](https://github.com/iat-cener/tonatiuh/wiki/Installing-Marble-For-Windows64)
+    * [Installing SQLite](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Windows64)
+    * [Install GoogleTest](https://github.com/iat-cener/tonatiuh/wiki/Installing-Google-Test-For-Windows64)
 
   * Install and configure the Integrated Development Environment.
     * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows64)
-    * [Installing Subversive](Installing Subversive)
-    * [Building Tonatiuh and plugins](Building Tonatiuh Under Windows64)
-    * [Debugging Tonatiuh with Eclipse](Debugging Tonatiuh On Windows)
+    * [Installing Subversive](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive)
+    * [Building Tonatiuh and plugins](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-Under-Windows64)
+    * [Debugging Tonatiuh with Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Debugging-Tonatiuh-On-Windows)
 
   * Install Doxygen and configure it.
-    * [Installing Doxygen](Installing Doxygen For Windows)
+    * [Installing Doxygen](https://github.com/iat-cener/tonatiuh/wiki/Installing-Doxygen-For-Windows)
 
 ***
 [[Developer's Guide]] | [[Wiki Home|Home]]
