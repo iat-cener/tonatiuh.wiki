@@ -97,4 +97,4 @@ cp src/plugins/render/wikipedia/libWikipedia.so /usr/local/bin/marble
 Once the Marble library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing Berkeley DB for Mac](Installing BerkeleyDB For Mac).
 
 ***
-[Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
+[Mac Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Mac) | [[Wiki Home|Home]]
