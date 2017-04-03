@@ -8,7 +8,7 @@ The links to the available tutorials are listed below. To go to the wiki page of
 ### List of tutorials ###
 
   * How to analyze the flux distribution on the focal plane of an ideal parabolic dish:
-    * [Tonatiuh 2.0.1](Tutorial ParabolicDish V201)
+    * [Tonatiuh 2.0.1](https://github.com/iat-cener/tonatiuh/wiki/Tutorial-ParabolicDish-V201)
 
   * [How to model a tower system with 500 small one-facet heliostats.](TutorialSmallHeliostatsTower)
 
