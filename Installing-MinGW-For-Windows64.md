@@ -18,7 +18,7 @@ Now, to download MSYS Environment go to the following [link](http://sourceforge.
 
 By instructing the MSYS and MinGW installer to create the directory _"C:\sde\mingw64"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is successfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
 
-Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wiki page: [Installing Qt](Installing Qt For Windows64).
+Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wiki page: [Installing Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Windows64).
 
 ***
-[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
+[Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
