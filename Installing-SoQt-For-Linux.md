@@ -42,7 +42,7 @@ make
 make install
 ```
 
-Once the SoQt library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing Marble for Linux](Installing Marble For Linux).
+Once the SoQt library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing Marble for Linux](https://github.com/iat-cener/tonatiuh/wiki/Installing-Marble-For-Linux).
 
 ***
-[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
