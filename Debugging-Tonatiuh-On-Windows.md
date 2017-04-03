@@ -21,4 +21,4 @@ To create a run configuration:
   * Click Run > Debug.
 
 ***
-[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
+[Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
