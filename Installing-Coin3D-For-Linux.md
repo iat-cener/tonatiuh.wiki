@@ -56,7 +56,7 @@ make install
 
 The installation process may take several hours.
 
-At the end of the installation process, the libraries will be installed at /usr/local/lib. Now, you can proceed to the installation of [SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Linux).
+At the end of the installation process, the libraries will be installed at /usr/local/lib. Now, you can proceed to the installation of [SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Linux).
 
 ***
 [Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
