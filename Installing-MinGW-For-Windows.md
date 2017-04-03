@@ -49,4 +49,4 @@ By instructing the MSYS and MinGW installer to create the directory _"C:\sde\Min
 Once MinGW is installed, the next step is to install the Qt libraries. To do it, follow the instruction in the following wiki page: [[Installing Qt For Windows]].
 
 ***
-[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
+[Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
