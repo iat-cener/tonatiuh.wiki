@@ -30,7 +30,7 @@ During the execution of the installer do the following:
 
 By instructing the Qt SDK for Windows installer to create the directory _"C:\sde\Qt"_ and to use it as the installation location, we are assuming that you will follow our suggestion of installing all the tools and libraries related to the Tonatiuh development environment under the same root folder, which we are defining as "C:\sde\". This has the advantage that once the Tonatiuh development environment is succesfully create in a computer, it can be replicated into other computers just by copying into these computers the root folder of the Tonatiuh development environment with all its subfolders and content.
 
-Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](Installing Simage For Windows)
+Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Windows)
 
 ***
-[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
+[Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
