@@ -89,8 +89,8 @@ mingw32-make
 mingw32-make install
 ```
 
-The build process may take several hours. Once the Qt libraries and development tools are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](Installing Simage For Windows64)
+The build process may take several hours. Once the Qt libraries and development tools are installed, the next step is to install the Simage library. To do it, follow the instructions in the following wiki page: [Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Windows64)
 
 
 ***
-[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
+[Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [[Wiki Home|Home]]
