@@ -36,7 +36,7 @@ make
 make install
 ```
 
-The installation process may take some time. Once the SQLite library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows)
+The installation process may take some time. Once the SQLite library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing and Configuring Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-Eclipse-For-Windows)
 
 ***
-[Windows Configuration](Installing For Windows) | [[Wiki Home|Home]]
+[Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]
