@@ -4,7 +4,7 @@ Here you will find instructions to install the SoQt library in your computer and
 
 # Details #
 
-Before installing SoQt, please, verify that the Qt and Coin 3D libraries are already properly installed in your computer. If they are not, install them first by following the corresponding procedures to [installing Qt](Installing Qt For Windows64) and [installing Coin](Installing Coin3D For Windows64).
+Before installing SoQt, please, verify that the Qt and Coin 3D libraries are already properly installed in your computer. If they are not, install them first by following the corresponding procedures to [installing Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Windows64) and [installing Coin](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Windows64).
 
 Since the SoQt library binary installers for Windows, available at the Coin 3D website, are only valid for Visual C++ and the open source version of the Qt libraries can only be compiled under Windows with the MinGW C++ compiler, the SoQt library have to be built from the source code.
 
@@ -87,7 +87,7 @@ make install
 
 The installation process may take some time. At the end of the installation process, the SoQt dynamic library _"libSoQt-20.dll"_ and the file _"soqt-config"_ will be installed at the folder _"C:\sde\MinGW\msys\local\bin"_ and the SoQt library files "libSoQt.dll.a" and "libSoQt.la" will be installed at the folder _"C:\sde\MinGW\msys\local\lib"_. In addition, the file _"SoQt.pc"_ will be installed at the folder _"C:\sde\MinGW\msys\local\lib\pkgconfig"_ and the necessary include files will be installed at the folders _"C:\sde\MinGW\msys\local\include"_ and _"C:\sde\MinGW\msys\local\include\Inventor"_.
 
-Once the SoQt library is installed the next step is to install the SQLite library. To do it, follow the instructions in the following wiki page: [Installing SQLite](Installing SQLite For Windows64).
+Once the SoQt library is installed the next step is to install the Marble library. To do it, follow the instructions in the following wiki page: [Installing Marble](https://github.com/iat-cener/tonatiuh/wiki/Installing-Marble-For-Windows64).
 
 ***
-[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
+[Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [[Wiki Home|Home]]
