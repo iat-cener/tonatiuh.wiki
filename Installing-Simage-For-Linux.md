@@ -32,7 +32,7 @@ make install
 May be, you will need to type `sudo make install` if you don't have enough privileges.
 
 
-At the end of the installation process, the libraries will be installed at _/usr/local/lib_. Now, you can proceed to the installation of [Coin3D](Installing Coin3D For Linux).
+At the end of the installation process, the libraries will be installed at _/usr/local/lib_. Now, you can proceed to the installation of [Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Linux).
 
 ***
-[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
