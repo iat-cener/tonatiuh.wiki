@@ -48,7 +48,7 @@ ESC
 :wq
 ```
 
-To continue with the resources installation to Tonatiuh development, start with [Simage](Installing Simage For Mac) installation.
+To continue with the resources installation to Tonatiuh development, start with [Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Mac) installation.
 
 ***
-[Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
+[Mac Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Mac) | [[Wiki Home|Home]]
