@@ -28,7 +28,7 @@ And within the _"Associated editors"_ window, associate this file types with the
 | **Figure 1.** View of the Eclipse IDE and the _"Preferences\File Associations"_ dialog.|
 
 
-To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](Installing Subversive).
+To install svn to download and update Tonatiuh follow the corresponding installation procedures [Installing Subversive](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive).
 
 ***
-[Linux Configuration](Installing For Linux ) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
