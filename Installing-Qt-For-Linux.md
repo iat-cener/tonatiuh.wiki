@@ -33,7 +33,7 @@ export PATH
 
 ```
 
-Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the [Simage](Installing Simage For Linux) library.
+Once the Qt libraries and development tools (including Qt creator) are installed, the next step is to install the [Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Linux) library.
 
 ***
-[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
