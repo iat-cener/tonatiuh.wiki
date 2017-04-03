@@ -29,7 +29,7 @@ make
 make install
 ```
 
-At the end of the installation process, the libraries hab been installed at /usr/local directory. Now, [SoQt](Installing SoQt For Mac) installation can be started.
+At the end of the installation process, the libraries hab been installed at /usr/local directory. Now, [SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Mac) installation can be started.
 
 ***
-[Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
+[Mac Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Mac) | [[Wiki Home|Home]]
