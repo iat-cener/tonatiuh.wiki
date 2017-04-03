@@ -110,7 +110,7 @@ mv *.exe bin
 
 At the end of the process, the Marble dynamic library _"libmarblewidget.dll"_ and the programs _"marble.exe"_ and _"tilecreator.exe"_ will be installed at the folder _"C:\sde\MinGW\msys\local\bin"_. The plugins _"ibCompassFloatItem.dll"_, _"libCrosshairsPlugin.dll"_, _"libGeoRendererPlugin.dll"_, _"libMapScaleFloatItem.dll"_, _"libNavigationFloatItem.dll"_, _"libOverviewMap.dll"_, and _"libStarsPlugin.dll"_ will be installed at the folder _"C:\sde\MinGW\msys\local\bin\marble"_ and the Marble library file "libmarblewidget.dll.a" will be installed at the folder _"C:\sde\MinGW\msys\local\lib"_. In addition, the necessary include files will be installed at the folder _"C:\sde\MinGW\msys\local\include\marble"_.
 
-Once the Marble library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing SQLite](Installing SQLite For Windows64)
+Once the Marble library is installed the next step is to install the Eclipse Integrated Development Environment (IDE). To do it, follow the instructions in the following wiki page: [Installing SQLite](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Windows64)
 
 
-[Windows 64 Bit Configuration](Installing For Windows64) | [Wiki Home](Home)
+[Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [Wiki Home](Home)
