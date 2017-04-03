@@ -1,4 +1,4 @@
-To start building Tonatiuh under Eclipse, you need to download the source code from the repository. Follow the [Subversive installation instructions](Installing Subversive) to install SVN integration for Eclipse. Then, define Tonatiuh repository  by reading  [Anonymous Download](Anonymous Download) to anonymous download of Tonatiuh code or reading  [Upload to Repository](Upload to Repository) to download code and upload changes.
+To start building Tonatiuh under Eclipse, you need to download the source code from the repository. Follow the [Subversive installation instructions](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive) to install SVN integration for Eclipse. Then, define Tonatiuh repository  by reading  [Anonymous Download](https://github.com/iat-cener/tonatiuh/wiki/Anonymous-Download) to anonymous download of Tonatiuh code or reading  [Upload to Repository](https://github.com/iat-cener/tonatiuh/wiki/Upload-to-Repository) to download code and upload changes.
 
 ## Tonatiuh Application ##
 First, build Tonatiuh.
@@ -26,4 +26,4 @@ First, build Tonatiuh.
   * To generate Makefile run "qmake". When the qmake command finishes run "all".
 
 ***
-[Linux Configuration](Installing For Linux) | [[Developer's Guide]] | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Developer's Guide]] | [[Wiki Home|Home]]
