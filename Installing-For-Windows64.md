@@ -21,7 +21,7 @@ To be able to develop Tonatiuh under Windows 64 Bit you need to:
     * [Install GoogleTest](https://github.com/iat-cener/tonatiuh/wiki/Installing-Google-Test-For-Windows64)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](Installing And Configuring Eclipse For Windows64)
+    * [Installing and Configuring Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-Eclipse-For-Windows64)
     * [Installing Subversive](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive)
     * [Building Tonatiuh and plugins](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-Under-Windows64)
     * [Debugging Tonatiuh with Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Debugging-Tonatiuh-On-Windows)
