@@ -41,7 +41,7 @@ mingw32-make install
 
 The installation process may take several minutes. At the end of the installation process, the simage dynamic library _"libsimage-20.dll"_ and the file _"simage-config"_ will be installed at the folder _"C:\sde\MinGW\msys\local\bin"_ and the simage library files _"libsimage.dll.a"_ and _"libsimage.la"_ will be installed at the folder _"C:\sde\MinGW\msys\local\lib"_. In addition, the file _"simage.pc"_ will be installed at the folder _"C:\sde\MinGW\msys\local\lib\pkgconfig"_ and the necessary include files will be installed at the folder _"C:\sde\MinGW\msys\local\include"_.
 
-Once the simage library is installed the next step is to install the Coin library. To do it, follow the instructions in the following wiki page: [Coin3D](Installing Coin3D For Windows64)
+Once the simage library is installed the next step is to install the Coin library. To do it, follow the instructions in the following wiki page: [Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Windows64)
 
 *** 
 [Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
