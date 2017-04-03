@@ -22,7 +22,7 @@ make
 make install
 ```
 
-At the end of the installation process, the libraries have been installed at /usr/local directory. Now, [Coin3D](Installing Coin3D For Mac) installation can be started.
+At the end of the installation process, the libraries have been installed at /usr/local directory. Now, [Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Mac) installation can be started.
 
 ***
 [Mac Configuration](Installing For Mac) | [[Wiki Home|Home]]
