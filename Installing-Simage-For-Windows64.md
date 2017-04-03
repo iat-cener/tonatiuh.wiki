@@ -44,4 +44,4 @@ The installation process may take several minutes. At the end of the installatio
 Once the simage library is installed the next step is to install the Coin library. To do it, follow the instructions in the following wiki page: [Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Windows64)
 
 *** 
-[Windows 64 Bit Configuration](Installing For Windows64) | [[Wiki Home|Home]]
+[Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [[Wiki Home|Home]]
