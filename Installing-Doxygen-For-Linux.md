@@ -33,4 +33,4 @@ Now, indicate to Eclipse to use installed doxigen version:
   * Accept and verificate that added version is selected. Apply changes before finish.
 
 ***
-[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
