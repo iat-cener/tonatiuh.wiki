@@ -124,4 +124,4 @@ qmake TonatiuhProject.pro
 Once qmake finishes creating the project Makefiles, double-click on the _"all"_ target in the _"Make Target"_ tab of the _"C/C++"_ Eclipse perspective. This will trigger the building of Tonatiuh and its plug-ins. The process will take a while to execute. If you look at the _"Console"_ of the _"C/C++"_ Eclipse perspective you will see the display of compiler and linking instructions related to compilation and linking of the set of source code files of Tonatiuh and its plug-ins.
 
 ***
-[Windows 64 bit Configuration](Installing For Windows64) | [[Developer's Guide]] | [[Wiki Home|Home]]
+[Windows 64 bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [[Developer's Guide]] | [[Wiki Home|Home]]
