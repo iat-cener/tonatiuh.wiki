@@ -10,7 +10,7 @@ To build and install goolge test library, first, we must install python and cmak
 To obtain CMake follow this [link](http://www.cmake.org/cmake/resources/software.html) to go to the CMake webpage. Once you reach de webpage, click on the link titled _"cmake-2.8.5-win32-x86.exe"_, which is the CMake binary installer for Windows. This will start the downloading of the CMake installer. When prompted, select the appropriate option to store the excutable file in your computer. Then, left-click twice on the installer and install CMake at the folder _"C:\sde\cmake"_.
 
 ## Python ##
-During the Qt build process, the installation of python have been carried out. Review [Install Qt](Installing Qt For Windows64) to show python installation steps.
+During the Qt build process, the installation of python have been carried out. Review [Install Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Windows64) to show python installation steps.
 
 ## GoogleTest ##
 Finally we have to download google test library sources. Downlaod them from the GoogleTest, clicking on ["gtest-1.7.0.zip"](http://code.google.com/p/googletest/downloads/detail?name=gtest-1.7.0.zip). Store the download file in your computer.
@@ -34,4 +34,4 @@ cp lib*.a /usr/local/lib
 ```
 
 
-[Windows 64 bit Configuration](InstallingForWindows64.md) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
+[Windows 64 bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64) | [Wiki Home](http://code.google.com/p/tonatiuh/w/list)
