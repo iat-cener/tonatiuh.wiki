@@ -34,4 +34,4 @@ cp lib*.a /usr/local/lib
 ```
 
 ***
-[Linux Configuration](Installing For Linux) | [[Wiki Home|Home]]
+[Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux) | [[Wiki Home|Home]]
