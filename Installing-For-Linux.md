@@ -14,7 +14,6 @@ To be able to develop Tonatiuh under Linux you need to:
     * [Installing Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Linux)
     * [Installing Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Linux)
     * [Installing SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Linux)
-    * [Installing Marble](https://github.com/iat-cener/tonatiuh/wiki/Installing-Marble-For-Linux)
     * [Installing SQLite](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Linux)
 
   * Install and configure the Integrated Development Environment.
