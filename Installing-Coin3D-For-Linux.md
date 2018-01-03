@@ -7,6 +7,7 @@ Here you will find instructions to install the Coin library in your computer and
 # Details #
 
 
+
 Download the latest release of the Coin source package, currently Coin 3.1.3. To do it, click on the following [link](http://www.coin3d.org/lib/coin/releases/3.1.3) to go to the _"Coin 3.1.3"_ webpage of the Coin website. Once you reach the webpage, click on the link titled _"Get Coin 3.1.3 for all platforms"_ (see Figure 1). This will start the downloading of the Coin source package. When prompted if to open or to store the file in your computer, place it on your "downloads" directory, e.g., _/home/downloads_.
 
 
@@ -26,7 +27,7 @@ Type the following command to build the release version of the Coin3D library:
 ```shell
 ./configure
 ```
-
+In order to complete successfully the configuration, install the package _libglu1-mesa-dev_ if you obtain an error related to OpenGL library.
 
 To solve some compilation errors, change the following:
   * File _"include/Inventor/SbBasic.h"_ (line 26):
