@@ -46,7 +46,7 @@ Now, we can use this shapes into Tonatiuh:<br>
 </li><li>Spherical rectangle<br>
 </li><li>[[Trough Asymmetric CPC]]
 </li><li>Trough CHC<br>
-</li><li>Trough CPC<br>
+</li><li>[[Trough CPC]]
 </li><li>Trough hyperbola<br>
 </li><li>Trough Parabola<br>
 </li><li>[[Trumpet|Shape Trumpet]]</li></ul>
