@@ -14,3 +14,8 @@ Here you can find the parameters definition for the Trough CPC concentrator.
 
 
 ## Parameters ##
+
+
+
+***
+[Type of Nodes](https://github.com/iat-cener/tonatiuh/wiki/Node-types-description) | [[User's Guide]] | [[Wiki Home|Home]]
