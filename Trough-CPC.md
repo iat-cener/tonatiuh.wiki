@@ -3,7 +3,7 @@ Here you can find the parameters definition for the Trough CPC concentrator.
 <table>
 <tr>
 <td align='center'>
-[[images/userguide/shapes/TroughCPC.png]]
+[[images/userguide/shapes/ShapeTroughCPC.png]]
 </td>
 </tr>
 <tr>
