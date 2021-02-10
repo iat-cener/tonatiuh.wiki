@@ -227,15 +227,15 @@ To estimate the flux in the back surface of the receiver flat disk the following
 
 "Number of Tonatiuh's binary data files to be processed"
 
-In[62]:= numberOfFiles = Length[file] 
+numberOfFiles = Length[file] 
 
-Out[62]= 58
+<i>58</i>
 
 "Radius of the flat disk receiver"
 
-In[63]:= rReceiver = 0.06 (* m *) 
+rReceiver = 0.06 (* m *) 
 
-Out[63]= 0.06
+<i>0.06</i>
 
 "Power per photon as indicated in Tonatiuh's output file "Receiver_parameters.txt""
 
