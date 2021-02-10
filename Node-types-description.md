@@ -9,7 +9,7 @@ A scene consists of one or more nodes hierarchically ordered.  To create scenes,
 A node is each of the elements of the scene containing the data and methods to define the geometries, properties, ... of the scene.<br>
 <br>
 <h2>Group node [[images/userguide/separatorKit.png]]</h2>
-Is a node that groups other nodes of the scene. This type of node can group nodes of the same type or TShapeKit type nodes.<br>
+Is a node that groups other nodes of the scene. This type of node can group nodes of the same type, Surface nodes and one Tracker node.<br>
 <br>
 The user can define the following paramenters to this group node:<br>
 <br>
