@@ -9,7 +9,7 @@ A scene consists of one or more nodes hierarchically ordered.  To create scenes,
 A node is each of the elements of the scene containing the data and methods to define the geometries, properties, ... of the scene.<br>
 <br>
 <h2>Group node [[images/userguide/separatorKit.png]]</h2>
-Is a node that groups other nodes of the scene. This type of node can group nodes of the same type, Surface nodes and one Tracker node.<br>
+Is a node that groups other nodes of the scene. This type of node can group nodes of the same type, <i>Surface nodes</i> and one <i>Tracker node</i>.<br>
 <br>
 The user can define the following paramenters to this group node:<br>
 <br>
@@ -22,7 +22,7 @@ The user can define the following paramenters to this group node:<br>
 The parameters are applied so that the the center parameter affects first,followed by the scale orientation, the scaling factor, the rotation, and the translation.<br>
 <br>
 <h2>Surface node [[images/userguide/shapeKit.png]]</h2>
-Is also a group node. It croups the nodes that define a surface properties. Surface nodes can contain a shape node and a material node.<br>
+Is also a group node. It croups the nodes that define a surface properties. Surface nodes can contain a <i>Shape node</i> and a <i>Material node</i>.<br>
 <br>
 <br>
 <h2>Shape node</h2>
