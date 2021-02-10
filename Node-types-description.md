@@ -61,7 +61,7 @@ Material nodes always are leaf nodes in the scene.<br>
 <h2>Tracker node</h2>
 Tracker nodes are <i>Group nodes</i> children. In a <i>Group node</i> only can be one tracker node child.<br>
 <br>
-These nodes change the parent node parameters automatically when a scene light position changes. If you define a TSeparatorKit node parameter value manually and this node has a tracker child, when the light position changes this value will be removed.<br>
+These nodes change the parent node parameters automatically when a scene light position changes. If you define a <i>Group node</i> parameter value manually and this node has a tracker child, when the light position changes this value will be removed.<br>
 <br>
 
 ***
