@@ -381,9 +381,9 @@ Once this is done, we erase the content of the fileValidPhoton variable to save 
 
 At the exit of the binary data files processing loop:
 
-  * The "!totalNumberOfPhotons" variable stores the total number of photons that impinged on the back side of the flat disk receiver out of the 75 millions traced by Tonatiuh.
-  * The "!totalPhotonCoutns" 100 x 100 array stores in each of its elements the number of photons which impinged in the corresponding area elements of the circumscribing square about the disk receiver.
-  * The "rMin" variable stores the maximum distance from the centre of the flat disk receiver of any of the photons impinging on the back side of the receiver, which is the minimum radius of the circle around the centre of the receiver that enclosed all the incoming photons.
+  * The "<i>totalNumberOfPhotons</i>" variable stores the total number of photons that impinged on the back side of the flat disk receiver out of the 75 millions traced by Tonatiuh.
+  * The "<i>totalPhotonCoutns</i>" 100 x 100 array stores in each of its elements the number of photons which impinged in the corresponding area elements of the circumscribing square about the disk receiver.
+  * The "<i>rMin</i>" variable stores the maximum distance from the centre of the flat disk receiver of any of the photons impinging on the back side of the receiver, which is the minimum radius of the circle around the centre of the receiver that enclosed all the incoming photons.
 
 ### Estimation of the power at the receiver ###
 
