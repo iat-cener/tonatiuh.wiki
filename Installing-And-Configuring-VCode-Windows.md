@@ -1,0 +1,2 @@
+# Installing and Configuring Visual Studio Code on Windows #
+Visual Studio Code (VS Code) is a lightweight yet powerful source code editor that supports a wide range of programming languages and tools. It's well-suited for developing C++ applications like Tonatiuh, especially when paired with extensions for Git, and debugging.
