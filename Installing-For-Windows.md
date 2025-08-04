@@ -1,28 +1,26 @@
-To be able to develop Tonatiuh under Windows XP, Windows Vista or Windows 7, you need to install the MSYS shell environment, the MinGW C++ compiler, and a series of libraries. You will also need to install and configure an Integrated Development Environment, and the ancillary libraries and software infrastructure needed to automatize the generation of the program's documentation, to do unit testing and continuous integration.
+# Setting Up Tonatiuh Development on Windows #
+To be able to develop Tonatiuh under Windows, you will need to set up the following tools and libraries:
+ * The MSYS shell environment,
+ * The MinGW C++ compiler,
+ * A set of required libraries,
+ * An Integrated Development Environment (IDE),
+ * Additional tools for automating documentation generation, unit testing, and continuous integration.
+ This page proveises an overview of the setup process, along with links to detail, step-by-step instructions for each component.
+ 
+## Details ##
 
-Here you will find and overview of the overall process, together with links to the detailed instructions needed to execute every step of the process.
+To configure your Windows system for Tonatiuh development, follow these steps:
 
-# Details #
-
-To be able to develop Tonatiuh under Windows you need to:
-
-  * Install the appropriate compilation and linking environment.
-    * [Installing MinGW and MSYS](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows)
+  * Install the compilation and linking environment.
+    * [Installing MSYS2 and MinGW For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows)
 
   * Install the third-party libraries needed by the program.
-    * [Installing Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Windows)
-    * [Installing Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Windows)
-    * [Installing Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Windows)
-    * [Installing SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Windows)
-    * [Installing Marble](https://github.com/iat-cener/tonatiuh/wiki/Installing-Marble-For-Windows)
-    * [Installing SQLite](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Windows)
+    * [Installing Libraries For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Libraries-Windows)
 
-
-  * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-Eclipse-For-Windows)
-    * [Installing Subversive](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive)
-    * [Building Tonatiuh and plugins](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-Under-Windows)
-    * [Debugging Tonatiuh with Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Debugging-Tonatiuh-On-Windows)
+  * Set Up the Integrated Development Environment.
+    * [Installing and Configuring Visual Code For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-VCode-Windows)
+    * [Installing Git For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Windows)
+    * [Building Tonatiuh aFor Windows](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-Under-Windows)
 
   * Install Doxygen and configure it.
     * [Installing Doxygen](https://github.com/iat-cener/tonatiuh/wiki/Installing-Doxygen-For-Windows)

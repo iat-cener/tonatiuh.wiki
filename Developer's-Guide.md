@@ -4,7 +4,6 @@ This guide provides instructions for install and configurate the environment for
 
   * [Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows)
   * [Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64)
-  * [Mac Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Mac)
   * [Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux)
 
 ***
