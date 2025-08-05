@@ -4,30 +4,30 @@
 Doxygen is the acronym of dox(document) gen(generator), source code documentation generator.
 
 
-# Installation #
+## Installation ##
 
-The doxygen sources and binaies are available on the doxygen download web page at http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc. 
+The doxygen sources and binaies are available on the doxygen download [web page](https://www.doxygen.nl/download.html). For Windows you can download _doxygen binaries on a zip_ and extract them at _C:\msys64\doxygen_.
 
-For Windows you can download _doxygen binaries on a zip_ and extract them at _C:\sde\doxygen_.
+Alternativelly, use the MSYS2 system to install the corresponding package for doxygen.
+```
+pacman -S mingw-w64-ucrt-x86_64-doxygen
+```
 
-# Eclipse configuration for Doxygen #
+## Configure VS configuration for Doxygen ##
 
-[Eclox](http://eclox.eu/) is a Doxygen plug-in for Eclipse. It integrates the code documentation process into Eclipse by providing a high-level graphical user interface over doxygen. To install de plugin:
+The creating of documentation has two step:
+* Create the configuration step and configure it
+* Generate the documentation
 
-  * Open Eclipse
-  * Go to Help->Software Updates->Available Software.
-  * Click _"Add Site..."_ button and write the following location: <http://download.gna.org/eclox/update>.
- 
- > [[images/eclipse/addSite.png]]
-
-  * Expand added site and select the files "Eclox" and "Eclox Hot" and push "Install...".
-  * Accept all. The plugin should now be installed and restart eclipse.
-
-Now, indicate to Eclipse to use installed doxygen version:
-  * Go to Window->Preferences.
-  * Go to Doxygen and push "Add..." button.
-  * Select in the file dialog the doxygen installation path: _C:\sde\doxygen\bin_.
-  * Accept and verificate that added version is selected. Apply changes before finish.
+The first time that creates the documentation, it is required to create a configuration file by executing the command:
+```
+doxygen -g
+```
+After that, a Doxyfile it is created. Modify this document defining project name, logo, file patterns, ...
+I
+|                    [[images/developersguide/windows/DoxygenDocumentationHTML.jpg]]                       |
+|:------------------------------------------------------------------------------|
+| **Figure 1.** Example of the documentation generated for Tonatiuh.|
 
 ***
 [Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]

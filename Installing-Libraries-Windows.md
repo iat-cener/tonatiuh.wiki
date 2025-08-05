@@ -8,6 +8,7 @@ In this section, you will install the following libraries:
  * Qt 5: for the graphical user interface (GUI), ray tracing parallelization, models handling
  * Coin3D, SoQt: for 3D scene graph rendering and system-level utilities
  * SQLite: for database support
+ * GTest: for unit testing support
 
 All these libraries can be installed through the UCRT64 shell using the pacman command.
 
@@ -32,13 +33,19 @@ $ pacman -S mingw-w64-ucrt-x86_64-coin
 $ pacman -S mingw-w64-ucrt-x86_64-soqt-qt5
 $ pacman -Syu
 ```
- * The last library is SQLite:  
+ * The next library is SQLite:  
 ```
 $ pacman -S mingw-w64-ucrt-x86_64-sqlite
 $ pacman -Syu
 ```
 
-Once the SQLite library is installed the next step is to install the Git version control system. To do it, follow the instructions in the [Installing Git For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Windows) wiki page.
+ * The last library is GTest:  
+```
+$ pacman -S mingw-w64-ucrt-x86_64-gtest
+$ pacman -Syu
+```
+
+Once the GTest library is installed the next step is to install the Git version control system. To do it, follow the instructions in the [Installing Git For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Windows) wiki page.
 
 ***
 [Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]

@@ -4,36 +4,39 @@ Visual Studio Code (VS Code) is a lightweight yet powerful source code editor th
 ## Visual Studioc Code installation ##
 
  * Download the installer.
-  * Visit the official [Visual Studio Code](https://code.visualstudio.com/) 
+   * Visit the official [Visual Studio Code](https://code.visualstudio.com/) 
    * Download the latest installer comptible with your system architecture (typically the 64-bit version for modern Windows).
  * Run the Installer
- * Open just installed Visual Studio Code application
- * Install additional components
+   * Launch the downloaded installer and follow the setup wizard to complete the installation.
+   * Open just installed Visual Studio Code application
+ * Install additional components to enable C++ development and git integration
    * Go to the Extensions view and select the following:
       * C/C++ Extension Pack
       * Git Blame
 
 ## Download Tonatiuh code from the repository ##      
-The next step to start developing Tonatiuh is to download the Tonatiuh code.
+To start developing on Tonatiuh source code:
 * Go to Source Control view
 
 |                    [[images/developersguide/windows/VSSourceCodeView.jpg]]                       |
 |:------------------------------------------------------------------------------|
 | **Figure 1.** View of the Visual Code Source Control view.|
-   * Click on "Clone Repository" button and write the Tonatiuh repository URL in the command palette:"https://github.com/iat-cener/tonatiuh.git"
+   * Click on "Clone Repository" button. 
+   * In the command pallete, enter the URL of the repository:"https://github.com/iat-cener/tonatiuh.git"
 
 |                    [[images/developersguide/windows/VSSourceClone.jpg]]                       |
 |:------------------------------------------------------------------------------|
 | **Figure 2.** View of the Visual Code with the URL definted to clone the repository.|
-   * Select a directory where clone the repository into your computer.
-   * Open just cloned repository.
+   * Choose a local directory to clone the repository into your computer.
+   * Open just cloned repository in VS Code.
 
 ## Configure to compile and run using MSYS2 and MinGW system ##      
-By default VS Code is not configure to use MinGW compiler for the code development. For this reason, it is required to configure some compilation task. Additional task are required for execute Tonatiuh from the IDE:
- * Go to the Run view.
+By default, VS Code is not configured to use MinGW compiler. For this reason, it is required to create manually some task tp enable building and debugging within the IDE. Additional task are also required to lauch Tonatiuh application from the IDE:
+ * Go to the _"Run and Debug"_ view.
  * Click on _"create a launch.json file"_.
- * On the command pallete it is required to select the debugger. Select _"C++ (GDB)"_ if it is available. Otherwise, click Ctrl+Shift+P to show all the command availables and select _"C/C++: Change Configuration Provider..."_ and select _(none)"_ to disable active configuration (tipycally MCVS). Repeat the _"create a launch.json file"_ and select _"C++ (GDB)"_.
- * This action creates a _".vscode"_ folder in the workspace. This folder contains "launch.json" file. Open this file and complete it to configure to run Tonatiuh in debug mode (modify the paths to your system configuration):
+ * On the command pallete it is required to select the debugger. Select _"C++ (GDB)"_ as debuger.
+   * If it is not listed, open the command palette (Ctrl+Shift+P), search _"C/C++: Change Configuration Provider..."_ and select _(none)"_ to disable active configuration (tipycally MCVS). Then, repeat _"create a launch.json file"_ steps.
+ * This action will create a _".vscode"_ folder with _"launch.json"_ file. Replace its contents with the following configuretion to run Tonatiuh in debug mode (modify paths as needed):
  ```
 {
 
@@ -45,9 +48,9 @@ By default VS Code is not configure to use MinGW compiler for the code developme
             "name": "Tonatiuh Debug",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/TonatiuhProject/bin/debug/Tonatiuh",
+            "program": "${workspaceFolder}/TonatiuhProject/bin/debug/Tonatiuh/Tonatiuh.exe",
             "args": [],
-            "cwd": "${workspaceFolder}/bin/debug",
+            "cwd": "${workspaceFolder}/TonatiuhProject/bin/debug",
             "environment": [
                 {              
                     "name": "PATH",
@@ -63,7 +66,7 @@ By default VS Code is not configure to use MinGW compiler for the code developme
     ]
 }
 ```
- * Create a new file under _".vscode"_ folder to configure the rest task for compile and execute Tonatiuh. Rename it _"tasks.json"_in the workspace. This folder contains "launch.json" file. Open this file and complete it to configure to run Tonatiuh in debug mode:
+ * Create a new file named _"tasks.json"_ inside _".vscode"_ folder to define the build task for compile and execute Tonatiuh. Open this file and complete it to configure to run Tonatiuh in debug mode:
 ```
 {
   "version": "2.0.0",
@@ -155,7 +158,7 @@ By default VS Code is not configure to use MinGW compiler for the code developme
       }
     },
      {
-      "label": "Tonatiuh",
+      "label": "Tonatiuh Release",
       "type": "shell",
       "command": "${workspaceFolder}/TonatiuhProject/bin/release/Tonatiuh",
       "group": {
@@ -176,10 +179,9 @@ By default VS Code is not configure to use MinGW compiler for the code developme
 ## Building Tonatiuh ##
 After configuring VSCode to work with Tonatiuh code, it is ready to begin with building process.
  * Go to _"Terminal"_ menu and select _"Run Task...".
- * In the list select "qmake" task. The Makefiles files generation process will start.
- * Once it finished, select "make all" task. The compilation process will take several minutes. 
- * To run Tonatiuh in release mode, select "_"Tonatiuh Release"_ task. The GUI of the application will be opened.
-
+ * In the list select _"qmake"_ task. The Makefiles files generation process will start.
+ * Once it finishes, select _"make all"_ task to compile the code. This will take several minutes. 
+ * To run Tonatiuh in release mode, select "_"Tonatiuh Release"_ task. The GUI of the application will be shown.
 
 
 ***

@@ -24,9 +24,6 @@ To configure your Windows system for Tonatiuh development, follow these steps:
   * Install Doxygen and configure it.
     * [Installing Doxygen](https://github.com/iat-cener/tonatiuh/wiki/Installing-Doxygen-For-Windows)
 
-  * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](https://github.com/iat-cener/tonatiuh/wiki/Installing-Google-Test-For-Windows)
-
 
 ***
 [[Developer's Guide]] | [[Wiki Home|Home]]
