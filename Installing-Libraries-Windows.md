@@ -38,7 +38,7 @@ $ pacman -S mingw-w64-ucrt-x86_64-sqlite
 $ pacman -Syu
 ```
 
-Once the SQLite library is installed the next step is to install the Integrated Development Environment (IDE). To do it, follow the instructions in the [Installing and Configuring Visual Code For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-VCode-Windows) wiki page.
+Once the SQLite library is installed the next step is to install the Git version control system. To do it, follow the instructions in the [Installing Git For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Windows) wiki page.
 
 ***
 [Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows) | [[Wiki Home|Home]]

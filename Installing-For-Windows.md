@@ -18,9 +18,8 @@ To configure your Windows system for Tonatiuh development, follow these steps:
     * [Installing Libraries For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Libraries-Windows)
 
   * Set Up the Integrated Development Environment.
-    * [Installing and Configuring Visual Code For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-VCode-Windows)
     * [Installing Git For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Windows)
-    * [Building Tonatiuh aFor Windows](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-Under-Windows)
+    * [Installing and Configuring Visual Code For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-VCode-Windows)
 
   * Install Doxygen and configure it.
     * [Installing Doxygen](https://github.com/iat-cener/tonatiuh/wiki/Installing-Doxygen-For-Windows)
