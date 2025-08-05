@@ -15,16 +15,20 @@ pacman -S mingw-w64-ucrt-x86_64-doxygen
 
 ## Configure VS configuration for Doxygen ##
 
-The creating of documentation has two step:
-* Create the configuration step and configure it
+The creation of documentation has two step:
+* Create the configuration step and configure it, and
 * Generate the documentation
 
 The first time that creates the documentation, it is required to create a configuration file by executing the command:
 ```
 doxygen -g
 ```
-After that, a Doxyfile it is created. Modify this document defining project name, logo, file patterns, ...
-I
+After that, a _"Doxyfile"_ is created. Modify this document to define the project name, logo, file patterns, output folder, etc. After saving the changes execute:
+```
+doxygen Doxyfile
+```
+Now, the documentation is available in the path defined.
+
 |                    [[images/developersguide/windows/DoxygenDocumentationHTML.jpg]]                       |
 |:------------------------------------------------------------------------------|
 | **Figure 1.** Example of the documentation generated for Tonatiuh.|
