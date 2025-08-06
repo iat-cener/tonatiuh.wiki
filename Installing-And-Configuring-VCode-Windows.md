@@ -109,7 +109,7 @@ By default, VS Code is not configured to use MinGW compiler. For this reason, it
      {
       "label": "make Debug",
       "type": "shell",
-      "command": "Mingw32-make -f Makefile.Debug",
+      "command": "qmake CONFIG-=release  && mingw32-make all",
       "group": {
         "kind": "build",
         "isDefault": true
@@ -126,7 +126,7 @@ By default, VS Code is not configured to use MinGW compiler. For this reason, it
      {
       "label": "make Release",
       "type": "shell",
-      "command": "Mingw32-make -f Makefile.Release all",
+      "command": "qmake CONFIG-=debug && mingw32-make all",
       "group": {
         "kind": "build",
         "isDefault": true
