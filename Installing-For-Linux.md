@@ -11,21 +11,16 @@ To be able to develop Tonatiuh under Linux you need to:
 
   * Install the third-party libraries needed by the program.
     * [Installing Qt](https://github.com/iat-cener/tonatiuh/wiki/Installing-Qt-For-Linux)
-    * [Installing Simage](https://github.com/iat-cener/tonatiuh/wiki/Installing-Simage-For-Linux)
     * [Installing Coin3D](https://github.com/iat-cener/tonatiuh/wiki/Installing-Coin3D-For-Linux)
-    * [Installing SoQt](https://github.com/iat-cener/tonatiuh/wiki/Installing-SoQt-For-Linux)
     * [Installing SQLite](https://github.com/iat-cener/tonatiuh/wiki/Installing-SQLite-For-Linux)
+    * [Install GoogleTest](https://github.com/iat-cener/tonatiuh/wiki/Installing-Google-Test-For-Linux)
 
   * Install and configure the Integrated Development Environment.
-    * [Installing and Configuring Eclipse](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-Eclipse-For-Linux)
-    * [Installing Subversive](https://github.com/iat-cener/tonatiuh/wiki/Installing-Subversive)
-    * [Building Tonatiuh and plugins](https://github.com/iat-cener/tonatiuh/wiki/Building-Tonatiuh-On-Linux)
+    * [Installing Git For Linux](https://github.com/iat-cener/tonatiuh/wiki/Installing-Git-Linux)
+    * [Installing and Configuring Visual Code For Linux](https://github.com/iat-cener/tonatiuh/wiki/Installing-And-Configuring-VCode-Linux) 
 
   * Install Doxygen and configure it.
     * [Installing Doxygen](https://github.com/iat-cener/tonatiuh/wiki/Installing-Doxygen-For-Linux)
-
-  * Install the Unit Testing and Continuous Integration infrastructure.
-    * [Install GoogleTest](https://github.com/iat-cener/tonatiuh/wiki/Installing-Google-Test-For-Linux)
 
 ***
 [[Developer's Guide]] | [[Wiki Home|Home]]
