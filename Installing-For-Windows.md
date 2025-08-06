@@ -1,7 +1,6 @@
 # Setting Up Tonatiuh Development on Windows #
 To be able to develop Tonatiuh under Windows, you will need to set up the following tools and libraries:
  * The MSYS shell environment,
- * The MinGW C++ compiler,
  * A set of required libraries,
  * An Integrated Development Environment (IDE),
  * Additional tools for automating documentation generation, unit testing, and continuous integration.
@@ -12,7 +11,7 @@ To be able to develop Tonatiuh under Windows, you will need to set up the follow
 To configure your Windows system for Tonatiuh development, follow these steps:
 
   * Install the compilation and linking environment.
-    * [Installing MSYS2 and MinGW For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows)
+    * [Installing MSYS2 For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows)
 
   * Install the third-party libraries needed by the program.
     * [Installing Libraries For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Libraries-Windows)
