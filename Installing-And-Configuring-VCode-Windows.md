@@ -48,7 +48,7 @@ By default, VS Code is not configured to use MinGW compiler. For this reason, it
             "name": "Tonatiuh Debug",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/TonatiuhProject/bin/debug/Tonatiuh/Tonatiuh.exe",
+            "program": "${workspaceFolder}/TonatiuhProject/bin/debug/Tonatiuh.exe",
             "args": [],
             "cwd": "${workspaceFolder}/TonatiuhProject/bin/debug",
             "environment": [

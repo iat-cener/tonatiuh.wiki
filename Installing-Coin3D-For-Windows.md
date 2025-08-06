@@ -1,10 +1,11 @@
+# Installing Coin3D for Windows #
 [[images/coin3d/coin3dLogo.png]]
 
 Coin is a high-level 3D graphics toolkit for developing cross-platform real-time 3D visualization and visual simulation software. This toolkit is implemented as a library. The Coin library is used within Tonatiuh to implement the programs 3D views of the concentrating system being simulated and to provide the architecture for the underlying 3D scene graph.
 
 Here you will find instructions to install the Coin library in your computer and make this library available for the development of Tonatiuh.
 
-# Details #
+## Details ##
 
 Since the Coin library binary installers for Windows, available at the Coin 3D website, are only valid for Visual C++ and we need to use the MinGW C++ compiler in order to be able to use the open source version of the Qt libraries, we need to build the Coin library from the source code.
 
