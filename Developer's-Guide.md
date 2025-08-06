@@ -3,7 +3,6 @@ Tonatiuh is a open source project. The basic design criterion for the developmen
 This guide provides instructions for install and configurate the environment for Toantiuh development. It includes information on:
 
   * [Windows Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows)
-  * [Windows 64 Bit Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Windows64)
   * [Linux Configuration](https://github.com/iat-cener/tonatiuh/wiki/Installing-For-Linux)
 
 ***
