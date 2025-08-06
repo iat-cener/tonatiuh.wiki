@@ -11,7 +11,7 @@ To be able to develop Tonatiuh under Windows, you will need to set up the follow
 To configure your Windows system for Tonatiuh development, follow these steps:
 
   * Install the compilation and linking environment.
-    * [Installing MSYS2 For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-MinGW-For-Windows)
+    * [Installing MSYS2 For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-MSYS-For-Windows)
 
   * Install the third-party libraries needed by the program.
     * [Installing Libraries For Windows](https://github.com/iat-cener/tonatiuh/wiki/Installing-Libraries-Windows)
