@@ -34,7 +34,7 @@ To start developing on Tonatiuh source code:
 By default, VS Code is not configured to use MinGW compiler. For this reason, it is required to create manually some task tp enable building and debugging within the IDE. Additional task are also required to lauch Tonatiuh application from the IDE:
  * Go to the _"Run and Debug"_ view.
  * Click on _"create a launch.json file"_.
- * On the command pallete it is required to select the debugger. Select _"C++ (GDB)"_ as debuger.
+ * On the command pallete it is required to select the debugger. Select _"C++ (GDB)"_ as debugger.
    * If it is not listed, open the command palette (Ctrl+Shift+P), search _"C/C++: Change Configuration Provider..."_ and select _(none)"_ to disable active configuration (tipycally MCVS). Then, repeat _"create a launch.json file"_ steps.
  * This action will create a _".vscode"_ folder with _"launch.json"_ file. Replace its contents with the following configuretion to run Tonatiuh in debug mode (modify paths as needed):
  ```
