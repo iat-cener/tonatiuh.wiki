@@ -83,7 +83,7 @@ By default, VS Code is not configured to use MinGW compiler. For this reason, it
       "options": {
         "env": {
           "TONATIUH_ROOT": "${workspaceFolder}/TonatiuhProject",
-          "PATH": "C:\\msys64\\ucrt64\\bin;D:\\Development\\MSYS2UCRT\\usr\\bin;"
+          "PATH": "C:\\msys64\\ucrt64\\bin;C:\\msys64\\ucrt64\\usr\\bin;"
         },
         "cwd": "${workspaceFolder}/TonatiuhProject"
         
